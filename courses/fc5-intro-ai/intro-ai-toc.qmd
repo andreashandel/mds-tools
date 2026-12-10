@@ -1,5 +1,5 @@
 ---
-title: "TOC: A brief introduction to AI" 
+title: "TOC: A brief introduction to LLM AI tools" 
 subtitle: ""
 ---
 
@@ -7,9 +7,8 @@ subtitle: ""
 ::: {.course-content}
 # Course Content
 
-* [Introduction to AI](./ai-introduction/ai-introduction.qmd)
 * [Introduction to LLM AI tools](./ai-llm-introduction/ai-llm-introduction.qmd)
-* [Useful AI tools](./ai-tools/ai-tools.qmd)
+* [Setting up AI tools](./ai-tools/ai-tools-setup.qmd)
 * [Using AI for coding](./ai-coding/ai-coding.qmd)
 * [Using AI to analyze data](./ai-data-analysis/ai-data-analysis.qmd)
 * [Further AI resources](./ai-resources/ai-resources.qmd)

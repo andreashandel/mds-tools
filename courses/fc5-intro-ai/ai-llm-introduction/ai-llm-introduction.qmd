@@ -56,15 +56,41 @@ Read the text transcript: [Text transcript](ai-llm-introduction-transcript.md)
 
 ## Introduction
 
-AI is a broad field, and there are different AI algorithms. You can potentially use some of them to analyze your data. We discussed this in a previous unit. The focus here is on AI tools that can help you in various coding and data analysis tasks.
+For data science and modeling projects, AI tools can come into play in two ways. The first way is to use these tools as part of the modeling and analysis approaches. For instance one could use neural nets to analyze data or implement physics-informed neural networks for specific modeling tasks. This short course will **not** discuss these topics. We will squarly focus on the second way to use AI tools, namely using LLM based AI to help with things like coding, data analysis, and overall project work.
 
-Currently, the best tools for that are those based on Large Language Models (LLM). For simplicity, we are going to call them AI tools here, but be aware that there are other AI approaches out there. The focus is on using them to help with modeling and data science projects.
+Currently, the best tools for that are those based on Large Language Models (LLM). For simplicity, we are going to just call them AI tools here. The focus is on using them to help with modeling and data science projects.
 
 
 
-## LLM AI conceptual frameworks
+## The opportunity and danger of LLM AI 
 
-AI, and especially generative AI like LLMs are very new tools. Everyone is still trying to figure out how to use them, what they mean for the future, etc. While one can obviously use these tools without much further thought, it can be helpful to think about them in a conceptual way to have a potentially useful framework of interaction. Below are a few conceptual frameworks that I have heard from others or that I've been thinking about.
+AI tools are still fairly new, and are evolving rapidly. It is very likely that soon, no modeling and data science project will be done without them. The important part is to figure out how to use these tools in a maximally efficient, productive and responsible manner. 
+
+There is obviously vast opportunity for AI to make work faster and better. A major challenge is that to use AI tools most effectively, one needs to know enough about the topic to assess the outputs that AI produces. The question is: How does one learn enough about a topic to be able to direct and supervise AI, while at the same time using AI from the start.
+
+There are two approaches to AI use that I believe are not ideal:
+- Aske AI to do it all, trust that it does it right, without having the skill and knowledge to assess what it produces.
+- Do everything without AI until you have mastered the material, only then turn on AI.
+
+The first approach might be fast initially, but at some point it will likely fail badly if AI does something that doesn't make sense and you are not able to figure it out.
+
+The second approach is just too slow. In this age of AI, it is important that you use these tools from the start.
+
+## How you should use AI
+
+In my opinion the best approach is to think of AI as a mix of assistant and tutor. Ask it to help you with certain tasks, but then also ask it to explain why it suggests or does things a certain way, so you can learn. 
+
+For instance, if you have a dataset you want to analyze, you can ask AI what statistical approaches it suggests. The next step should then be to ask it why it suggests certain approaches, what the advantages and disadvantages are, etc. At some point, you might also want to ask for references, e.g. to places like Wikipedia and/or the peer-reviewed literature. Question it until you feel comfortable that you understand things enough that you can take responsibility. **The AI told me so** is not a valid excuse. In the end, it's your work, and you need to stand behind it, even if you used AI help (which you should).
+
+Similarly, if you are coding, you can ask the AI to write certain parts of code for you, and document it well. Then read through the code, make sure you understand it. If you don't, ask for explanations. Continue until you feel comfortable and again can take responsibility.
+
+For things like coding (or writing), it is sometimes also useful to just start yourself with a "blank page" even if that means things are going slower. Real learning usually happens only if there is some friction, and the friction of having to write code or text "from scratch" can be helpful in learning. Find a balance. Getting stuck too long on a dumb coding mistake (e.g. you forgot to close some parantheses) is probably just a waste of time, and then you can ask AI to find the problem and fix it. But some struggles can be useful.
+
+Note that if it feels easy, you are not learning. If it feels too hard and you are overwhelmed, you are likely also not learning best. Always strive for a spot where there's some friction, where you have to pay full attention and at times struggle a bit to wrap your head around things.
+
+
+
+<!-- 
 
 
 ### AI as the intern/1st year graduate
@@ -87,11 +113,7 @@ Of course, this analogy goes beyond AI tools. We can say the same about other co
 
 While AI is very good in doing specific, well-prescribed tasks, it can also be useful as a type of sparring partner or brainstorming device. You can throw ideas at the AI that are more open-ended, and ask it to provide its thoughts. Then you can iterate and that way possibly explore a topic and various options much faster than if you just thought about it yourself. This doesn't always lead to good results, but it's so quick and easy, it's often worth a try. Note that if you use AI in this way, you would interact with it differently compared to the above approach. To get specific work done, e.g. getting the AI to write you a piece of code, you want to be as specific and detailed as possible. You will often provide very long prompts. In contrast, if you use AI as brainstorming partner, you can have shorter, more vague prompts and do more of a back and forth. Just be clear what you are trying to accomplish and adjust your interactions accordingly.
 
-
-### AI as electricity
-
-It seems to me that long-term, AI is going to be a bit like electricity. It's going to be everywhere, it will power a lot of the environment around us, and it will become both more ubiquitous and possibly also more invisible. We use electricity all the time, and we rarely think about it. AI might become that way. We need to be prepared to have it be part of everything in the not-too-distance future.
-
+ -->
 
 
 ## Tips for best practices
@@ -100,19 +122,21 @@ Here are some suggestions on how to use the LLM AI tools as efficiently as possi
 
 - Use them a lot. The more you use them, the better you will get at it, and the more you will understand what they can and cannot do.
 
-- Think carefully about what exactly you want to the AI to accomplish and provide instructions that are as detailed and specific as possible. These days, this is often called **prompt engineering**.
+- Think carefully about what exactly you want to the AI to accomplish and provide instructions that are as detailed and specific as possible. 
 
-- Iterate. Often the first version you get from the AI will not exactly what you want. You can try to ask the AI to rewrite/change/fix things. Or you can manually edit the code, which you can then use as input to ask the AI to make further changes.
+- Document. Ask AI to explain what it's doing, make it add comments to any code it writes. Keep a track record of decisions.
+
+- Iterate. Often the first version you get from the AI will not exactly what you want. You can try to ask the AI to rewrite/change/fix things. Or you can manually edit, then ask the AI to jump back in.
 
 - Try different tools. Performance between tools from competing companies, or even different AI models from the same company, can produce widely varying results. If one tool does not give you a satisfactory answer, try another one. 
 
-- When you use AI to help with coding, ask the AI to add a lot of comments into the code to explain what each line of code does.
+- Use agentic AI tools. Those tools should have access to your project files, so they can directly write and edit code and other files.
 
 - Ask the AI to explain its reasoning, make it provide references, ask it to give specific examples. All of this helps you understand what the AI is doing, and helps you assess if the output makes sense.
 
 - Break down big tasks into smaller tasks. Ask the AI to solve these smaller tasks individually and then pull things together.
 
-- Cite as appropriate. If in doubt, include more information (e.g., prompts).
+- Be clear and transparent about your AI use.
 
 
 
@@ -135,10 +159,13 @@ Beyond the data, it is important to keep in mind that if you have the AI running
 
 ### Wrong answers
 
-We are all aware of hallucinations, the tendency of AI tools to sometimes make up things and present wrong information in generally very convincing ways. It is always important to check the output you get from an AI tool. This is especially true when you use AI to help with data analysis. If the AI gives you code, make sure to understand what the code does, and check that it does what you want it to do. If the AI gives you text, check that the information is correct. If the AI gives you numbers, check that they make sense.
+AI has gotten very good very quickly, so obviously dumb errors have become rare. But at times, it still fails. For instance it might write code that seems to work, but some critical bit is not doing what it is supposed to do.
 
-While non-working code created by an AI tool is annoying, it is easy to recognize. More dangerous is code that sees to work, and looks like it's doing the right thing, but has critical flaws that lead to wrong results. If you use AI to write code, make sure you check and understand the code you are given.
+Or it might suggest and implement a data analysis method that is just not quite the right approach for the problem you are trying to solve.
 
+AI might cite references that seems to be correct, but once you read the reference, you realize that while they talk about topic X, the main point is really topic Y and AI didn't quite cite the paper correctly (also not uncommon when humans cite papers).
+
+A still common occurence is that AI produces something that is not technically wrong, but just "off the mark". For instance the statistical approach it suggests is just too complex given the available data. Or the way it writes some text, e.g. a draft for a manuscript background section, is correct but convoluted and confusing and not to the point. People currently say that AI lacks _taste_, i.e. the ability to discern between correct but mediocre and high quality ways of doing things. 
 
 
 ### Reproducibility
@@ -150,16 +177,13 @@ AI tools receive constant updates. Further, the underlying methods often have ra
 
 The ethics of AI being trained on data that might be owned by others is a major issue we are not discussing here. 
 
-The question of ethics or etiquette for using AI as part of your work is a different matter, and seems to be very much in flux. We usually don't cite or acknowledge if we got help from Google, StackOverflow, or a book when we write code. But we do - or should - acknowledge if we copy text or whole chunks of code from somewhere.
+The question of ethics or etiquette for using AI as part of your work is a different matter, and seems to be very much in flux. 
 
-It is currently unclear how to cite or acknowledge AI help. It is likely that very soon, AI support is so common that it is simply assumed to be part of the set of tools. Similarly to people mentioning they used R or Python to do their analysis, individuals might mention that they used certain AI tools. Or they will become so common and foundational that nobody mentions them anymore. Similarly to almost nobody mentioning the operating system (Windows/MAc/Linux/etc.) they you use for their work.
+It is likely that very soon, AI support is so common that it is simply assumed to be part of the set of tools. Similarly to people mentioning they used R or Python to do their analysis, individuals might mention that they used certain AI tools. Or they will become so common and foundational that nobody mentions them anymore. Similarly to almost nobody mentioning the operating system (Windows/MAc/Linux/etc.) they you use for their work.
 
-For now, it might make sense to follow the guideline of _"if in doubt, cite/acknowledge"_. For instance, at the beginning of some code, you can make a statement saying "part of this code was generated by AI tool XYZ". Or if you use AI to help you interpret your data, you can state somewhere in your output (e.g., your Quarto document), that you used AI to help generate insights/text/etc. Providing this kind of information prevents you from being accused of "cheating" (if someone thinks using AI might be cheating).
+I expect that we will likely reach a point in the very near future where AI is used for pretty much every scientific project and thus nobody will bother to mention it anymore. It will be understood that you used it, but that the final responsibility lies with you.
 
-
-## Available AI tools
-
-The field is changing rapidly. To keep up and have everything in one place [there is a separate unit that discusses different AI tools](../ai-tools/ai-tools.qmd)
+Until then, you should be as transparent and explicit about your AI use as possible. State what you used it for (e.g. coding, draft writing or editing, discussion of analysis plans). And again, you are in charge and responsible.
 
 
 
@@ -170,8 +194,7 @@ The field is changing rapidly. To keep up and have everything in one place [ther
 ::: {.unit-summary}
 # Summary
 
-AI tools can be very useful tools to help you write code and do your data analysis. It is useful to think about what AI tools are and how to interact with them. It is always important to keep in mind the risks and limitations of any tool, including AI.
-
+AI tools can be very useful tools to help you perform modeling and data science projects. Use the tools wisely so that you can both be productive and learn along the way. Remember, in the end you are rsponsible for whatever is part of your project, no matter if you or the AI produced it.
 :::
 <!-- end unit-summary div -->
 
@@ -203,6 +226,7 @@ exams2forms::exams2forms(file = quizzes, title = 'ai-llm-introduction-quiz')
 # Practice
 
 * Try the same task in two AI tools and note differences in results.
+* Go online and look for some AI use guidelines from peer-reviewed journals or scientific societies that interest you.
 
 :::
 <!-- end unit-exercise div -->
