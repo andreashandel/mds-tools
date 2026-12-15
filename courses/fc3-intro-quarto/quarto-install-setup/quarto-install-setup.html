@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,13 +13,10 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -80,14 +77,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-3419ea62b3ca2d77d3d547f86109e84e.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-eaeb381c6b7494c50009502241a4985c.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-3419ea62b3ca2d77d3d547f86109e84e.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-5a2acb6f4ed5aeb23a104ba421924b87.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-b007dadbb6e19905a62e2bbdfb77a783.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-55e9dfbaff69ed681fbd2f190de4027a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-b007dadbb6e19905a62e2bbdfb77a783.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-43791b49e25939f780b5153a5ae81071.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -170,8 +167,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
     <div class="pt-lg-2 mt-2 text-center sidebar-header sidebar-header-stacked">
       <a href="../../../index.html" class="sidebar-logo-link">
-      <img src="../../../assets/images/mds-tools-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
-      <img src="../../../assets/images/mds-tools-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      <img src="../../../assets\images\mds-tools-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../../../assets\images\mds-tools-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
       </a>
       </div>
     <div class="sidebar-menu-container"> 
@@ -312,6 +309,9 @@ Read the text transcript: [Text transcript](quarto-install-setup-transcript.md)
 <h2 class="anchored" data-anchor-id="installing-quarto">Installing Quarto</h2>
 <p>Visit the <a href="https://quarto.org/docs/get-started/">Get started page</a> on the Quarto website to download and install Quarto.</p>
 <p>Install it like you would any other software. If you don’t have administrator rights to your computer, choose the user installation, which hopefully will work without admin rights. If not, you might need to have your admin install Quarto for you.</p>
+<div class="note">
+<p>Positron comes with a built-in version of Quarto. It’s still a good idea to install the latest version of Quarto on your system, so you can use it outside of Positron as well. This is also helpful to allow AI tools to access Quarto.</p>
+</div>
 </section>
 <section id="testingusing-quarto" class="level2">
 <h2 class="anchored" data-anchor-id="testingusing-quarto">Testing/using Quarto</h2>
@@ -350,8 +350,8 @@ Read the text transcript: [Text transcript](quarto-install-setup-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Which command checks the installed Quarto version?</p>
-<div id="webex-2718b426f9a3d59e998d5f724bbdcd4d" class="webex-radiogroup" data-answer="aQcdCE4EHgc7">
-<label><input type="radio" autocomplete="off" name="2718b426f9a3d59e998d5f724bbdcd4d"><span>quarto check</span></label><label><input type="radio" autocomplete="off" name="2718b426f9a3d59e998d5f724bbdcd4d"><span>quarto –help</span></label><label><input type="radio" autocomplete="off" name="2718b426f9a3d59e998d5f724bbdcd4d"><span>quarto render</span></label><label><input type="radio" autocomplete="off" name="2718b426f9a3d59e998d5f724bbdcd4d"><span>quarto –version</span></label>
+<div id="webex-6dff2fac26a9195c8a14dd43dd276f12" class="webex-radiogroup" data-answer="bVRKVh5WTVJv">
+<label><input type="radio" autocomplete="off" name="6dff2fac26a9195c8a14dd43dd276f12"><span>quarto check</span></label><label><input type="radio" autocomplete="off" name="6dff2fac26a9195c8a14dd43dd276f12"><span>quarto –help</span></label><label><input type="radio" autocomplete="off" name="6dff2fac26a9195c8a14dd43dd276f12"><span>quarto render</span></label><label><input type="radio" autocomplete="off" name="6dff2fac26a9195c8a14dd43dd276f12"><span>quarto –version</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -367,8 +367,8 @@ Read the text transcript: [Text transcript](quarto-install-setup-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What does the command <code>quarto check</code> do?</p>
-<div id="webex-255055141e258a9d02433f2b95a00417" class="webex-radiogroup" data-answer="aQUZARkFHQRs">
-<label><input type="radio" autocomplete="off" name="255055141e258a9d02433f2b95a00417"><span>Renders the current document to HTML</span></label><label><input type="radio" autocomplete="off" name="255055141e258a9d02433f2b95a00417"><span>Lists system tools Quarto can use and whether they are available</span></label><label><input type="radio" autocomplete="off" name="255055141e258a9d02433f2b95a00417"><span>Creates a new Quarto project</span></label><label><input type="radio" autocomplete="off" name="255055141e258a9d02433f2b95a00417"><span>Opens the Quarto website in a browser</span></label>
+<div id="webex-5d85f143bfd6f9802dc1202081ae758f" class="webex-radiogroup" data-answer="blQUBEoBGAM/">
+<label><input type="radio" autocomplete="off" name="5d85f143bfd6f9802dc1202081ae758f"><span>Renders the current document to HTML</span></label><label><input type="radio" autocomplete="off" name="5d85f143bfd6f9802dc1202081ae758f"><span>Lists system tools Quarto can use and whether they are available</span></label><label><input type="radio" autocomplete="off" name="5d85f143bfd6f9802dc1202081ae758f"><span>Creates a new Quarto project</span></label><label><input type="radio" autocomplete="off" name="5d85f143bfd6f9802dc1202081ae758f"><span>Opens the Quarto website in a browser</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -384,8 +384,8 @@ Read the text transcript: [Text transcript](quarto-install-setup-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Why would you install TinyTeX when using Quarto?</p>
-<div id="webex-b990dec1d316625d2e345bdb3ea8ba32" class="webex-radiogroup" data-answer="OQgVAEhVTwE5">
-<label><input type="radio" autocomplete="off" name="b990dec1d316625d2e345bdb3ea8ba32"><span>To enable PDF output rendering</span></label><label><input type="radio" autocomplete="off" name="b990dec1d316625d2e345bdb3ea8ba32"><span>To speed up HTML rendering</span></label><label><input type="radio" autocomplete="off" name="b990dec1d316625d2e345bdb3ea8ba32"><span>To install R packages</span></label><label><input type="radio" autocomplete="off" name="b990dec1d316625d2e345bdb3ea8ba32"><span>To edit YAML metadata</span></label>
+<div id="webex-0d11db896b78e297536b325d3584356d" class="webex-radiogroup" data-answer="a1UdAUhSFAlr">
+<label><input type="radio" autocomplete="off" name="0d11db896b78e297536b325d3584356d"><span>To enable PDF output rendering</span></label><label><input type="radio" autocomplete="off" name="0d11db896b78e297536b325d3584356d"><span>To speed up HTML rendering</span></label><label><input type="radio" autocomplete="off" name="0d11db896b78e297536b325d3584356d"><span>To install R packages</span></label><label><input type="radio" autocomplete="off" name="0d11db896b78e297536b325d3584356d"><span>To edit YAML metadata</span></label>
 </div>
 </div>
 <div class="webex-solution">

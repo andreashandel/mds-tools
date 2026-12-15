@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,13 +13,10 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -36,8 +33,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../../../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../../../">
-<link href="../../../courses/fc5-intro-ai/ai-tools/ai-tools.html" rel="next">
-<link href="../../../courses/fc5-intro-ai/ai-introduction/ai-introduction.html" rel="prev">
+<link href="../../../courses/fc5-intro-ai/ai-tools-setup/ai-tools-setup.html" rel="next">
+<link href="../../../courses/fc5-intro-ai/intro-ai-toc.html" rel="prev">
 <link href="../../..//assets/images/mds-tools-favicon.png" rel="icon" type="image/png">
 <script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -45,14 +42,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-3419ea62b3ca2d77d3d547f86109e84e.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-eaeb381c6b7494c50009502241a4985c.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-3419ea62b3ca2d77d3d547f86109e84e.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-5a2acb6f4ed5aeb23a104ba421924b87.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-b007dadbb6e19905a62e2bbdfb77a783.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-55e9dfbaff69ed681fbd2f190de4027a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-b007dadbb6e19905a62e2bbdfb77a783.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-43791b49e25939f780b5153a5ae81071.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -135,8 +132,8 @@ ul.task-list li input[type="checkbox"] {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
     <div class="pt-lg-2 mt-2 text-center sidebar-header sidebar-header-stacked">
       <a href="../../../index.html" class="sidebar-logo-link">
-      <img src="../../../assets/images/mds-tools-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
-      <img src="../../../assets/images/mds-tools-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      <img src="../../../assets\images\mds-tools-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../../../assets\images\mds-tools-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
       </a>
       </div>
     <div class="sidebar-menu-container"> 
@@ -144,13 +141,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc5-intro-ai/intro-ai-toc.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">TOC: A brief introduction to AI</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../courses/fc5-intro-ai/ai-introduction/ai-introduction.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Introduction to AI</span></a>
+ <span class="menu-text">TOC: A brief introduction to LLM AI tools</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -161,7 +152,7 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../../courses/fc5-intro-ai/ai-tools/ai-tools.html" class="sidebar-item-text sidebar-link">
+  <a href="../../../courses/fc5-intro-ai/ai-tools-setup/ai-tools-setup.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Useful AI tools</span></a>
   </div>
 </li>
@@ -198,14 +189,9 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#reading" id="toc-reading" class="nav-link" data-scroll-target="#reading">Reading</a>
   <ul class="collapse">
   <li><a href="#introduction" id="toc-introduction" class="nav-link" data-scroll-target="#introduction">Introduction</a></li>
-  <li><a href="#llm-ai-conceptual-frameworks" id="toc-llm-ai-conceptual-frameworks" class="nav-link" data-scroll-target="#llm-ai-conceptual-frameworks">LLM AI conceptual frameworks</a>
-  <ul class="collapse">
-  <li><a href="#ai-as-the-intern1st-year-graduate" id="toc-ai-as-the-intern1st-year-graduate" class="nav-link" data-scroll-target="#ai-as-the-intern1st-year-graduate">AI as the intern/1st year graduate</a></li>
-  <li><a href="#the-composerconductor-and-the-orchestra" id="toc-the-composerconductor-and-the-orchestra" class="nav-link" data-scroll-target="#the-composerconductor-and-the-orchestra">The composer/conductor and the orchestra</a></li>
-  <li><a href="#ai-as-a-brainstorming-partner" id="toc-ai-as-a-brainstorming-partner" class="nav-link" data-scroll-target="#ai-as-a-brainstorming-partner">AI as a brainstorming partner</a></li>
-  <li><a href="#ai-as-electricity" id="toc-ai-as-electricity" class="nav-link" data-scroll-target="#ai-as-electricity">AI as electricity</a></li>
-  </ul></li>
-  <li><a href="#tips-for-best-practices" id="toc-tips-for-best-practices" class="nav-link" data-scroll-target="#tips-for-best-practices">Tips for best practices</a></li>
+  <li><a href="#the-opportunity-and-danger-of-llm-ai" id="toc-the-opportunity-and-danger-of-llm-ai" class="nav-link" data-scroll-target="#the-opportunity-and-danger-of-llm-ai">The opportunity and danger of LLM AI</a></li>
+  <li><a href="#how-you-should-use-ai" id="toc-how-you-should-use-ai" class="nav-link" data-scroll-target="#how-you-should-use-ai">How you should use AI</a></li>
+  <li><a href="#tips-for-best-ai-practices" id="toc-tips-for-best-ai-practices" class="nav-link" data-scroll-target="#tips-for-best-ai-practices">Tips for best AI practices</a></li>
   <li><a href="#shortcomings-and-dangers-of-ai-tools" id="toc-shortcomings-and-dangers-of-ai-tools" class="nav-link" data-scroll-target="#shortcomings-and-dangers-of-ai-tools">Shortcomings and Dangers of AI Tools</a>
   <ul class="collapse">
   <li><a href="#privacyconfidentiality" id="toc-privacyconfidentiality" class="nav-link" data-scroll-target="#privacyconfidentiality">Privacy/Confidentiality</a></li>
@@ -213,7 +199,6 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#reproducibility" id="toc-reproducibility" class="nav-link" data-scroll-target="#reproducibility">Reproducibility</a></li>
   <li><a href="#ethics-and-etiquette-of-using-ai" id="toc-ethics-and-etiquette-of-using-ai" class="nav-link" data-scroll-target="#ethics-and-etiquette-of-using-ai">Ethics and Etiquette of using AI</a></li>
   </ul></li>
-  <li><a href="#available-ai-tools" id="toc-available-ai-tools" class="nav-link" data-scroll-target="#available-ai-tools">Available AI tools</a></li>
   </ul></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a></li>
   <li><a href="#further-resources" id="toc-further-resources" class="nav-link" data-scroll-target="#further-resources">Further Resources</a></li>
@@ -290,44 +275,42 @@ Read the text transcript: [Text transcript](ai-llm-introduction-transcript.md)
 <h1>Reading</h1>
 <section id="introduction" class="level2">
 <h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
-<p>AI is a broad field, and there are different AI algorithms. You can potentially use some of them to analyze your data. We discussed this in a previous unit. The focus here is on AI tools that can help you in various coding and data analysis tasks.</p>
-<p>Currently, the best tools for that are those based on Large Language Models (LLM). For simplicity, we are going to call them AI tools here, but be aware that there are other AI approaches out there. The focus is on using them to help with modeling and data science projects.</p>
+<p>AI tools are changing the way we do a lot of things. Here, we only discuss their use for data science and modeling (DSM) projects. For such projects, AI tools can come into play in two ways. The first way is to use these tools as part of the modeling and analysis approach. For instance one could use neural nets to analyze data or implement physics-informed neural networks for specific modeling tasks. This short course will <strong>not</strong> discuss these topics. We will fully focus on the second way to use AI tools, namely using LLM based AI to help with things like coding, data analysis, and overall project work.</p>
+<p>Currently, the best tools for that are those based on Large Language Models (LLM). For simplicity, we are going to just call them AI tools here. The focus is on using them to help with modeling and data science projects.</p>
 </section>
-<section id="llm-ai-conceptual-frameworks" class="level2">
-<h2 class="anchored" data-anchor-id="llm-ai-conceptual-frameworks">LLM AI conceptual frameworks</h2>
-<p>AI, and especially generative AI like LLMs are very new tools. Everyone is still trying to figure out how to use them, what they mean for the future, etc. While one can obviously use these tools without much further thought, it can be helpful to think about them in a conceptual way to have a potentially useful framework of interaction. Below are a few conceptual frameworks that I have heard from others or that I’ve been thinking about.</p>
-<section id="ai-as-the-intern1st-year-graduate" class="level3">
-<h3 class="anchored" data-anchor-id="ai-as-the-intern1st-year-graduate">AI as the intern/1st year graduate</h3>
-<p>This view comes up repeatedly. The idea is that you should think of LLM AI tools as being good at tasks that an intern, or a new worker could do without too much training. For example, asking an AI LLM tool to solve world hunger is not a good idea. However, asking it to give you a list of countries where malnutrition is the worst and a summary of likely reasons for that, is a task where it will probably produce a result that you can use as starting point for whatever your larger project is.</p>
-<p>What that means is that to get the most out of the AI, you should break your tasks into manageable, well-prescribed bits, and ask the AI to tackle each one. The more details and instructions you provide, the more likely you will get something useful.</p>
-</section>
-<section id="the-composerconductor-and-the-orchestra" class="level3">
-<h3 class="anchored" data-anchor-id="the-composerconductor-and-the-orchestra">The composer/conductor and the orchestra</h3>
-<p>Similar to the intern idea, one can think of the AI as a very versatile tool that can do many things, kinda like an orchestra. As a composer or conductor, you don’t need to be able to play each instrument of the orchestra. But you do need to know enough about each instrument to compose meaningful instructions as to what everyone should play, and you should know what to expect, so when you tell the trumpets to play a certain tune, you should be able to assess if what they produce is what you have in mind, and correct as needed.</p>
-<p>I like this analogy because it not only describes the role of the AI, but also the role of the user. To use the AI effectively, you need to know enough about what it can do, and how to instruct it properly, to get useful output. You also need to be able to critically assess what the AI produces, and correct as needed.</p>
-<p>Of course, this analogy goes beyond AI tools. We can say the same about other complex tools, for instance the <code>R</code> programming language or a car. You don’t need to understand all the details of how these complex systems work under the hood (unless you want to become a full-time programmer or car mechanic), but you do need to know enough to give useful instructions, use them effectively, and critically assess what the machine returns and correct as needed.</p>
-</section>
-<section id="ai-as-a-brainstorming-partner" class="level3">
-<h3 class="anchored" data-anchor-id="ai-as-a-brainstorming-partner">AI as a brainstorming partner</h3>
-<p>While AI is very good in doing specific, well-prescribed tasks, it can also be useful as a type of sparring partner or brainstorming device. You can throw ideas at the AI that are more open-ended, and ask it to provide its thoughts. Then you can iterate and that way possibly explore a topic and various options much faster than if you just thought about it yourself. This doesn’t always lead to good results, but it’s so quick and easy, it’s often worth a try. Note that if you use AI in this way, you would interact with it differently compared to the above approach. To get specific work done, e.g.&nbsp;getting the AI to write you a piece of code, you want to be as specific and detailed as possible. You will often provide very long prompts. In contrast, if you use AI as brainstorming partner, you can have shorter, more vague prompts and do more of a back and forth. Just be clear what you are trying to accomplish and adjust your interactions accordingly.</p>
-</section>
-<section id="ai-as-electricity" class="level3">
-<h3 class="anchored" data-anchor-id="ai-as-electricity">AI as electricity</h3>
-<p>It seems to me that long-term, AI is going to be a bit like electricity. It’s going to be everywhere, it will power a lot of the environment around us, and it will become both more ubiquitous and possibly also more invisible. We use electricity all the time, and we rarely think about it. AI might become that way. We need to be prepared to have it be part of everything in the not-too-distance future.</p>
-</section>
-</section>
-<section id="tips-for-best-practices" class="level2">
-<h2 class="anchored" data-anchor-id="tips-for-best-practices">Tips for best practices</h2>
-<p>Here are some suggestions on how to use the LLM AI tools as efficiently as possible.</p>
+<section id="the-opportunity-and-danger-of-llm-ai" class="level2">
+<h2 class="anchored" data-anchor-id="the-opportunity-and-danger-of-llm-ai">The opportunity and danger of LLM AI</h2>
+<p>AI tools are still fairly new, and are evolving rapidly. It is very likely that soon, no modeling and data science project will be done without them. The important part is to figure out how to use these tools in a maximally efficient, productive and responsible manner.</p>
+<p>There is obviously vast opportunity for AI to make work faster and better. A major challenge is that to use AI tools most effectively, one needs to know enough about the topic to assess the outputs that AI produces. The question is: How does one learn enough about a topic to be able to direct and supervise AI, while at the same time using AI from the start.</p>
+<p>There are two approaches to AI use that I believe are not ideal:</p>
 <ul>
-<li><p>Use them a lot. The more you use them, the better you will get at it, and the more you will understand what they can and cannot do.</p></li>
-<li><p>Think carefully about what exactly you want to the AI to accomplish and provide instructions that are as detailed and specific as possible. These days, this is often called <strong>prompt engineering</strong>.</p></li>
-<li><p>Iterate. Often the first version you get from the AI will not exactly what you want. You can try to ask the AI to rewrite/change/fix things. Or you can manually edit the code, which you can then use as input to ask the AI to make further changes.</p></li>
-<li><p>Try different tools. Performance between tools from competing companies, or even different AI models from the same company, can produce widely varying results. If one tool does not give you a satisfactory answer, try another one.</p></li>
-<li><p>When you use AI to help with coding, ask the AI to add a lot of comments into the code to explain what each line of code does.</p></li>
-<li><p>Ask the AI to explain its reasoning, make it provide references, ask it to give specific examples. All of this helps you understand what the AI is doing, and helps you assess if the output makes sense.</p></li>
-<li><p>Break down big tasks into smaller tasks. Ask the AI to solve these smaller tasks individually and then pull things together.</p></li>
-<li><p>Cite as appropriate. If in doubt, include more information (e.g., prompts).</p></li>
+<li>Aske AI to do it all, trust that it does it right, without having the skill and knowledge to assess what it produces.</li>
+<li>Do everything without AI until you have mastered the material, only then turn on AI.</li>
+</ul>
+<p>The first approach might be fast initially, but at some point it will likely fail badly if AI does something that doesn’t make sense and you are not able to figure it out. The second approach is just too slow, and prevents you from learning how to use AI tools in the best way possible. In this age of AI, it is important that you use these tools from the start.</p>
+</section>
+<section id="how-you-should-use-ai" class="level2">
+<h2 class="anchored" data-anchor-id="how-you-should-use-ai">How you should use AI</h2>
+<p>In my opinion the best approach is to think of AI as a mix of assistant and tutor. Ask it to help with certain tasks, but then also ask it to explain why it suggests or does things a certain way, so you can learn.</p>
+<p>For instance, if you have a dataset you want to analyze, you can ask AI what statistical approaches it suggests. The next step should then be to ask why it suggests certain approaches, what the advantages and disadvantages are, etc. At some point, you might also want to ask for references, e.g.&nbsp;to places like Wikipedia and/or the peer-reviewed literature. Question it until you feel comfortable that you understand things enough that you can take responsibility. <strong>The AI told me so</strong> is not a valid excuse for doing something dumb. In the end, it’s your work, and you need to stand behind it, even if you used AI help (which you should).</p>
+<p>Similarly, if you are coding, you can ask the AI to write certain parts of code for you, and document it well. Then read through the code, make sure you understand it. If you don’t, ask for explanations. Continue until you feel comfortable and can take responsibility.</p>
+<p>For things like coding (or writing), it is sometimes also useful to start with a “blank page” even if that means things are going slower. Real learning usually happens only if there is some friction, and the friction of having to write code or text “from scratch” can be helpful in learning. Find a balance. Getting stuck too long on a dumb coding mistake (e.g.&nbsp;you forgot to close some parantheses) is probably just a waste of time, better to ask AI to find the problem and fix it. But some struggles can be useful.</p>
+<p>Note that if it feels easy, you are likely not learning. If it feels too hard and you are overwhelmed, you are likely also not learning best. Always strive for a spot where there’s some friction, where you have to pay full attention and at times struggle a bit to wrap your head around things. At the same time, you want to feel that you are making progress, not spinning your wheels.</p>
+</section>
+<section id="tips-for-best-ai-practices" class="level2">
+<h2 class="anchored" data-anchor-id="tips-for-best-ai-practices">Tips for best AI practices</h2>
+<p>Here are some suggestions on how to use the AI tools as efficiently as possible.</p>
+<ul>
+<li><p>Use AI. The more you use these tools, the better you will get at it, and the more you will understand what they can and cannot do.</p></li>
+<li><p>Plan. Think carefully about what exactly you want the AI to accomplish and provide instructions that are as detailed and specific as possible. You can also use AI to help with planning.</p></li>
+<li><p>Iterate. Often the first version you get from the AI will not exactly what you want. Ask the AI to rewrite/change/fix things. Or you can manually edit, then ask the AI to jump back in.</p></li>
+<li><p>Modularize. Break down big tasks into smaller tasks. Ask the AI to solve these smaller tasks individually and then pull things together.</p></li>
+<li><p>Document. Ask AI to explain what it’s doing, make it add comments to any code it writes. Keep a track record of decisions.</p></li>
+<li><p>Learn. Use the AI to help you learn new topics. Ask it to explain what it does or suggests. Ask it to give specific examples. All of this helps you understand what the AI is doing, and helps you assess if the output makes sense.</p></li>
+<li><p>Question. Ask the AI to explain and justify what it does. If useful, ask it to provide references.</p></li>
+<li><p>Review. Before anything is accepted, make sure you review it at a level that you need to take responsibility for the results.</p></li>
+<li><p>Experiment. Performance between tools from competing companies, or even different AI models from the same company, can produce widely varying results. If one tool does not give you a satisfactory answer, try another one.</p></li>
+<li><p>Disclose. Be clear and transparent about the way you use AI.</p></li>
 </ul>
 </section>
 <section id="shortcomings-and-dangers-of-ai-tools" class="level2">
@@ -342,8 +325,11 @@ Read the text transcript: [Text transcript](ai-llm-introduction-transcript.md)
 </section>
 <section id="wrong-answers" class="level3">
 <h3 class="anchored" data-anchor-id="wrong-answers">Wrong answers</h3>
-<p>We are all aware of hallucinations, the tendency of AI tools to sometimes make up things and present wrong information in generally very convincing ways. It is always important to check the output you get from an AI tool. This is especially true when you use AI to help with data analysis. If the AI gives you code, make sure to understand what the code does, and check that it does what you want it to do. If the AI gives you text, check that the information is correct. If the AI gives you numbers, check that they make sense.</p>
-<p>While non-working code created by an AI tool is annoying, it is easy to recognize. More dangerous is code that sees to work, and looks like it’s doing the right thing, but has critical flaws that lead to wrong results. If you use AI to write code, make sure you check and understand the code you are given.</p>
+<p>AI has gotten very good very quickly, so obviously dumb errors have become rare. But at times, it still fails. For instance it might write code that seems to work, but some critical bit is not doing what it is supposed to do.</p>
+<p>Or it might suggest and implement a data analysis method that is just not quite the right approach for the problem you are trying to solve.</p>
+<p>AI might cite references that seems to be correct, but once you read the reference, you realize that while they talk about topic X, the main point is really topic Y and AI didn’t quite cite the paper correctly (also not uncommon when humans cite papers).</p>
+<p>A still common occurence is that AI produces something that is not technically wrong, but just “off the mark”. For instance the statistical approach it suggests is just too complex given the available data. Or the way it writes some text, e.g.&nbsp;a draft for a manuscript background section, is correct but convoluted and confusing and not to the point. People currently say that AI lacks <em>taste</em>, i.e.&nbsp;the ability to discern between correct but mediocre and high quality ways of doing things.</p>
+<p>All of this means that in the end, you need to take responsibility. The best practices outlined above will help.</p>
 </section>
 <section id="reproducibility" class="level3">
 <h3 class="anchored" data-anchor-id="reproducibility">Reproducibility</h3>
@@ -352,20 +338,16 @@ Read the text transcript: [Text transcript](ai-llm-introduction-transcript.md)
 <section id="ethics-and-etiquette-of-using-ai" class="level3">
 <h3 class="anchored" data-anchor-id="ethics-and-etiquette-of-using-ai">Ethics and Etiquette of using AI</h3>
 <p>The ethics of AI being trained on data that might be owned by others is a major issue we are not discussing here.</p>
-<p>The question of ethics or etiquette for using AI as part of your work is a different matter, and seems to be very much in flux. We usually don’t cite or acknowledge if we got help from Google, StackOverflow, or a book when we write code. But we do - or should - acknowledge if we copy text or whole chunks of code from somewhere.</p>
-<p>It is currently unclear how to cite or acknowledge AI help. It is likely that very soon, AI support is so common that it is simply assumed to be part of the set of tools. Similarly to people mentioning they used R or Python to do their analysis, individuals might mention that they used certain AI tools. Or they will become so common and foundational that nobody mentions them anymore. Similarly to almost nobody mentioning the operating system (Windows/MAc/Linux/etc.) they you use for their work.</p>
-<p>For now, it might make sense to follow the guideline of <em>“if in doubt, cite/acknowledge”</em>. For instance, at the beginning of some code, you can make a statement saying “part of this code was generated by AI tool XYZ”. Or if you use AI to help you interpret your data, you can state somewhere in your output (e.g., your Quarto document), that you used AI to help generate insights/text/etc. Providing this kind of information prevents you from being accused of “cheating” (if someone thinks using AI might be cheating).</p>
+<p>The question of ethics or etiquette for using AI as part of your work is a different matter, and seems to be very much in flux.</p>
+<p>It is likely that very soon, AI support is so common that it is simply assumed to be part of the set of tools. Similarly to people mentioning they used R or Python to do their analysis, individuals might mention that they used certain AI tools. Or they will become so common and foundational that nobody mentions them anymore. Similarly to almost nobody mentioning the operating system (Windows/MAc/Linux/etc.) they you use for their work.</p>
+<p>Until then, you should be as transparent and explicit about your AI use as possible. State what you used it for (e.g.&nbsp;coding, draft writing or editing, discussion of analysis plans). And again, you are in charge and responsible.</p>
 </section>
-</section>
-<section id="available-ai-tools" class="level2">
-<h2 class="anchored" data-anchor-id="available-ai-tools">Available AI tools</h2>
-<p>The field is changing rapidly. To keep up and have everything in one place <a href="../../../courses/fc5-intro-ai/ai-tools/ai-tools.html">there is a separate unit that discusses different AI tools</a></p>
 </section>
 </section>
 <!-- end unit-reading div -->
 <section id="summary" class="level1 unit-summary">
 <h1>Summary</h1>
-<p>AI tools can be very useful tools to help you write code and do your data analysis. It is useful to think about what AI tools are and how to interact with them. It is always important to keep in mind the risks and limitations of any tool, including AI.</p>
+<p>AI tools are very useful for MDS projects. Use the tools wisely so that you can both be productive and learn along the way. Remember, in the end you are rsponsible for whatever is part of your project, no matter if you or the AI produced it.</p>
 </section>
 <!-- end unit-summary div -->
 <section id="further-resources" class="level1 unit-resources">
@@ -380,8 +362,8 @@ Read the text transcript: [Text transcript](ai-llm-introduction-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What is the main focus of this unit on LLM AI tools?</p>
-<div id="webex-1431daaebc8f827d3b5d1ad5d703465a" class="webex-radiogroup" data-answer="agQfAEhRTVU/">
-<label><input type="radio" autocomplete="off" name="1431daaebc8f827d3b5d1ad5d703465a"><span>Training neural networks from scratch</span></label><label><input type="radio" autocomplete="off" name="1431daaebc8f827d3b5d1ad5d703465a"><span>Using AI tools to help with coding and data analysis tasks</span></label><label><input type="radio" autocomplete="off" name="1431daaebc8f827d3b5d1ad5d703465a"><span>Building GPUs for AI workloads</span></label><label><input type="radio" autocomplete="off" name="1431daaebc8f827d3b5d1ad5d703465a"><span>Designing new AI algorithms</span></label>
+<div id="webex-dc7065d5640f8c09a34893e6f4f352b9" class="webex-radiogroup" data-answer="P1MbARoFSAVr">
+<label><input type="radio" autocomplete="off" name="dc7065d5640f8c09a34893e6f4f352b9"><span>Training neural networks from scratch</span></label><label><input type="radio" autocomplete="off" name="dc7065d5640f8c09a34893e6f4f352b9"><span>Using AI tools to help with coding and data analysis tasks</span></label><label><input type="radio" autocomplete="off" name="dc7065d5640f8c09a34893e6f4f352b9"><span>Building GPUs for AI workloads</span></label><label><input type="radio" autocomplete="off" name="dc7065d5640f8c09a34893e6f4f352b9"><span>Designing new AI algorithms</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -397,8 +379,8 @@ Read the text transcript: [Text transcript](ai-llm-introduction-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Which risk is highlighted when sharing data with AI tools?</p>
-<div id="webex-79f0619abbc1f80749e8f6e3041c308c" class="webex-radiogroup" data-answer="bAlKARoBFVE/">
-<label><input type="radio" autocomplete="off" name="79f0619abbc1f80749e8f6e3041c308c"><span>Data is always deleted immediately.</span></label><label><input type="radio" autocomplete="off" name="79f0619abbc1f80749e8f6e3041c308c"><span>Data may be stored on company servers and used for training.</span></label><label><input type="radio" autocomplete="off" name="79f0619abbc1f80749e8f6e3041c308c"><span>Data becomes public automatically.</span></label><label><input type="radio" autocomplete="off" name="79f0619abbc1f80749e8f6e3041c308c"><span>Data cannot be processed by AI tools.</span></label>
+<div id="webex-5ac13080deb60dd4166255925f0308ed" class="webex-radiogroup" data-answer="blFPAB8AFAA5">
+<label><input type="radio" autocomplete="off" name="5ac13080deb60dd4166255925f0308ed"><span>Data is always deleted immediately.</span></label><label><input type="radio" autocomplete="off" name="5ac13080deb60dd4166255925f0308ed"><span>Data may be stored on company servers and used for training.</span></label><label><input type="radio" autocomplete="off" name="5ac13080deb60dd4166255925f0308ed"><span>Data becomes public automatically.</span></label><label><input type="radio" autocomplete="off" name="5ac13080deb60dd4166255925f0308ed"><span>Data cannot be processed by AI tools.</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -414,8 +396,8 @@ Read the text transcript: [Text transcript](ai-llm-introduction-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Why can results from AI tools be hard to reproduce?</p>
-<div id="webex-dd8768dc2267b39d1f8e7d654a3da3c6" class="webex-radiogroup" data-answer="P1QUBhoISFNv">
-<label><input type="radio" autocomplete="off" name="dd8768dc2267b39d1f8e7d654a3da3c6"><span>AI tools never change.</span></label><label><input type="radio" autocomplete="off" name="dd8768dc2267b39d1f8e7d654a3da3c6"><span>AI tools can be updated and have randomness in outputs.</span></label><label><input type="radio" autocomplete="off" name="dd8768dc2267b39d1f8e7d654a3da3c6"><span>AI tools only run on local machines.</span></label><label><input type="radio" autocomplete="off" name="dd8768dc2267b39d1f8e7d654a3da3c6"><span>AI tools always use fixed seeds.</span></label>
+<div id="webex-601195c11b345c2818c3f97a0e083bb4" class="webex-radiogroup" data-answer="bQAdABUFTwFs">
+<label><input type="radio" autocomplete="off" name="601195c11b345c2818c3f97a0e083bb4"><span>AI tools never change.</span></label><label><input type="radio" autocomplete="off" name="601195c11b345c2818c3f97a0e083bb4"><span>AI tools can be updated and have randomness in outputs.</span></label><label><input type="radio" autocomplete="off" name="601195c11b345c2818c3f97a0e083bb4"><span>AI tools only run on local machines.</span></label><label><input type="radio" autocomplete="off" name="601195c11b345c2818c3f97a0e083bb4"><span>AI tools always use fixed seeds.</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -434,6 +416,7 @@ Read the text transcript: [Text transcript](ai-llm-introduction-transcript.md)
 <h1>Practice</h1>
 <ul>
 <li>Try the same task in two AI tools and note differences in results.</li>
+<li>Go online and look for some AI use guidelines from peer-reviewed journals or scientific societies that interest you.</li>
 </ul>
 </section>
 <!-- end unit-exercise div -->
@@ -2018,12 +2001,12 @@ window.onload = function() {
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../../../courses/fc5-intro-ai/ai-introduction/ai-introduction.html" class="pagination-link" aria-label="Introduction to AI">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Introduction to AI</span>
+      <a href="../../../courses/fc5-intro-ai/intro-ai-toc.html" class="pagination-link" aria-label="TOC: A brief introduction to LLM AI tools">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">TOC: A brief introduction to LLM AI tools</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../../../courses/fc5-intro-ai/ai-tools/ai-tools.html" class="pagination-link" aria-label="Useful AI tools">
+      <a href="../../../courses/fc5-intro-ai/ai-tools-setup/ai-tools-setup.html" class="pagination-link" aria-label="Useful AI tools">
         <span class="nav-page-text">Useful AI tools</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>

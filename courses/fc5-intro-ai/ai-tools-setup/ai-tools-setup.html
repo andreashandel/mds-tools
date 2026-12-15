@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,13 +13,10 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -45,14 +42,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-3419ea62b3ca2d77d3d547f86109e84e.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-eaeb381c6b7494c50009502241a4985c.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-3419ea62b3ca2d77d3d547f86109e84e.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-5a2acb6f4ed5aeb23a104ba421924b87.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-b007dadbb6e19905a62e2bbdfb77a783.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-55e9dfbaff69ed681fbd2f190de4027a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-b007dadbb6e19905a62e2bbdfb77a783.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-43791b49e25939f780b5153a5ae81071.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -123,7 +120,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../../courses/fc5-intro-ai/ai-tools/ai-tools.html">Useful AI tools</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../../courses/fc5-intro-ai/ai-tools-setup/ai-tools-setup.html">Useful AI tools</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -135,8 +132,8 @@ ul.task-list li input[type="checkbox"] {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
     <div class="pt-lg-2 mt-2 text-center sidebar-header sidebar-header-stacked">
       <a href="../../../index.html" class="sidebar-logo-link">
-      <img src="../../../assets/images/mds-tools-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
-      <img src="../../../assets/images/mds-tools-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      <img src="../../../assets\images\mds-tools-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../../../assets\images\mds-tools-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
       </a>
       </div>
     <div class="sidebar-menu-container"> 
@@ -144,13 +141,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc5-intro-ai/intro-ai-toc.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">TOC: A brief introduction to AI</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../courses/fc5-intro-ai/ai-introduction/ai-introduction.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Introduction to AI</span></a>
+ <span class="menu-text">TOC: A brief introduction to LLM AI tools</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -161,7 +152,7 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../../courses/fc5-intro-ai/ai-tools/ai-tools.html" class="sidebar-item-text sidebar-link active">
+  <a href="../../../courses/fc5-intro-ai/ai-tools-setup/ai-tools-setup.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text">Useful AI tools</span></a>
   </div>
 </li>
@@ -199,8 +190,10 @@ ul.task-list li input[type="checkbox"] {
   <ul class="collapse">
   <li><a href="#introduction" id="toc-introduction" class="nav-link" data-scroll-target="#introduction">Introduction</a></li>
   <li><a href="#main-llm-ai-tools" id="toc-main-llm-ai-tools" class="nav-link" data-scroll-target="#main-llm-ai-tools">Main LLM AI tools</a></li>
-  <li><a href="#positron-ai-tools" id="toc-positron-ai-tools" class="nav-link" data-scroll-target="#positron-ai-tools">Positron AI tools</a></li>
-  <li><a href="#r-llm-ai-tools" id="toc-r-llm-ai-tools" class="nav-link" data-scroll-target="#r-llm-ai-tools">R LLM AI tools</a></li>
+  <li><a href="#posit-assistant" id="toc-posit-assistant" class="nav-link" data-scroll-target="#posit-assistant">Posit Assistant</a></li>
+  <li><a href="#positron-ai-extensions" id="toc-positron-ai-extensions" class="nav-link" data-scroll-target="#positron-ai-extensions">Positron AI Extensions</a></li>
+  <li><a href="#ai-tools-outside-positron" id="toc-ai-tools-outside-positron" class="nav-link" data-scroll-target="#ai-tools-outside-positron">AI tools outside Positron</a></li>
+  <li><a href="#recommended-setup" id="toc-recommended-setup" class="nav-link" data-scroll-target="#recommended-setup">Recommended setup</a></li>
   </ul></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a></li>
   <li><a href="#further-resources" id="toc-further-resources" class="nav-link" data-scroll-target="#further-resources">Further Resources</a></li>
@@ -234,7 +227,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="overview" class="level1 unit-overview">
 <h1>Overview</h1>
 <p>This is a brief introduction to some currently available LLM AI tools useful for coding and data analysis tasks, especially within our tool stack.</p>
-<p>This is a quickly changing area, so be sure to explore and try out new tools as they become available.</p>
+<p>This is a rapidly changing area, so be sure to explore and try out new tools as they become available.</p>
 </section>
 <!-- end unit-overview div -->
 <section id="goals" class="level1 unit-goals">
@@ -278,28 +271,38 @@ Read the text transcript: [Text transcript](ai-tools-transcript.md)
 <h1>Reading</h1>
 <section id="introduction" class="level2">
 <h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
-<p>It seems that every month a new LLM AI tool is announced. They keep getting better fairly rapidly. As you use these tools, it’s definitely useful to play around and explore.</p>
-<p>The following sections describe some of the currently available LLM AI tools, with a focus on our topic of modeling and data science, and our tool stack of R, Quarto and Positron.</p>
+<p>As with the underlying AI tools, the way to use them is changing rapidly. This is a brief exploration of setting up and using tools for MDS projects, with a focus on our tool stack of R, Quarto and Positron. It is important to explore and stay on top, as things keep evolving quickly.</p>
 </section>
 <section id="main-llm-ai-tools" class="level2">
 <h2 class="anchored" data-anchor-id="main-llm-ai-tools">Main LLM AI tools</h2>
-<p>Currently, the main LLM AI tools that are widely used are from OpenAI (ChatGPT), Google (Gemini) and Anthropic (Claude). Microsoft is using versions of OpenAI’s models in their Copilot. Other tools from Meta (LLaMA) and others also exist, but are less widely used at this point in time.</p>
+<p>Currently, the main LLM AI tools that are widely used are from OpenAI (ChatGPT), Google (Gemini) and Anthropic (Claude). Microsoft also has Copilot Other tools exist, including open source tools.</p>
 <p>Almost all of the major players provide free access to their less powerful models, and paid access to their more powerful ones. The more powerful ones tend to be much better, so in general, trying to get access to those flagship models is a good idea. That said, even the free ones can be quite useful.</p>
+<p>For open source tools, one still needs a server to run them, and that for most people requires a subscription to some service (e.g.&nbsp;Positron’s <em>Posit AI Pass</em> through the <em>Posit Assistant</em>).</p>
+<p><strong>It is important to use a tool that has <em>agentic</em> abilities. That means the AI tool should be set up such that it can directly work in your project and can access and write/edit/change files and folders inside the project. Without this ability, the performance of the AI tool will be severly limited.</strong></p>
 </section>
-<section id="positron-ai-tools" class="level2">
-<h2 class="anchored" data-anchor-id="positron-ai-tools">Positron AI tools</h2>
-<p>One of the great features of Positron is that it provides great AI integration. It comes with a built-in AI assistant that you can use to get help with coding and data analysis tasks. You can access it by clicking on the <em>Positron Assistant</em> icon in the left sidebar.</p>
-<p>You will have to configure the assistant to work with a specific LLM model. The assistant is under rapid development. It therefore doesn’t make too much sense to provide details here that will likely be outdated soon. Instead, please <a href="https://positron.posit.co/assistant.html">check the official Positron AI assistant documentation</a> for detailed and up-to-date information.</p>
-<p>It is worth pointing out that tools like the Positron AI assistant interact with LLM models via APIs. This means that to use them, you will typically need a paid account with the provider of the LLM model you want to use. More confusingly, even if you have a paid subscription account, the API use can cost extra (but not always, things are changing rapidly). Fortunately, it has become quite cheap to use these APIs, but it is still something to be aware of. Always check the pricing information of the provider you are using.</p>
-<p>If you are a student and qualify for the <a href="https://education.github.com/pack">GitHub student developer pack</a> you get GitHub Pro, which comes with the GitHub Copilot AI. This is one of the AI tools supported by Positron’s AI assistant. Thus, this is a free way to get access to an LLM AI tool that works nicely within Positron.</p>
-<p>Positron also supports other AI tools through extensions. There is for instance an extension for ChatGPT’s Codex tool and Claude’s Code tool. It is very easy to install and activate these extensions, which you can then access through the left sidebar. Really the only barrier is that you’ll need an account with the provider of the LLM model you want to use, and will likely need to pay for use.</p>
-<p>Another interesting extension is <a href="https://positron.posit.co/databot.html">DataBot</a> which allows you to use LLM AI tools to interactively explore datasets.</p>
+<section id="posit-assistant" class="level2">
+<h2 class="anchored" data-anchor-id="posit-assistant">Posit Assistant</h2>
+<p>One of the great features of Positron is that it provides AI integration. It comes with a built-in AI assistant that you can use to get help with coding and data analysis tasks. You can access it by clicking on the <em>Posit Assistant</em> icon in the left sidebar.</p>
+<p>The assistant is under rapid development. Please <a href="https://assistant.posit.co/">check the official Posit AI assistant documentation</a> for detailed and up-to-date information. To use Posit Assistant, you need to have a subscription to some AI model provider. Posit itself provides access through their (paid) <a href="https://posit.ai/">Posit AI Pass</a>. Posit Assitant also supports <a href="https://assistant.posit.co/docs/getting-started/providers/">many other models</a>.</p>
+<p>If you are a student and qualify for the <a href="https://education.github.com/pack">GitHub student developer pack</a> you get GitHub Pro, which comes with the GitHub Copilot AI. This is one of the AI tools supported by Posit Assistant. Thus, this is a free way to get access to an LLM AI tool that works within Positron. Throught GitHub Copilot, you can get access to several providers such as ChatGPT Codex and Claude Code.</p>
 </section>
-<section id="r-llm-ai-tools" class="level2">
-<h2 class="anchored" data-anchor-id="r-llm-ai-tools">R LLM AI tools</h2>
-<p>R has several packages that allow you to interact with LLM AI tools from within R. The most comprehensive and best supported one is probably the <a href="https://ellmer.tidyverse.org/"><code>ellmer</code> R package</a> developed by Posit. It provides a unified interface to several LLM AI tools. The <code>ellmer</code> website has good tutorials and documentation to get you started.</p>
-<p>Another interesting package is the <a href="https://posit-dev.github.io/btw/">btw package</a> which allows you to give the AI model context information.</p>
-<p>The <a href="https://vitals.tidyverse.org/">vitals R package</a> is another interesting package. It helps you assess the quality of responses you get from different LLM tools. Especially if you plan on building workflows around LLM AI tools (e.g.&nbsp;agentic approaches), this is an important aspect to consider.</p>
+<section id="positron-ai-extensions" class="level2">
+<h2 class="anchored" data-anchor-id="positron-ai-extensions">Positron AI Extensions</h2>
+<p>Positron also supports other AI tools through <em>Extensions</em>. There is for instance an extension for ChatGPT’s Codex tool and Claude’s Code tool. It is very easy to install and activate these extensions. Just make sure you install the official extensions, i.e.&nbsp;Claude Code from Anthropic or Codex from OpenAI. Once you installed the extensions and logged in, you can then access the AI models through a sidebar inside Positron. The problem is that you’ll need an account with the provider of the LLM model you want to use, and will likely need to pay for use, either per token or through a subscription. The free accounts with either provider do not work for this.</p>
+<p>Note that this use removes the <em>Posit Assistant</em> layer. This means the AI might behave differently, even if you use the same model (e.g.&nbsp;Claude Code through the Extension versus through Posit Assistant). It might be worth experimenting to decide if you prefer to go through the Posit Assistant or not.</p>
+</section>
+<section id="ai-tools-outside-positron" class="level2">
+<h2 class="anchored" data-anchor-id="ai-tools-outside-positron">AI tools outside Positron</h2>
+<p>At this point, the main providers have apps you can install that give you access to their agentic tools like ChatGPT Codex and Claude Code. If you use these tools in Codex/Code mode and point them to your project repository, they can do work in the same way as they would do if you used them through the Positron extension. The experience and results you get should be pretty much the same. The only difference is the setup. If you use the Positron extension, it’s all inside the same app, but the AI only lives in an often small window inside Positron. If you use the stand-alone app, you will have to switch back and forth between Positron and the app, but you get a full window in which to interact with the AI.</p>
+</section>
+<section id="recommended-setup" class="level2">
+<h2 class="anchored" data-anchor-id="recommended-setup">Recommended setup</h2>
+<p>Unfortunately, UGA currently does not provide all students with a subscription to one of the AI models that includes the ability to use it in agentic mode, i.e.&nbsp;one of the ways just described. Some students have been able to get such a subscription to a UGA pilot program, but it’s not universal. The current recommendations for AI setup for this class are as follows:</p>
+<ul>
+<li>If you have access to one of the premium models through UGA (ChatGPT Codex or Claude Code, unfortunately, UGA’s Google Gemini subscription doesn’t work), use it.</li>
+<li>Get the GitHub Pro student account with Copilot, the connect Copilot inside Posit Assistant and use one of the available models.</li>
+<li>Subscribe to one of the premium providers yourself, and use it through Posit Assistant or the Positron extension. I recommend either Claude Code or ChatGPT Codex or Posit’s own Posit AI Pass. If you do this, make sure you use the agentic mode of the tool, so it can work directly in your project.</li>
+</ul>
 </section>
 </section>
 <!-- end unit-reading div -->
@@ -312,9 +315,6 @@ Read the text transcript: [Text transcript](ai-tools-transcript.md)
 <h1>Further Resources</h1>
 <ul>
 <li><a href="https://positron.posit.co/assistant.html">Positron AI Assistant documentation</a></li>
-<li><a href="https://ellmer.tidyverse.org/">ellmer R package</a></li>
-<li><a href="https://posit-dev.github.io/btw/">btw R package</a></li>
-<li><a href="https://positron.posit.co/databot.html">Positron DataBot extension</a></li>
 </ul>
 </section>
 <!-- end unit-resources div -->
@@ -323,8 +323,8 @@ Read the text transcript: [Text transcript](ai-tools-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Which tool is described as allowing file uploads in its free version?</p>
-<div id="webex-0d6d0b15f5666d30608f17bcc0b18a63" class="webex-radiogroup" data-answer="a1QaVRxSHQU7">
-<label><input type="radio" autocomplete="off" name="0d6d0b15f5666d30608f17bcc0b18a63"><span>ChatGPT 3.5</span></label><label><input type="radio" autocomplete="off" name="0d6d0b15f5666d30608f17bcc0b18a63"><span>Claude</span></label><label><input type="radio" autocomplete="off" name="0d6d0b15f5666d30608f17bcc0b18a63"><span>Bing Chat</span></label><label><input type="radio" autocomplete="off" name="0d6d0b15f5666d30608f17bcc0b18a63"><span>GitHub Copilot</span></label>
+<div id="webex-e175db3c689d3d2825bd7fd364295cb8" class="webex-radiogroup" data-answer="PgEbBEhSH1Nr">
+<label><input type="radio" autocomplete="off" name="e175db3c689d3d2825bd7fd364295cb8"><span>ChatGPT 3.5</span></label><label><input type="radio" autocomplete="off" name="e175db3c689d3d2825bd7fd364295cb8"><span>Claude</span></label><label><input type="radio" autocomplete="off" name="e175db3c689d3d2825bd7fd364295cb8"><span>Bing Chat</span></label><label><input type="radio" autocomplete="off" name="e175db3c689d3d2825bd7fd364295cb8"><span>GitHub Copilot</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -340,8 +340,8 @@ Read the text transcript: [Text transcript](ai-tools-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What is one reason to turn off Copilot indexing in RStudio?</p>
-<div id="webex-89a650e340031d2cc149d16bd7342a80" class="webex-radiogroup" data-answer="YwlNBxkASQNp">
-<label><input type="radio" autocomplete="off" name="89a650e340031d2cc149d16bd7342a80"><span>It blocks access to all packages.</span></label><label><input type="radio" autocomplete="off" name="89a650e340031d2cc149d16bd7342a80"><span>It can expose project files to the AI service.</span></label><label><input type="radio" autocomplete="off" name="89a650e340031d2cc149d16bd7342a80"><span>It prevents code completion.</span></label><label><input type="radio" autocomplete="off" name="89a650e340031d2cc149d16bd7342a80"><span>It disables Quarto rendering.</span></label>
+<div id="webex-24c35432519703b7252ef74e5657d6bd" class="webex-radiogroup" data-answer="aQRPAhkEHwJo">
+<label><input type="radio" autocomplete="off" name="24c35432519703b7252ef74e5657d6bd"><span>It blocks access to all packages.</span></label><label><input type="radio" autocomplete="off" name="24c35432519703b7252ef74e5657d6bd"><span>It can expose project files to the AI service.</span></label><label><input type="radio" autocomplete="off" name="24c35432519703b7252ef74e5657d6bd"><span>It prevents code completion.</span></label><label><input type="radio" autocomplete="off" name="24c35432519703b7252ef74e5657d6bd"><span>It disables Quarto rendering.</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -357,8 +357,8 @@ Read the text transcript: [Text transcript](ai-tools-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What does the unit say about the pace of change in AI tools?</p>
-<div id="webex-042fd316507ca1579e80f1eef2d7192b" class="webex-radiogroup" data-answer="awQeV0gDHQZo">
-<label><input type="radio" autocomplete="off" name="042fd316507ca1579e80f1eef2d7192b"><span>The field is stable and unlikely to change.</span></label><label><input type="radio" autocomplete="off" name="042fd316507ca1579e80f1eef2d7192b"><span>The field is rapidly evolving with frequent new tools.</span></label><label><input type="radio" autocomplete="off" name="042fd316507ca1579e80f1eef2d7192b"><span>The field is declining and shrinking.</span></label><label><input type="radio" autocomplete="off" name="042fd316507ca1579e80f1eef2d7192b"><span>The field is only focused on image generation.</span></label>
+<div id="webex-08f0522c62be5f3e0594f93d5842b668" class="webex-radiogroup" data-answer="awhKARkCHlNr">
+<label><input type="radio" autocomplete="off" name="08f0522c62be5f3e0594f93d5842b668"><span>The field is stable and unlikely to change.</span></label><label><input type="radio" autocomplete="off" name="08f0522c62be5f3e0594f93d5842b668"><span>The field is rapidly evolving with frequent new tools.</span></label><label><input type="radio" autocomplete="off" name="08f0522c62be5f3e0594f93d5842b668"><span>The field is declining and shrinking.</span></label><label><input type="radio" autocomplete="off" name="08f0522c62be5f3e0594f93d5842b668"><span>The field is only focused on image generation.</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -378,7 +378,6 @@ Read the text transcript: [Text transcript](ai-tools-transcript.md)
 <ul>
 <li>Explore the Positron AI assistant and try using it to help with a coding or data analysis task.</li>
 <li>Install <code>ellmer</code> and try using it to interact with an LLM AI tool from within R.</li>
-<li>Try out the DataBot extension in Positron to explore a dataset using LLM AI tools.</li>
 </ul>
 </section>
 <!-- end unit-exercise div -->

@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,13 +13,10 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -80,14 +77,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-3419ea62b3ca2d77d3d547f86109e84e.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-eaeb381c6b7494c50009502241a4985c.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-3419ea62b3ca2d77d3d547f86109e84e.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-5a2acb6f4ed5aeb23a104ba421924b87.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-b007dadbb6e19905a62e2bbdfb77a783.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-55e9dfbaff69ed681fbd2f190de4027a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-b007dadbb6e19905a62e2bbdfb77a783.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-43791b49e25939f780b5153a5ae81071.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -170,8 +167,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
     <div class="pt-lg-2 mt-2 text-center sidebar-header sidebar-header-stacked">
       <a href="../../../index.html" class="sidebar-logo-link">
-      <img src="../../../assets/images/mds-tools-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
-      <img src="../../../assets/images/mds-tools-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      <img src="../../../assets\images\mds-tools-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../../../assets\images\mds-tools-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
       </a>
       </div>
     <div class="sidebar-menu-container"> 
@@ -392,8 +389,8 @@ Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Why might you install only the specific tidyverse packages you need instead of the full bundle?</p>
-<div id="webex-5a34b0a84768e31747e06f0bf65fba26" class="webex-radiogroup" data-answer="blEfBU4ATQhp">
-<label><input type="radio" autocomplete="off" name="5a34b0a84768e31747e06f0bf65fba26"><span>Installing the full tidyverse prevents you from using base R</span></label><label><input type="radio" autocomplete="off" name="5a34b0a84768e31747e06f0bf65fba26"><span>Smaller installs can be faster and avoid pulling in packages you won’t use</span></label><label><input type="radio" autocomplete="off" name="5a34b0a84768e31747e06f0bf65fba26"><span>The full tidyverse does not work on Windows</span></label><label><input type="radio" autocomplete="off" name="5a34b0a84768e31747e06f0bf65fba26"><span>Installing individual packages disables the pipe</span></label>
+<div id="webex-dc2aec6abf52c2442a9402e1fbcb5e1e" class="webex-radiogroup" data-answer="P1MeUElTGlE/">
+<label><input type="radio" autocomplete="off" name="dc2aec6abf52c2442a9402e1fbcb5e1e"><span>Installing the full tidyverse prevents you from using base R</span></label><label><input type="radio" autocomplete="off" name="dc2aec6abf52c2442a9402e1fbcb5e1e"><span>Smaller installs can be faster and avoid pulling in packages you won’t use</span></label><label><input type="radio" autocomplete="off" name="dc2aec6abf52c2442a9402e1fbcb5e1e"><span>The full tidyverse does not work on Windows</span></label><label><input type="radio" autocomplete="off" name="dc2aec6abf52c2442a9402e1fbcb5e1e"><span>Installing individual packages disables the pipe</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -409,8 +406,8 @@ Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>How does the base pipe <code>|&gt;</code> relate to the magrittr pipe <code>%&gt;%</code>?</p>
-<div id="webex-f9667c00054ac49bbd0b387d2376e94b" class="webex-radiogroup" data-answer="PQkaBhtSHABt">
-<label><input type="radio" autocomplete="off" name="f9667c00054ac49bbd0b387d2376e94b"><span>They are unrelated and can’t be used for the same tasks</span></label><label><input type="radio" autocomplete="off" name="f9667c00054ac49bbd0b387d2376e94b"><span><code>%&gt;%</code> works only in Python, while <code>|&gt;</code> is for R</span></label><label><input type="radio" autocomplete="off" name="f9667c00054ac49bbd0b387d2376e94b"><span>Both pipes pass the left-hand value forward; <code>|&gt;</code> is built into base R</span></label><label><input type="radio" autocomplete="off" name="f9667c00054ac49bbd0b387d2376e94b"><span><code>|&gt;</code> automatically loads all tidyverse packages</span></label>
+<div id="webex-02029b3b351d844d1e10d2835b710f90" class="webex-radiogroup" data-answer="awIcAhVTH1Ju">
+<label><input type="radio" autocomplete="off" name="02029b3b351d844d1e10d2835b710f90"><span>They are unrelated and can’t be used for the same tasks</span></label><label><input type="radio" autocomplete="off" name="02029b3b351d844d1e10d2835b710f90"><span><code>%&gt;%</code> works only in Python, while <code>|&gt;</code> is for R</span></label><label><input type="radio" autocomplete="off" name="02029b3b351d844d1e10d2835b710f90"><span>Both pipes pass the left-hand value forward; <code>|&gt;</code> is built into base R</span></label><label><input type="radio" autocomplete="off" name="02029b3b351d844d1e10d2835b710f90"><span><code>|&gt;</code> automatically loads all tidyverse packages</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -426,8 +423,8 @@ Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What is the focus of the tidymodels collection?</p>
-<div id="webex-ab12f51f7b5fe12299fda235cfee99fe" class="webex-radiogroup" data-answer="OlIdAkoEHVZq">
-<label><input type="radio" autocomplete="off" name="ab12f51f7b5fe12299fda235cfee99fe"><span>Building interactive web apps</span></label><label><input type="radio" autocomplete="off" name="ab12f51f7b5fe12299fda235cfee99fe"><span>Writing low-level C extensions</span></label><label><input type="radio" autocomplete="off" name="ab12f51f7b5fe12299fda235cfee99fe"><span>Modeling and machine learning workflows that fit well with tidyverse style</span></label><label><input type="radio" autocomplete="off" name="ab12f51f7b5fe12299fda235cfee99fe"><span>Replacing base R plotting functions</span></label>
+<div id="webex-9a86703f313357d8ec3c8d26a87b76ce" class="webex-radiogroup" data-answer="YlEUBhsBH1Zu">
+<label><input type="radio" autocomplete="off" name="9a86703f313357d8ec3c8d26a87b76ce"><span>Building interactive web apps</span></label><label><input type="radio" autocomplete="off" name="9a86703f313357d8ec3c8d26a87b76ce"><span>Writing low-level C extensions</span></label><label><input type="radio" autocomplete="off" name="9a86703f313357d8ec3c8d26a87b76ce"><span>Modeling and machine learning workflows that fit well with tidyverse style</span></label><label><input type="radio" autocomplete="off" name="9a86703f313357d8ec3c8d26a87b76ce"><span>Replacing base R plotting functions</span></label>
 </div>
 </div>
 <div class="webex-solution">

@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,13 +13,10 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -80,14 +77,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-3419ea62b3ca2d77d3d547f86109e84e.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-eaeb381c6b7494c50009502241a4985c.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-3419ea62b3ca2d77d3d547f86109e84e.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-5a2acb6f4ed5aeb23a104ba421924b87.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-b007dadbb6e19905a62e2bbdfb77a783.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-55e9dfbaff69ed681fbd2f190de4027a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-b007dadbb6e19905a62e2bbdfb77a783.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-43791b49e25939f780b5153a5ae81071.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script src="../../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
@@ -173,8 +170,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
     <div class="pt-lg-2 mt-2 text-center sidebar-header sidebar-header-stacked">
       <a href="../../../index.html" class="sidebar-logo-link">
-      <img src="../../../assets/images/mds-tools-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
-      <img src="../../../assets/images/mds-tools-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      <img src="../../../assets\images\mds-tools-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../../../assets\images\mds-tools-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
       </a>
       </div>
     <div class="sidebar-menu-container"> 
@@ -416,8 +413,8 @@ Read the text transcript: [Text transcript](quarto-basics-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Where is the YAML front matter located in a Quarto document?</p>
-<div id="webex-0064d826e6ac543407872118d5961c08" class="webex-radiogroup" data-answer="awAaBUgIHgY4">
-<label><input type="radio" autocomplete="off" name="0064d826e6ac543407872118d5961c08"><span>At the end of the document inside a code chunk</span></label><label><input type="radio" autocomplete="off" name="0064d826e6ac543407872118d5961c08"><span>At the very top, enclosed by <code>---</code> lines</span></label><label><input type="radio" autocomplete="off" name="0064d826e6ac543407872118d5961c08"><span>In a separate <code>.yml</code> file only</span></label><label><input type="radio" autocomplete="off" name="0064d826e6ac543407872118d5961c08"><span>In the middle of the Markdown body</span></label>
+<div id="webex-2d4b2525a2df90f964b8a3935f90f30d" class="webex-radiogroup" data-answer="aVQYUx4FHgU8">
+<label><input type="radio" autocomplete="off" name="2d4b2525a2df90f964b8a3935f90f30d"><span>At the end of the document inside a code chunk</span></label><label><input type="radio" autocomplete="off" name="2d4b2525a2df90f964b8a3935f90f30d"><span>At the very top, enclosed by <code>---</code> lines</span></label><label><input type="radio" autocomplete="off" name="2d4b2525a2df90f964b8a3935f90f30d"><span>In a separate <code>.yml</code> file only</span></label><label><input type="radio" autocomplete="off" name="2d4b2525a2df90f964b8a3935f90f30d"><span>In the middle of the Markdown body</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -433,8 +430,8 @@ Read the text transcript: [Text transcript](quarto-basics-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>How do you define an executable code chunk in a Quarto document?</p>
-<div id="webex-447f39f659cb7ae61f61397c15a1ac56" class="webex-radiogroup" data-answer="bwUbVh8JSgZo">
-<label><input type="radio" autocomplete="off" name="447f39f659cb7ae61f61397c15a1ac56"><span>Use triple backticks followed by a language identifier like <code>{r}</code></span></label><label><input type="radio" autocomplete="off" name="447f39f659cb7ae61f61397c15a1ac56"><span>Use a single backtick and a colon</span></label><label><input type="radio" autocomplete="off" name="447f39f659cb7ae61f61397c15a1ac56"><span>Wrap the code in HTML <code>&lt;code&gt;</code> tags</span></label><label><input type="radio" autocomplete="off" name="447f39f659cb7ae61f61397c15a1ac56"><span>Put the code only in YAML front matter</span></label>
+<div id="webex-bcfef9b668de2ee553c2ca37c6ba0521" class="webex-radiogroup" data-answer="OVJKVUoJTgZr">
+<label><input type="radio" autocomplete="off" name="bcfef9b668de2ee553c2ca37c6ba0521"><span>Use triple backticks followed by a language identifier like <code>{r}</code></span></label><label><input type="radio" autocomplete="off" name="bcfef9b668de2ee553c2ca37c6ba0521"><span>Use a single backtick and a colon</span></label><label><input type="radio" autocomplete="off" name="bcfef9b668de2ee553c2ca37c6ba0521"><span>Wrap the code in HTML <code>&lt;code&gt;</code> tags</span></label><label><input type="radio" autocomplete="off" name="bcfef9b668de2ee553c2ca37c6ba0521"><span>Put the code only in YAML front matter</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -450,8 +447,8 @@ Read the text transcript: [Text transcript](quarto-basics-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>How do you set a Quarto document to render as a Word file?</p>
-<div id="webex-ec1ad3e09fe03eff106b0633ad4e9c68" class="webex-radiogroup" data-answer="PlMdUUgDSQFk">
-<label><input type="radio" autocomplete="off" name="ec1ad3e09fe03eff106b0633ad4e9c68"><span>Add <code>output: word</code> to the Markdown body</span></label><label><input type="radio" autocomplete="off" name="ec1ad3e09fe03eff106b0633ad4e9c68"><span>Add <code>format: word</code> inside a code chunk</span></label><label><input type="radio" autocomplete="off" name="ec1ad3e09fe03eff106b0633ad4e9c68"><span>Add <code>format: pdf</code> in the YAML front matter</span></label><label><input type="radio" autocomplete="off" name="ec1ad3e09fe03eff106b0633ad4e9c68"><span>Add <code>format: docx</code> in the YAML front matter</span></label>
+<div id="webex-a31882e49c6c5bba7b9fb0293126c862" class="webex-radiogroup" data-answer="OgMdCBQCSQVk">
+<label><input type="radio" autocomplete="off" name="a31882e49c6c5bba7b9fb0293126c862"><span>Add <code>output: word</code> to the Markdown body</span></label><label><input type="radio" autocomplete="off" name="a31882e49c6c5bba7b9fb0293126c862"><span>Add <code>format: word</code> inside a code chunk</span></label><label><input type="radio" autocomplete="off" name="a31882e49c6c5bba7b9fb0293126c862"><span>Add <code>format: pdf</code> in the YAML front matter</span></label><label><input type="radio" autocomplete="off" name="a31882e49c6c5bba7b9fb0293126c862"><span>Add <code>format: docx</code> in the YAML front matter</span></label>
 </div>
 </div>
 <div class="webex-solution">

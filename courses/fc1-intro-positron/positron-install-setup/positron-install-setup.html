@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,13 +13,10 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -45,14 +42,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-3419ea62b3ca2d77d3d547f86109e84e.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-eaeb381c6b7494c50009502241a4985c.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-3419ea62b3ca2d77d3d547f86109e84e.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-5a2acb6f4ed5aeb23a104ba421924b87.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-b007dadbb6e19905a62e2bbdfb77a783.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-55e9dfbaff69ed681fbd2f190de4027a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-b007dadbb6e19905a62e2bbdfb77a783.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-43791b49e25939f780b5153a5ae81071.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -135,8 +132,8 @@ ul.task-list li input[type="checkbox"] {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
     <div class="pt-lg-2 mt-2 text-center sidebar-header sidebar-header-stacked">
       <a href="../../../index.html" class="sidebar-logo-link">
-      <img src="../../../assets/images/mds-tools-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
-      <img src="../../../assets/images/mds-tools-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      <img src="../../../assets\images\mds-tools-logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../../../assets\images\mds-tools-logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
       </a>
       </div>
     <div class="sidebar-menu-container"> 
@@ -290,9 +287,6 @@ Read the text transcript: [Text transcript](positron-install-setup-transcript.md
 <h2 class="anchored" data-anchor-id="installation">Installation</h2>
 <p>Make sure you reviewed the information on the <a href="https://positron.posit.co/install.html">Positron install page</a> to ensure your computer is ready for the install.</p>
 <p>Positron can be freely downloaded from <a href="https://positron.posit.co/download.html">its website</a>. Pick the version that matches your operating system and architecture.</p>
-<div class="note">
-<p>As of December 2025, there is not yet a Windows ARM build of Positron available. If you have a Windows ARM machine, the Windows x64 version won’t work. But you can <a href="https://github.com/posit-dev/positron/issues/5254#issuecomment-3544527102">get a pre-release version (which worked for us).</a></p>
-</div>
 <p>It should be possible for you to install Positron without having admin rights. However, your mileage might vary and it is possible that you might need administrator rights after all to install it (even for the user install on Windows). If you need to use a computer on which you do not have admin rights, and your admin is not willing to install Positron, remember that you can do everything we discuss and teach using a different editor/IDE. You might not be able to exactly follow the instructions we provide, but you should be able to get everything working in pretty much any IDE.</p>
 <p>If you have choices during install for Positron to do certain things (e.g.&nbsp;get an ‘Open with Positron’ option in Windows Explorer), we recommend you choose to have all of those options enabled. Definitely don’t de-select any pre-selected ones, unless you know what you are doing.</p>
 </section>
@@ -327,8 +321,8 @@ Read the text transcript: [Text transcript](positron-install-setup-transcript.md
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Where should you download the Positron installer to ensure you get the correct and most up‑to‑date version?</p>
-<div id="webex-ba4cc70700d7f11b05f9c7200f06b08d" class="webex-radiogroup" data-answer="OVAYU08HHAdt">
-<label><input type="radio" autocomplete="off" name="ba4cc70700d7f11b05f9c7200f06b08d"><span>From Positron’s official website</span></label><label><input type="radio" autocomplete="off" name="ba4cc70700d7f11b05f9c7200f06b08d"><span>From an arbitrary third‑party download mirror</span></label><label><input type="radio" autocomplete="off" name="ba4cc70700d7f11b05f9c7200f06b08d"><span>From the CRAN repository used for R packages</span></label><label><input type="radio" autocomplete="off" name="ba4cc70700d7f11b05f9c7200f06b08d"><span>It is pre‑installed on all modern operating systems</span></label>
+<div id="webex-3df39135f38c708fb059c98a74ffa4c7" class="webex-radiogroup" data-answer="aFVKAxUBHwU7">
+<label><input type="radio" autocomplete="off" name="3df39135f38c708fb059c98a74ffa4c7"><span>From Positron’s official website</span></label><label><input type="radio" autocomplete="off" name="3df39135f38c708fb059c98a74ffa4c7"><span>From an arbitrary third‑party download mirror</span></label><label><input type="radio" autocomplete="off" name="3df39135f38c708fb059c98a74ffa4c7"><span>From the CRAN repository used for R packages</span></label><label><input type="radio" autocomplete="off" name="3df39135f38c708fb059c98a74ffa4c7"><span>It is pre‑installed on all modern operating systems</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -344,8 +338,8 @@ Read the text transcript: [Text transcript](positron-install-setup-transcript.md
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>During the very first startup, Positron may display several permission or configuration dialogs. What is the recommended action?</p>
-<div id="webex-f44f24117569e6084ef4c5eacc6a584f" class="webex-radiogroup" data-answer="PQQYVh4FHQFq">
-<label><input type="radio" autocomplete="off" name="f44f24117569e6084ef4c5eacc6a584f"><span>Cancel every prompt and close Positron immediately</span></label><label><input type="radio" autocomplete="off" name="f44f24117569e6084ef4c5eacc6a584f"><span>Disable all suggested features to keep the interface minimal</span></label><label><input type="radio" autocomplete="off" name="f44f24117569e6084ef4c5eacc6a584f"><span>Approve the prompts so Positron can fully configure itself</span></label><label><input type="radio" autocomplete="off" name="f44f24117569e6084ef4c5eacc6a584f"><span>Uninstall Positron and reinstall it in “safe mode”</span></label>
+<div id="webex-e7bc134fd57258c0decdaf63ffc7dcd7" class="webex-radiogroup" data-answer="PgdOUx0CGFY5">
+<label><input type="radio" autocomplete="off" name="e7bc134fd57258c0decdaf63ffc7dcd7"><span>Cancel every prompt and close Positron immediately</span></label><label><input type="radio" autocomplete="off" name="e7bc134fd57258c0decdaf63ffc7dcd7"><span>Disable all suggested features to keep the interface minimal</span></label><label><input type="radio" autocomplete="off" name="e7bc134fd57258c0decdaf63ffc7dcd7"><span>Approve the prompts so Positron can fully configure itself</span></label><label><input type="radio" autocomplete="off" name="e7bc134fd57258c0decdaf63ffc7dcd7"><span>Uninstall Positron and reinstall it in “safe mode”</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -361,8 +355,8 @@ Read the text transcript: [Text transcript](positron-install-setup-transcript.md
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>How does Positron typically handle updates after it has been installed?</p>
-<div id="webex-2f5164b56fb8b9a9f4c2b97397ebe9f7" class="webex-radiogroup" data-answer="aVYZABoETgVr">
-<label><input type="radio" autocomplete="off" name="2f5164b56fb8b9a9f4c2b97397ebe9f7"><span>You must manually download and reinstall Positron for every update</span></label><label><input type="radio" autocomplete="off" name="2f5164b56fb8b9a9f4c2b97397ebe9f7"><span>It automatically checks for updates on startup and offers to install them</span></label><label><input type="radio" autocomplete="off" name="2f5164b56fb8b9a9f4c2b97397ebe9f7"><span>Updates can only be installed through your operating system’s app store</span></label><label><input type="radio" autocomplete="off" name="2f5164b56fb8b9a9f4c2b97397ebe9f7"><span>Positron cannot be updated; you must wait for the next major release</span></label>
+<div id="webex-58c0771a843739efd796bceaef13bb8c" class="webex-radiogroup" data-answer="bghPARsHHVFl">
+<label><input type="radio" autocomplete="off" name="58c0771a843739efd796bceaef13bb8c"><span>You must manually download and reinstall Positron for every update</span></label><label><input type="radio" autocomplete="off" name="58c0771a843739efd796bceaef13bb8c"><span>It automatically checks for updates on startup and offers to install them</span></label><label><input type="radio" autocomplete="off" name="58c0771a843739efd796bceaef13bb8c"><span>Updates can only be installed through your operating system’s app store</span></label><label><input type="radio" autocomplete="off" name="58c0771a843739efd796bceaef13bb8c"><span>Positron cannot be updated; you must wait for the next major release</span></label>
 </div>
 </div>
 <div class="webex-solution">
