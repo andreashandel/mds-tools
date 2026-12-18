@@ -29,3 +29,9 @@ All content should be at an introductory level. You can assume that the target l
 All courses and units inside each course, should follow the same structure, layout, spelling and style convention, etc. Everything should look as coherent as possible. 
 
 Any styling should be controlled by the SCSS files inside the assets folder, and should apply to all content in this repository.
+
+Lists should by default be bulleted, not numbered. Only change the default if instructed.
+
+Naming of software tools and styling of their names should be consistent across all courses. 
+
+References to other courses should be consistent in naming and styling. They should not be linked. 

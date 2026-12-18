@@ -54,15 +54,7 @@ Read the text transcript: [Text transcript](positron-install-setup-transcript.md
 
 ## Installation
 
-
-Make sure you reviewed the information on the [Positron install page](https://positron.posit.co/install.html) to ensure your computer is ready for the install.
-
-
-Positron can be freely downloaded from [its website](https://positron.posit.co/download.html). Pick the version that matches your operating system and architecture. 
-
-::: {.note}
-As of December 2025, there is not yet a Windows ARM build of Positron available. If you have a Windows ARM machine, the Windows x64 version won't work. But you can [get a pre-release version (which worked for us).](https://github.com/posit-dev/positron/issues/5254#issuecomment-3544527102)
-:::
+Download Positron for free from the [official download page](https://positron.posit.co/download). Choose the installer that matches your operating system and processor. Before starting the install, read the **Prerequisites** section and make sure you have everything needed. If you are comfortable installing R now, you can go ahead and do so. Otherwise, you can wait until you go through the _Introduction to R_ tutorial. We won't need Python, but it turns out that most AI tools like to use Python. So having a Python installation is not a bad idea. 
 
 It should be possible for you to install Positron without having admin rights. However, your mileage might vary and it is possible that you might need administrator rights after all to install it (even for the user install on Windows). If you need to use a computer on which you do not have admin rights, and your admin is not willing to install Positron, remember that you can do everything we discuss and teach using a different editor/IDE. You might not be able to exactly follow the instructions we provide, but you should be able to get everything working in pretty much any IDE.
 
@@ -82,7 +74,7 @@ You might see one or several red notification dots on some of the icons on the l
 
 ## Updating Positron
 
-Positron should check for updates automatically when you open it. If you don't like automatic updates [you can turn it off](https://positron.posit.co/updating.html). If you want to check for updates manually, click the "Check for Updates" button in the menu bar under `Help`. Since you just installed it, there shouldn't be any updates.
+Positron should check for updates automatically when you open it. If you don't like automatic updates [you can turn it off](https://positron.posit.co/updating.html). To check manually, choose **Help** → **Check for Updates**. Since you just installed it, there shouldn't be any updates.
 
 For now, just close Positron, and in the next unit, we'll re-open it and talk about extensions.
 
@@ -102,7 +94,7 @@ We discussed how to install Positron and how to keep it updated. You should now 
 ::: {.unit-resources}
 # Further Resources
 
-* [Positron Get Started Guide](https://positron.posit.co/start.html) â€“ official documentation
+* [Positron Get Started Guide](https://positron.posit.co/start.html)
 
 :::
 <!-- end unit-resources div -->
@@ -122,9 +114,7 @@ exams2forms::exams2forms(file = quizzes, title = 'positron-install-setup-quiz')
 
 ::: {.unit-exercise}
 # Practice
-
-There's nothing to practice here. We hope the install worked. You can open and close Positron a few times, just to make sure it all works well ðŸ˜.
-
+* There's nothing to practice here. You can open and close Positron a few times to make sure it works.
 
 
 :::

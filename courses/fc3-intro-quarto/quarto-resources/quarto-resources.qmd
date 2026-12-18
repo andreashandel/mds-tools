@@ -5,7 +5,7 @@ title: Further Resources
 ::: {.unit-overview}
 # Overview
 
-This unit provides pointers to further resources for learning and mastering Quarto. 
+This unit shows where to find Quarto documentation, examples, and community support.
 :::
 
 <!-- end unit-overview div -->
@@ -53,21 +53,21 @@ Read the text transcript: [Text transcript](quarto-resources-transcript.md)
 ::: {.unit-reading}
 # Reading
 
-## Official Documentation
+## Official documentation
 
-The definitive resource for Quarto is the [Quarto website](https://quarto.org), which is an ever-increasing, well-maintained place to find tutorials, examples, and an extensive feature reference. It is the go-to resource for comprehensive details about using Quarto effectively.
+The [Quarto website](https://quarto.org) provides tutorials, examples, and a reference for configuration options.
 
 
 ## Quarto Gallery
 
 For inspiration, or if you know what you want but don't know the technical term, the [Quarto Gallery](https://quarto.org/docs/gallery/) showcases a variety of documents, presentations, websites, and books created with Quarto. Each example includes source files to help you learn by example.
 
-## Community Resources
+## Community resources
 
 The [Awesome Quarto](https://github.com/mcanouil/awesome-quarto) repository on GitHub is a curated list of Quarto-related resources, including tutorials, templates, and tools contributed by the community. It's a great way to discover new ways to use Quarto.
 
 
-## Community Support
+## Community support
 
 Since Quarto is widely used, there is a lot of information available from the community. The [Quarto discussion section on GitHub](https://github.com/orgs/quarto-dev/discussions) is useful for all kinds of questions, including more advanced technical ones. The Quarto developers are active there.
 
@@ -85,7 +85,7 @@ This unit provided some additional pointers towards resources that will be helpf
 ::: {.unit-resources}
 # Further Resources
 
-All relevant resources are listed above.
+See [Official documentation](#official-documentation) and [Community support](#community-support) above.
 
 ::: 
 <!-- end unit-resources div -->
@@ -105,13 +105,8 @@ exams2forms::exams2forms(file = quizzes, title = 'quarto-resources-quiz')
 ::: {.unit-exercise}
 # Practice
 
-### Practice Exercise
-
-Explore the official Quarto documentation and locate the information about customizing output formats. Bookmark or note down key sections.
-
-### Substantial Exercise
-
-Visit the Quarto Examples Gallery, select a detailed example relevant to your interests, and download its source code. Study and customize the example document by altering the parameters, content, or formatting. Render your customized version and submit your modified `.qmd` file, the rendered output, and a brief explanation of your modifications and learning experience.
+* Explore the official Quarto documentation and locate the information about customizing output formats. Bookmark or note down key sections.
+* Visit the Quarto Examples Gallery, select a detailed example relevant to your interests, and download its source code. Study and customize the example document by altering the parameters, content, or formatting. Render your customized version and submit your modified `.qmd` file, the rendered output, and a brief explanation of your modifications and learning experience.
 
 ::: 
 <!-- end unit-exercise div -->

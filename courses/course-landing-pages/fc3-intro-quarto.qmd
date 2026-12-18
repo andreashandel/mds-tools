@@ -1,5 +1,5 @@
 ---
-title: A brief introduction to Quarto 
+title: A brief introduction to Quarto
 subtitle: ""
 ---
 
@@ -16,7 +16,7 @@ This short course provides a basic introduction to Quarto. The goal is to get up
 # Course Goals
 
 * Understand what Quarto is.
-* Be able to create basic documents using Quarto. 
+* Be able to create basic documents using Quarto.
 * Be familiar with sources that you can use to learn more.
 
 
@@ -41,7 +41,7 @@ This short course provides a basic introduction to Quarto. The goal is to get up
 ::: {.course-prerequisites}
 # Course Prerequisites
 
-* We assume you have Positron up and running and can use it at the level covered in our [**Brief Introduction to Positron** course](fc1-intro-positron.qmd). 
+* We assume you have Positron up and running and can use it at the level covered in our [**Brief Introduction to Positron** course](fc1-intro-positron.qmd).
 * We further assume that you have R installed and can use it at the level covered in our [Brief Introduction to R course](fc2a-intro-r.qmd).
 <!-- * We further assume that you have R and/or Julia installed and can use it at the level covered in our [Brief Introduction to R course](fc4-intro-r.qmd). -->
 
@@ -51,12 +51,11 @@ This short course provides a basic introduction to Quarto. The goal is to get up
 ::: {.course-content}
 # Course Content
 
-The course covers these topics (and more):
-
-- Introduction
-- Install and Setup
-- Basic Functionality 
-- Using Quarto with Positron
+- Quarto Overview
+- Quarto Installation and Setup
+- Quarto and Positron
+- Quarto Basics
+- More Quarto
 - Further Resources
 
 :::
@@ -65,7 +64,7 @@ The course covers these topics (and more):
 ::: {.course-getstarted}
 # Get started
 
-[Click here to start this course.](/courses/fc3-intro-quarto/intro-quarto-toc.qmd)
+[View the course units](/courses/fc3-intro-quarto/intro-quarto-toc.qmd)
 
 
 :::

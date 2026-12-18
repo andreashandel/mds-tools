@@ -5,14 +5,16 @@ title: Basic Positron Features
 ::: {.unit-overview}
 # Overview
 
-This unit familiarizes you with Positronâ€™s basic layout and features. 
+This unit familiarizes you with Positron's basic layout and features.
 
 :::
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
 # Goals
-* Understand the basic features and layout of Positron. 
+* Find the main parts of Positron in the default Stacked layout.
+* Check which interpreter is active before running code in the Console.
+* Find plots, data frames, and HTML previews in the appropriate views.
 
 :::
 <!-- end unit-goals div -->
@@ -53,55 +55,39 @@ Read the text transcript: [Text transcript](positron-features-transcript.md)
 
 ## Introduction
 
+Positron divides your workspace into areas for working with files, writing and running code, and inspecting results. In the default **Stacked** layout, the Editor sits above the Panel, and the Session pane shows Variables and Plots on the right. You can move or hide panes, so their positions may differ on your screen.
 
-As is the case for many IDEs, Positron is set up such that you have quick access to different parts of your project. The main window is divided into different areas (known as *panes*), each tailored to a distinct part of a typical project workflow: writing code, running it, visualising output, working with files, debugging, inspecting the environment, etc.
-
-
+![The default Stacked layout in Positron. Screenshot by [Posit Software, PBC](https://positron.posit.co/layout.html#basic-overview), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).](media/positron-stacked-layout.jpeg){fig-alt="Labeled Positron window. From left to right are the Activity Bar, Primary Side Bar, Editor above the Panel, and Secondary Side Bar. The Panel shows the R Console. The right sidebar shows Session with Variables above Plots, and the Viewer tab is along the top. The interpreter picker at the upper right shows R 4.4.2."}
 
 ## The menu bars
 
+Use the menu bar at the top for commands such as opening a folder. Use the **Activity Bar** on the far left to switch what appears in the **Primary Side Bar**. For example, choose **Explorer** to find, open, or create files. **Search** looks across files, and **Extensions** opens the view you used in the previous unit.
 
-The top menu bar in Positron is similar to most standard programs and likely requires little explanation. Since Positron is full-featured and highly configurable, there is a lot you can do. We discuss a few of the commands, the rest you will likely discover as you learn more how to use Positron. And it's quite possible that there are some features you will never use.
+## The editor pane
 
-The menu bar filled with icons that is typically found along the left is called _Activity Bar_. It gives you access to different views related to Positron and your editor. Whatever you click on will open to the right of the Activity Bar in an area called _Primary Side Bar_. You've already encountered the _Extensions_ view. 
+The **Editor** is where you write and edit scripts, Quarto documents, and other files. Open files appear as tabs. Features such as syntax highlighting and code completion help you read and write code.
 
-The first icon on the activity bar, which looks like several sheets of paper, opens a view you likely use a lot, namely the file explorer view. You can use it to quickly open files and create new ones. The search view is also a handy tool to find things quickly and do search and replace operations. Several other icons are for specific extensions or functionality related to version control and coding, we'll discuss some of them elsewhere. 
+## Console, terminal, and more
 
-## The Editor Pane
+The **Panel** below the Editor includes the **Console** and the **Terminal**. The Console runs code in a language session, such as R or Python. The Terminal runs shell commands, such as `quarto --version`.
 
+Before typing code in the Console, check the **Interpreter picker** in the **Top Bar** for the active interpreter and its version. Positron can start different sessions depending on the workspace and your settings. For the R exercises, select a running R console session from the picker. If none is running and R is installed, choose **New Console Session…** and select an installed R version. Confirm that the picker shows the R session you intended to use.
 
-The biggest window, located in the top middle of the IDE (unless you resize or move it), is the _Editor_ pane/panel. The Editor is where you edit your documents, such as code, Quarto documents or any other text-based files. The editor has a lot of nice features, such as syntax highlighting, auto-completion, automatic formatting, etc. Multiple files open in tabs along the top. 
+## Session, variables, and plots {#environment-and-history-pane}
 
-## Console, Terminal and more
+In the **Secondary Side Bar** on the right, open **Session**. **Variables** lists objects created in your current session, such as vectors and data frames. **Plots** displays figures generated by your R or Python code. The **History** pane lets you revisit commands from your session.
 
+## Data Explorer
 
-Below the Editor is an area that gives you access to various other tools. The `Console` tab shows whatever programming language you are currently running. By default in Positron, that's R. The `Terminal` is basically a Windows/Unix terminal, where you can enter commands. For instance you can use it to run `Quarto` commands. That's also generally where other programming languages, e.g. Julia, run. The other tabs are helpful for showing you what happens when you run code. 
+Use the **Data Explorer** to inspect data in a table, sort or filter rows, and view summaries. Open a data frame from **Variables**, or open a supported file such as a CSV from **Explorer** on the left.
 
+## Viewer pane
 
-## Viewer Pane
+The **Viewer** is another tab in the Secondary Side Bar. It displays HTML content such as interactive widgets and Quarto HTML previews when you preview them inside Positron.
 
+## The command palette
 
-The right side of the IDE has a second sidebar, which is by default split into two.
-
-The bottom-right area is usually the Viewer pane. It automatically displays plots created by code, such as Râ€™s *ggplot2*, Pythonâ€™s *matplotlib*, or Juliaâ€™s *Plots* package. HTML widgets, data frames, interactive tables, and other items that can be previewed appear there. If you set Quarto to internal preview (the default), rendered Quarto documents will also show there. 
-
-
-## Environment and History Pane
-
-
-The topâ€‘right pane shows your workspace objects/variables. Click any variable to further inspect it. 
-
-## The Command Palette
-
-
-In the top middle you will find what looks like a search box, but is actually much more. This is where, among other things, you can find the command palette. If you click into the search box, then select "Show and Run Commands", you can quickly execute a lot of commands, without trying to figure out which menu they belong to. For instance, if you start typing _Quarto_ you will see a lot of commands related to Quarto functionality. You can also use the search box to, well, search. Once you start using Positron more, you will find that little box very convenient.
-
-
-## Many more features
-
-
-This was a very brief overview of Positron's main layout and features. As you start using Positron, you'll find that sometimes, depending on what you have open or what code you run, more things appear in various panes. A lot will be self-explanatory, but there is also a lot that requires exploring. Like other complex pieces of software (e.g. MS Word or Excel), Positron has a lot of features. Over time you'll discover more of them.
-
+Use the **Command Palette** to find commands by name. Click the search box in the Top Bar, choose **Show and Run Commands**, and start typing. Try searching for **Plots** or **layout**.
 
 :::
 <!-- end unit-reading div -->
@@ -109,7 +95,7 @@ This was a very brief overview of Positron's main layout and features. As you st
 ::: {.unit-summary}
 # Summary
 
-The Positron IDE consists of different areas/panes that give you access to different parts of your project. As you start working with Positron, you'll quickly figure out how to set things up to make them work for you.
+Write code in the Editor and check the active interpreter before entering it in the Console. Use Session for variables and plots, Data Explorer for tables, and Viewer for HTML previews.
 
 :::
 <!-- end unit-summary div -->
@@ -117,10 +103,10 @@ The Positron IDE consists of different areas/panes that give you access to diffe
 ::: {.unit-resources}
 # Further Resources
 
-* [Official Positron Layout Documentation](https://positron.posit.co/layout.html) - not very detailed, but gives you an overview of the different panes and their purpose.
-* The arrangement of the different windows is very flexible, so you can customize them and move them around. [This article](https://code.visualstudio.com/docs/configure/custom-layout) describes how to do that. Remember, Positron is basically a variant of VS Code, so the same concepts apply.
-
-
+* [Positron layout and presets](https://positron.posit.co/layout.html)
+* [Managing interpreters and console sessions](https://positron.posit.co/managing-interpreters.html)
+* [Data Explorer](https://positron.posit.co/data-explorer)
+* [Quarto preview in Positron](https://positron.posit.co/quarto.html)
 
 :::
 <!-- end unit-resources div -->
@@ -140,8 +126,7 @@ exams2forms::exams2forms(file = quizzes, title = 'positron-features-quiz')
 ::: {.unit-exercise}
 # Practice
 
-* Explore a few different layouts. Go to search box in the top middle of Positron, select "Show and Run Commands" and start typing "customize". An entry called "Customize Layouts" should appear. Open it and click around on some of the settings to move different panes around. Configure it in a way that suits you best. You can always change again later.
-
+* Open the Command Palette and search for **layout**. Try another preset, then return to **Stacked**. Find the Editor, Console, and Session pane.
 
 :::
 <!-- end unit-exercise div -->

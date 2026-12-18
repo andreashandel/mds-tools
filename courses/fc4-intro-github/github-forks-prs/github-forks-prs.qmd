@@ -1,5 +1,5 @@
 ---
-title: Branches, Forks and Pull Requests
+title: Branches, Forks, and Pull Requests
 subtitle: ""
 ---
 
@@ -61,7 +61,7 @@ Read the text transcript: [Text transcript](github-forks-prs-transcript.md)
 
 GitHub is great for collaboration. There are two main ways to collaborate on GitHub: as *collaborators* on the same repository, or via *forks* and *pull requests*. 
 
-To add collaborators to your repository, go to the repository on GitHub, click on **Settings** > **Manage access** > **Invite collaborators**. You can then search for GitHub user names or email addresses to invite people. Once they accept the invitation, they can push changes directly to your repository. This is the simplest way to collaborate if you trust the people you are working with. 
+To add collaborators to your repository, go to the repository on GitHub, click on **Settings** > **Manage access** > **Invite collaborators**. You can then search for GitHub user names or email addresses to invite people. Once they accept the invitation, they can push changes directly to your repository. This is the simplest way to collaborate if you trust the people you are working with.
 
 A potential problem with this approach is that multiple people might work on the same files at the same time, leading to *merge conflicts* when changes are pushed. To avoid this, collaborators often create separate *branches* for their work.
 
@@ -94,7 +94,7 @@ If you plan on working on the fork and later contributing to the original reposi
 
 Assume that you forked a repository because you wanted to contribute some improvements. You cloned your fork to your computer, made some changes, committed them, and pushed to your fork on GitHub.
 
-Next, you ask the owner of the original repository to incorporate the updates you made in the fork into their main repository. This last part is called issuing a **pull request**. You are requesting that the other person *pull* your changes into their repository, hence the at times confusing (at least for us) terminology. Maybe thinking of it as *merge* requests or *sync* requests is better, i.e. you are requesting that they merge or sync your changes into their repository. You'll find the terminology *merge request* is used at times. If the person who controls the main repository likes your changes, they will *merge* your fork into the main branch. And just like that, you have contributed to some project becoming better! 
+Next, you ask the owner of the original repository to incorporate the updates you made in the fork into their main repository. This last part is called issuing a **pull request**. You are requesting that the other person *pull* your changes into their repository, hence the at times confusing (at least for us) terminology. Maybe thinking of it as *merge* requests or *sync* requests is better, i.e. you are requesting that they merge or sync your changes into their repository. You'll find the terminology *merge request* is used at times. If the person who controls the main repository likes your changes, they will *merge* your fork into the main branch. And just like that, you have contributed to some project becoming better!
 
 To open a pull request, go to your fork of the repo on GitHub. At the top, you should see something like `This branch is N commits ahead of NNN:main.` and next to it a `Contribute` button. Click on that button and choose **Open pull request**.
 

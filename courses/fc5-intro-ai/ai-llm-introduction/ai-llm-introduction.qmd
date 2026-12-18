@@ -56,10 +56,9 @@ Read the text transcript: [Text transcript](ai-llm-introduction-transcript.md)
 
 ## Introduction
 
-For data science and modeling projects, AI tools can come into play in two ways. The first way is to use these tools as part of the modeling and analysis approaches. For instance one could use neural nets to analyze data or implement physics-informed neural networks for specific modeling tasks. This short course will **not** discuss these topics. We will squarly focus on the second way to use AI tools, namely using LLM based AI to help with things like coding, data analysis, and overall project work.
+AI tools are changing the way we do a lot of things. Here, we only discuss their use for data science and modeling (DSM) projects. For such projects, AI tools can come into play in two ways. The first way is to use these tools as part of the modeling and analysis approach. For instance one could use neural nets to analyze data or implement physics-informed neural networks for specific modeling tasks. This short course will **not** discuss these topics. We will fully focus on the second way to use AI tools, namely using LLM based AI to help with things like coding, data analysis, and overall project work.
 
 Currently, the best tools for that are those based on Large Language Models (LLM). For simplicity, we are going to just call them AI tools here. The focus is on using them to help with modeling and data science projects.
-
 
 
 ## The opportunity and danger of LLM AI 
@@ -69,74 +68,51 @@ AI tools are still fairly new, and are evolving rapidly. It is very likely that 
 There is obviously vast opportunity for AI to make work faster and better. A major challenge is that to use AI tools most effectively, one needs to know enough about the topic to assess the outputs that AI produces. The question is: How does one learn enough about a topic to be able to direct and supervise AI, while at the same time using AI from the start.
 
 There are two approaches to AI use that I believe are not ideal:
+
 - Aske AI to do it all, trust that it does it right, without having the skill and knowledge to assess what it produces.
 - Do everything without AI until you have mastered the material, only then turn on AI.
 
-The first approach might be fast initially, but at some point it will likely fail badly if AI does something that doesn't make sense and you are not able to figure it out.
+The first approach might be fast initially, but at some point it will likely fail badly if AI does something that doesn't make sense and you are not able to figure it out. The second approach is just too slow, and prevents you from learning how to use AI tools in the best way possible. In this age of AI, it is important that you use these tools from the start.
 
-The second approach is just too slow. In this age of AI, it is important that you use these tools from the start.
 
 ## How you should use AI
 
-In my opinion the best approach is to think of AI as a mix of assistant and tutor. Ask it to help you with certain tasks, but then also ask it to explain why it suggests or does things a certain way, so you can learn. 
+In my opinion the best approach is to think of AI as a mix of assistant and tutor. Ask it to help with certain tasks, but then also ask it to explain why it suggests or does things a certain way, so you can learn. 
 
-For instance, if you have a dataset you want to analyze, you can ask AI what statistical approaches it suggests. The next step should then be to ask it why it suggests certain approaches, what the advantages and disadvantages are, etc. At some point, you might also want to ask for references, e.g. to places like Wikipedia and/or the peer-reviewed literature. Question it until you feel comfortable that you understand things enough that you can take responsibility. **The AI told me so** is not a valid excuse. In the end, it's your work, and you need to stand behind it, even if you used AI help (which you should).
+For instance, if you have a dataset you want to analyze, you can ask AI what statistical approaches it suggests. The next step should then be to ask why it suggests certain approaches, what the advantages and disadvantages are, etc. At some point, you might also want to ask for references, e.g. to places like Wikipedia and/or the peer-reviewed literature. Question it until you feel comfortable that you understand things enough that you can take responsibility. **The AI told me so** is not a valid excuse for doing something dumb. In the end, it's your work, and you need to stand behind it, even if you used AI help (which you should).
 
-Similarly, if you are coding, you can ask the AI to write certain parts of code for you, and document it well. Then read through the code, make sure you understand it. If you don't, ask for explanations. Continue until you feel comfortable and again can take responsibility.
+Similarly, if you are coding, you can ask the AI to write certain parts of code for you, and document it well. Then read through the code, make sure you understand it. If you don't, ask for explanations. Continue until you feel comfortable and can take responsibility.
 
-For things like coding (or writing), it is sometimes also useful to just start yourself with a "blank page" even if that means things are going slower. Real learning usually happens only if there is some friction, and the friction of having to write code or text "from scratch" can be helpful in learning. Find a balance. Getting stuck too long on a dumb coding mistake (e.g. you forgot to close some parantheses) is probably just a waste of time, and then you can ask AI to find the problem and fix it. But some struggles can be useful.
+For things like coding (or writing), it is sometimes also useful to start with a "blank page" even if that means things are going slower. Real learning usually happens only if there is some friction, and the friction of having to write code or text "from scratch" can be helpful in learning. Find a balance. Getting stuck too long on a dumb coding mistake (e.g. you forgot to close some parantheses) is probably just a waste of time, better to ask AI to find the problem and fix it. But some struggles can be useful.
 
-Note that if it feels easy, you are not learning. If it feels too hard and you are overwhelmed, you are likely also not learning best. Always strive for a spot where there's some friction, where you have to pay full attention and at times struggle a bit to wrap your head around things.
-
-
-
-<!-- 
+Note that if it feels easy, you are likely not learning. If it feels too hard and you are overwhelmed, you are likely also not learning best. Always strive for a spot where there's some friction, where you have to pay full attention and at times struggle a bit to wrap your head around things. At the same time, you want to feel that you are making progress, not spinning your wheels.
 
 
-### AI as the intern/1st year graduate
-
-This view comes up repeatedly. The idea is that you should think of LLM AI tools as being good at tasks that an intern, or a new worker could do without too much training. For example, asking an AI LLM tool to solve world hunger is not a good idea. However, asking it to give you a list of countries where malnutrition is the worst and a summary of likely reasons for that, is a task where it will probably produce a result that you can use as starting point for whatever your larger project is.
-
-What that means is that to get the most out of the AI, you should break your tasks into manageable, well-prescribed bits, and ask the AI to tackle each one. The more details and instructions you provide, the more likely you will get something useful.
 
 
-### The composer/conductor and the orchestra
+## Tips for best AI practices
 
-Similar to the intern idea, one can think of the AI as a very versatile tool that can do many things, kinda like an orchestra. As a composer or conductor, you don't need to be able to play each instrument of the orchestra. But you do need to know enough about each instrument to compose meaningful instructions as to what everyone should play, and you should know what to expect, so when you tell the trumpets to play a certain tune, you should be able to assess if what they produce is what you have in mind, and correct as needed. 
+Here are some suggestions on how to use the AI tools as efficiently as possible.
 
-I like this analogy because it not only describes the role of the AI, but also the role of the user. To use the AI effectively, you need to know enough about what it can do, and how to instruct it properly, to get useful output. You also need to be able to critically assess what the AI produces, and correct as needed.
+- Use AI. The more you use these tools, the better you will get at it, and the more you will understand what they can and cannot do.
 
-Of course, this analogy goes beyond AI tools. We can say the same about other complex tools, for instance the `R` programming language or a car. You don't need to understand all the details of how these complex systems work under the hood (unless you want to become a full-time programmer or car mechanic), but you do need to know enough to give useful instructions, use them effectively, and critically assess what the machine returns and correct as needed.
+- Plan. Think carefully about what exactly you want the AI to accomplish and provide instructions that are as detailed and specific as possible. You can also use AI to help with planning. 
 
+- Iterate. Often the first version you get from the AI will not exactly what you want. Ask the AI to rewrite/change/fix things. Or you can manually edit, then ask the AI to jump back in.
 
-### AI as a brainstorming partner
-
-While AI is very good in doing specific, well-prescribed tasks, it can also be useful as a type of sparring partner or brainstorming device. You can throw ideas at the AI that are more open-ended, and ask it to provide its thoughts. Then you can iterate and that way possibly explore a topic and various options much faster than if you just thought about it yourself. This doesn't always lead to good results, but it's so quick and easy, it's often worth a try. Note that if you use AI in this way, you would interact with it differently compared to the above approach. To get specific work done, e.g. getting the AI to write you a piece of code, you want to be as specific and detailed as possible. You will often provide very long prompts. In contrast, if you use AI as brainstorming partner, you can have shorter, more vague prompts and do more of a back and forth. Just be clear what you are trying to accomplish and adjust your interactions accordingly.
-
- -->
-
-
-## Tips for best practices
-
-Here are some suggestions on how to use the LLM AI tools as efficiently as possible.
-
-- Use them a lot. The more you use them, the better you will get at it, and the more you will understand what they can and cannot do.
-
-- Think carefully about what exactly you want to the AI to accomplish and provide instructions that are as detailed and specific as possible. 
+- Modularize. Break down big tasks into smaller tasks. Ask the AI to solve these smaller tasks individually and then pull things together.
 
 - Document. Ask AI to explain what it's doing, make it add comments to any code it writes. Keep a track record of decisions.
 
-- Iterate. Often the first version you get from the AI will not exactly what you want. You can try to ask the AI to rewrite/change/fix things. Or you can manually edit, then ask the AI to jump back in.
+- Learn. Use the AI to help you learn new topics. Ask it to explain what it does or suggests. Ask it to give specific examples. All of this helps you understand what the AI is doing, and helps you assess if the output makes sense.
 
-- Try different tools. Performance between tools from competing companies, or even different AI models from the same company, can produce widely varying results. If one tool does not give you a satisfactory answer, try another one. 
+- Question. Ask the AI to explain and justify what it does. If useful, ask it to provide references.
 
-- Use agentic AI tools. Those tools should have access to your project files, so they can directly write and edit code and other files.
+- Review. Before anything is accepted, make sure you review it at a level that you need to take responsibility for the results.
 
-- Ask the AI to explain its reasoning, make it provide references, ask it to give specific examples. All of this helps you understand what the AI is doing, and helps you assess if the output makes sense.
+- Experiment. Performance between tools from competing companies, or even different AI models from the same company, can produce widely varying results. If one tool does not give you a satisfactory answer, try another one. 
 
-- Break down big tasks into smaller tasks. Ask the AI to solve these smaller tasks individually and then pull things together.
-
-- Be clear and transparent about your AI use.
+- Disclose. Be clear and transparent about the way you use AI.
 
 
 
@@ -167,6 +143,8 @@ AI might cite references that seems to be correct, but once you read the referen
 
 A still common occurence is that AI produces something that is not technically wrong, but just "off the mark". For instance the statistical approach it suggests is just too complex given the available data. Or the way it writes some text, e.g. a draft for a manuscript background section, is correct but convoluted and confusing and not to the point. People currently say that AI lacks _taste_, i.e. the ability to discern between correct but mediocre and high quality ways of doing things. 
 
+All of this means that in the end, you need to take responsibility. The best practices outlined above will help.
+
 
 ### Reproducibility
 
@@ -181,8 +159,6 @@ The question of ethics or etiquette for using AI as part of your work is a diffe
 
 It is likely that very soon, AI support is so common that it is simply assumed to be part of the set of tools. Similarly to people mentioning they used R or Python to do their analysis, individuals might mention that they used certain AI tools. Or they will become so common and foundational that nobody mentions them anymore. Similarly to almost nobody mentioning the operating system (Windows/MAc/Linux/etc.) they you use for their work.
 
-I expect that we will likely reach a point in the very near future where AI is used for pretty much every scientific project and thus nobody will bother to mention it anymore. It will be understood that you used it, but that the final responsibility lies with you.
-
 Until then, you should be as transparent and explicit about your AI use as possible. State what you used it for (e.g. coding, draft writing or editing, discussion of analysis plans). And again, you are in charge and responsible.
 
 
@@ -194,7 +170,7 @@ Until then, you should be as transparent and explicit about your AI use as possi
 ::: {.unit-summary}
 # Summary
 
-AI tools can be very useful tools to help you perform modeling and data science projects. Use the tools wisely so that you can both be productive and learn along the way. Remember, in the end you are rsponsible for whatever is part of your project, no matter if you or the AI produced it.
+AI tools are very useful for MDS projects. Use the tools wisely so that you can both be productive and learn along the way. Remember, in the end you are rsponsible for whatever is part of your project, no matter if you or the AI produced it.
 :::
 <!-- end unit-summary div -->
 

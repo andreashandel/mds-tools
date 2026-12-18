@@ -61,10 +61,8 @@ Maybe the most widely used collection of R packages is the [`tidyverse`](https:/
 understandable to you (e.g., functional programming or pipes), but
 you should get the overall idea. For our purpose, the important aspects to
 remember are that the tidyverse is a collection of R packages that are
-all structured similarly (from a user perspective). They play nice with each
-other, and help you in your various analysis tasks as you go from messy
-data to data that is tidied up and ready for formal analysis.
-In general, packages inside the tidyverse focus on data cleaning, processing and visualization. 
+all structured similarly (from a user perspective). They work together to help you turn messy data into data that is ready for analysis.
+In general, packages inside the tidyverse focus on data cleaning, processing, and visualization.
 
 To install all the core packages of the tidyverse, you can use the command `install.packages("tidyverse")`. **We don't recommend doing this.** The reason we dislike it is that you are automatically installing a lot of packages that you might never use. Instead, we recommend installing only the specific tidyverse packages that you need. This also makes it clearer to you which functionality comes from which package. Keeping package use to a minimum also reduces the chance of package conflicts and improves reproducibility.
 
@@ -79,8 +77,8 @@ chain of functions, for it to work there would need to be arguments
 provided to each function, i.e. there needs to be something inside the
 `()`):
 
-```{r, eval = FALSE}
-data %>% filter() %>% 
+```r
+data %>% filter() %>%
          select() %>%
          fct_lump() %>%
          mutate() %>% ...
@@ -103,7 +101,7 @@ see how the data changed from step to step and if it does what you think
 it should. So instead of using a long chain of pipes, you can write the
 code like so:
 
-```{r, eval = FALSE}
+```r
 dat_small1 <- data %>% filter()
 dat_small2 <- dat_small1 %>% select()
 dat_small3 <- dat_small2 %>% fct_lump()
@@ -166,7 +164,7 @@ In this unit, we briefly discussed the `tidyverse` and `tidymodels` collections 
 ::: {.unit-resources}
 # Further Resources
 
-* The book [R for Data Science](https://r4ds.had.co.nz/) by Hadley Wickham and Garrett Grolemund provides a comprehensive introduction to the tidyverse and its applications in data science. 
+* The book [R for Data Science](https://r4ds.had.co.nz/) by Hadley Wickham and Garrett Grolemund provides a comprehensive introduction to the tidyverse and its applications in data science.
 * The [learn section of the tidyverse website](https://www.tidyverse.org/learn/) lists further useful resources.
 * The [tidymodels website](https://www.tidymodels.org/) provides extensive documentation and tutorials on using the tidymodels packages for modeling tasks.
 
@@ -191,7 +189,7 @@ exams2forms::exams2forms(file = quizzes, title = 'r-tidyverse-quiz')
 * Install and load one tidyverse package you need (e.g., `dplyr`), then run `?mutate` and try the first example.
 * Rewrite a simple data transformation twice: once with base R and once with the base pipe `|>` and tidyverse verbs; compare readability.
 * Use `filter()` and `select()` on a small data frame to practice chaining with `|>`.
-* Read the `tidymodels.org` “Get started” page and identify one modeling package you might try for a future project.
+* Read the [tidymodels Get Started page](https://www.tidymodels.org/start/) and identify one modeling package you might try for a future project.
 
 :::
 <!-- end unit-exercise div -->

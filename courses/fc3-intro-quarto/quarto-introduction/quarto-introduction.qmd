@@ -5,7 +5,7 @@ title: Quarto Overview
 ::: {.unit-overview}
 # Overview
 
-This unit provides a brief overview of Quarto. Quarto is a versatile and powerful open-source publishing system designed to simplify the creation of reproducible documents, presentations, websites, and more. 
+Quarto is an open-source publishing system for creating reproducible documents, presentations, and websites.
 
 
 :::
@@ -78,10 +78,9 @@ Quarto is widely applicable in various scenarios:
 - Educational content and tutorials
 - Professional reporting and documentation
 - Websites (such as this one)
-- and more
 
 
-## Quarto vs R Markdown
+## Quarto and R Markdown {#quarto-vs-r-markdown}
 
 Quarto is the more powerful successor of R Markdown. R Markdown is still around and functional. However, most effort is going into implementing new features for Quarto, and it has many more features compared to R Markdown.
 
@@ -90,26 +89,25 @@ Occasionally, you might still need to use R Markdown, and you will find a lot of
 
 ## Basics of Quarto
 
-The Quarto software uses Quarto documents/files as input/source. These are **text files** with the file extension `.qmd`. A Quarto document typically consists of three main components: 
+The Quarto software uses Quarto documents/files as input/source. These are **text files** with the file extension `.qmd`. A Quarto document can include these components.
 
-1. **YAML Front Matter:** Metadata and output configurations defined at the beginning of the file.
-2. **Markdown Text:** Narrative content formatted with Markdown syntax.
-3. **Executable Code Chunks:** Embedded code blocks (R or another language) executed during rendering.
+- **YAML front matter** sets metadata and output options at the beginning of the file.
+- **Markdown** formats the text of the document.
+- **Executable code chunks** are optional and can run code when you render the document.
 
 Here is an example of a minimal Quarto document:
 
-```{markdown}
-
+```markdown
 ---
 title: "Simple Quarto Example"
 format: html
 ---
 
-# This is a heading 
+# This is a heading
 
 ## This is a subheading
 
-Here is text. **This is bold text.** 
+Here is text. **This is bold text.**
 Formatting follows the Markdown syntax.
 
 ## A code example

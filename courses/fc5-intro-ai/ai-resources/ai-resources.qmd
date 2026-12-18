@@ -82,6 +82,23 @@ Skills are basically instructions that allow LLM AI to be better at specific tas
 [Learning Opportunities](https://github.com/DrCatHicks/learning-opportunities) and [Learning Goal](https://github.com/DrCatHicks/learning-goal) by Cat Hicks are meant to use AI as a tool to learn material you are working on. Worth trying out if you are both working on and trying to learn material.
 
 
+## R LLM AI tools
+
+R has several packages that allow you to interact with LLM AI tools from within R. The most comprehensive and best supported one is probably the [`ellmer` R package](https://ellmer.tidyverse.org/) developed by Posit. It provides a unified interface to several LLM AI tools. The `ellmer` website has good tutorials and documentation to get you started. 
+
+Another interesting package is the [btw package](https://posit-dev.github.io/btw/) which allows you to give the AI model context information.
+
+The [vitals R package](https://vitals.tidyverse.org/) is another interesting package. It helps you assess the quality of responses you get from different LLM tools. Especially if you plan on building workflows around LLM AI tools (e.g. agentic approaches), this is an important aspect to consider.
+
+
+## More AI tools
+
+
+
+* [ellmer R package](https://ellmer.tidyverse.org/)
+* [btw R package](https://posit-dev.github.io/btw/)
+
+
 :::
 <!-- end unit-reading div -->
 

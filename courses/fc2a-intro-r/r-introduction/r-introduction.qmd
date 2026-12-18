@@ -5,7 +5,7 @@ title: Introduction to R
 ::: {.unit-overview}
 # Overview
 
-This unit provides a high‑level introduction to R. 
+This unit provides a high-level introduction to R.
 
 :::
 <!-- end unit-overview div -->
@@ -13,7 +13,7 @@ This unit provides a high‑level introduction to R.
 ::: {.unit-goals}
 # Goals
 
-* Understand what R is used for.  
+* Understand what R is used for.
 * Know some of the strengths and weaknesses of R.
 
 :::
@@ -54,11 +54,11 @@ Read the text transcript: [Text transcript](r-introduction-transcript.md)
 # Reading
 
 
-## Programming Languages
+## Programming languages
 
 In brief, programming languages are ways to get a computer to do things. There are many different programming languages, each with its own syntax (rules for how to write code), strengths and weaknesses, and areas of application. Some programming languages are general-purpose, meaning they can be used for a wide range of tasks (e.g., Python, Java, C++). Others are more specialized, designed for specific tasks or domains (e.g., R for statistics, SQL for database queries).
 
-For data-science-type work, there are several popular programming languages, including R, Python, Julia, and MATLAB. Each of these languages has its own strengths and weaknesses, and the choice of which one to use often depends on the specific needs of the project, the preferences of the team, and the existing ecosystem of tools and libraries.
+Several programming languages are popular in data science, including R, Python, Julia, and MATLAB. Each of these languages has its own strengths and weaknesses, and the choice of which one to use often depends on the specific needs of the project, the preferences of the team, and the existing ecosystem of tools and libraries.
 
 ## The R language
 
@@ -69,11 +69,11 @@ R is a programming language and software environment specifically designed for s
 
 Like every programming language, R has its advantages and disadvantages. Feel free to do a web search on that topic, and you will encounter tons of people with tons of opinions. Some of the features that are useful to us are:
 
--   R is Open Source, FREE, and cross-platform.
+-   R is free, open source, and cross-platform.
 -   R is a "high-level" programming language, relatively easy to learn (compared to Fortran, C, etc.).
 -   R comes with many integrated functions.
 -   R is great for statistics, data analysis, and graphics.
--   The R Community is very dynamic, helpful and welcoming.
+-   The R community is active, helpful, and welcoming.
 -   Through R packages, it is easy to get lots of state-of-the-art algorithms.
 -   Documentation and help files for R are generally good.
 
@@ -96,7 +96,7 @@ This unit explained what R is and its strengths and weaknesses.
 ::: {.unit-resources}
 # Further Resources
 
-Since R is widely used, there's a ton of information available. The official R website is actually not the best source for introductory documentation, but the Internet is full of tutorials on every aspect of R. Google will help you find information, and your favorite AI too can also either explain things to you, or even write code for you.
+Since R is widely used, there's a ton of information available. The official R website is actually not the best source for introductory documentation, but the Internet is full of tutorials on every aspect of R. Google will help you find information, and your favorite AI tool can explain things or write code for you.
 
 
 :::
@@ -119,7 +119,6 @@ exams2forms::exams2forms(file = quizzes, title = 'r-introduction-quiz')
 ::: {.unit-exercise}
 # Practice
 
-* Look through the official [R website](https://www.r-project.org/) to learn about the language. Read anything that sounds interesting to you.
 * Ask your favorite AI to give you a quick overview of R, compare it to some other language you already know (if applicable), and provide you with any other R-related information you are curious about.
 
 :::

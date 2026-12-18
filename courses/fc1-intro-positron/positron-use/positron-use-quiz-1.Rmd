@@ -1,27 +1,27 @@
 Question
 ========
-What happens when you click the Run (triangle) button on an R script in Positron?
+You have saved notes.txt and want to make a copy called notes-copy.txt in the same folder. Which command should you use?
 
 Answerlist
 ----------
-* The script is sourced in the R console and outputs (like plots) appear in the lower panes
-* The file is opened in an external R GUI instead
-* Only the first line is executed and the rest ignored
-* The script is compiled without running any code
+* Close Editor
+* Save As
+* Save
+* Find
 
 Solution
 ========
-Pressing Run sources the script in Positron, showing console output and plots in the integrated panes.
+Use Save As to save the open document under a new name. The original saved file stays in the folder.
 
 Answerlist
 ----------
-* True
 * False
+* True
 * False
 * False
 
 Meta-information
 ================
-exname: positron-run-script
+exname: positron-save-as
 extype: schoice
-exsolution: 1000
+exsolution: 0100

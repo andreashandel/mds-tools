@@ -60,7 +60,7 @@ You can find the [GitHub Docs](https://docs.github.com/) on the GitHub website a
 
 
 
-## Community Resources
+## Community resources
 
 The [GitHub community site](https://github.com/community) is a good place to ask questions and find answers related to GitHub.
 
@@ -83,7 +83,7 @@ This unit listed a few additional resources. These days, AI tools are also often
 ::: {.unit-resources}
 # Further Resources
 
-See above.
+See [Official documentation](#official-documentation) and [Community resources](#community-resources).
 
 :::
 <!-- end unit-resources div -->

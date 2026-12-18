@@ -5,7 +5,7 @@ title: Basics of Coding in R
 ::: {.unit-overview}
 # Overview
 
-This unit covers some very minimal coding in R.
+This unit introduces a few basic R coding concepts and ways to get help.
 :::
 
 <!-- end unit-overview div -->
@@ -19,7 +19,6 @@ This unit covers some very minimal coding in R.
 
 <!-- end unit-goals div -->
 
-```{=html}
 <!--
 ::: {.unit-video}
 # Video
@@ -51,9 +50,6 @@ Read the text transcript: [Text transcript](r-coding-basics-transcript.md)
 :::
 -->
 <!-- end unit-transcript div -->
-```
-
-<!-- end unit-video div -->
 
 ::: {.unit-reading}
 # Reading
@@ -79,11 +75,9 @@ will get frustrated with some weird error message in your code (still
 happens to me at least once a week), and you will eventually figure it
 out. Make use of the great resources that are out there.
 
-This figure illustrates the journey of learning to write code:
+This figure, which was likely inspired by the [Dunning-Kruger effect](https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect), illustrates the journey of learning to write code:
 
-![The journey of learning to code. Source:
-https://www.thinkful.com/blog/. Original post is not online
-anymore.](learning-to-code.jpg){fig-alt="Graph titled Coding Confidence vs Competence. The x-axis is Competence and y-axis is confidence. The first peak is called the hand-holding honeymoon, the decline is called the cliff of confusion, the bottom of the decline is called the desert of despair, the beginning of the incline is called the upswing of awesome, and the end of the graph is the highest peak that says Job Ready."}
+![The journey of learning to code. Originally published on the Thinkful blog.](learning-to-code.jpg){fig-alt="Graph titled Coding Confidence vs Competence. The x-axis is Competence and y-axis is confidence. The first peak is called the hand-holding honeymoon, the decline is called the cliff of confusion, the bottom of the decline is called the desert of despair, the beginning of the incline is called the upswing of awesome, and the end of the graph is the highest peak that says Job Ready."}
 
 My goal is that during this course, you will reach the beginning of the
 *upswing of awesome*, at least when it comes to being able to use R to
@@ -142,14 +136,13 @@ round(mean(df$score), digits = 1)
 Maybe the most important skill for learning any programming language is
 figuring out how to find and get help with any problem.
 
-In the past, we recommended starting with Google, StackOverflow, and the
+In the past, we recommended starting with Google, Stack Overflow, and the
 Internet to find relevant help. At this point, most of the time, you
 will likely get the best initial help from some AI tool. We recommend
 starting there, and if that doesn't solve your problem, then move on to
 other sources.
 
-![Fortunately rare for R. Source:
-xkcd.com.](xkcd_wisdom_of_the_ancients.png){width="90%"
+![Wisdom of the Ancients, by [xkcd](https://xkcd.com/979/).](xkcd_wisdom_of_the_ancients.png){width="90%"
 fig-alt="An xkcd comic of a stick figure shaking a computer screen saying 'Who were you, denvercoder9? What did you see?!'. Outside the box, it says 'Never have I felt so close to another soul. And yet so helplessly alone as when I Google an error and there's one result. A thread by someone with the same problem and no answer last posted in 2003."}
 
 In those rare cases when AI doesn't help and you cannot find the right
@@ -275,13 +268,11 @@ exams2forms::exams2forms(file = quizzes, title = 'r-coding-basics-quiz')
 # Practice
 
 -   Write a short script that creates a vector, computes its mean, and
-    prints the result; save it as `.R` and run the whole file.
+    prints the result. Save the file with a `.R` extension and run the whole script.
 -   Add comments (`#`) to that script explaining what each line does,
-    then rerun to confirm nothing changes.
+    then rerun it to confirm that the result is the same.
 -   Use both `scores * 2` and `mean(scores)` on a numeric vector to see
     vectorization in action; change the values and rerun.
--   Rewrite a small operation twice: once without a pipe and once with
-    `|>`, and compare which you find clearer.
 :::
 
 <!-- end unit-exercise div -->

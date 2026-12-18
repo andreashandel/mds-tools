@@ -73,7 +73,7 @@ Let's go through a minimal Git workflow in Positron. Open the GitHub repository 
 
 If you recently did a push/pull with GitHub Desktop, the panel showing changes should be empty. You will also see in the bottom panel that the `main` symbol (your local repo) and the `origin/main` symbol (the remote repo on GitHub) are in sync and on the same line.
 
-Now edit the README file or another file you created in that repository. After saving the file, go back to the Git panel in Positron. You should see the changed file listed in the top panel.
+Now edit `README.md` or another file you created in that repository. After saving the file, go back to the Git panel in Positron. You should see the changed file listed in the top panel.
 
 You will also see the `Commit` button. In the box above, write a short, descriptive commit message. Then click the `Commit` button.
 
@@ -99,7 +99,7 @@ Positron provides an alternative to GitHub Desktop for performing Git/GitHub tas
 # Further Resources
 
 * [The Positron documentation](https://positron.posit.co/git.html) provides a few more details for using Git in Positron.
-* [The VS Code documentation](https://code.visualstudio.com/docs/sourcecontrol/overview) has very detailed instructions and explanations of Git functionality in VS Code (reminder: Positron is basically VS Code).
+* [The VS Code documentation](https://code.visualstudio.com/docs/sourcecontrol/overview) has very detailed instructions and explanations of Git functionality in VS Code that also apply to Positron.
 
 :::
 <!-- end unit-resources div -->
@@ -122,7 +122,7 @@ exams2forms::exams2forms(file = quizzes, title = 'github-positron-quiz')
 
 ::: {.unit-exercise}
 # Practice
-* Open a GitHub repository in Positron. As needed, find one online and clone it to your computer (with or without forking it). Change a few files in the repo, then commit and push the changes to GitHub using Positron's Git panel. 
+* Open a GitHub repository in Positron. As needed, find one online and clone it to your computer (with or without forking it). Change a few files in the repo, then commit and push the changes to GitHub using Positron's Git panel.
 
 
 :::

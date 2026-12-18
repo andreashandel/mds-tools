@@ -5,7 +5,7 @@ title: R Installation and Setup
 ::: {.unit-overview}
 # Overview
 
-This unit covers the installation and setup of R. 
+This unit covers the installation and setup of R.
 
 :::
 <!-- end unit-overview div -->
@@ -54,9 +54,13 @@ Read the text transcript: [Text transcript](r-install-setup-transcript.md)
 
 ## Installation
 
-R can be freely downloaded from [its website](https://www.r-project.org/). Pick the version that matches your operating system and architecture. It should be possible for you to install it without having admin rights. However, your mileage might vary and it is possible that you might need administrator rights after all to install it.
+Download R for free from the [R website](https://www.r-project.org/). Choose the installer that matches your operating system and processor. It should be possible for you to install it without having admin rights. However, your mileage might vary and it is possible that you might need administrator rights after all to install it.
 
 You might be asked some questions during the install process. It is safe to always go with the defaults, unless you know you need something different. 
+
+::: {.note}
+While Positron comes with R included, it's still a good idea to install a separate version of R on your system. This allows you to use R outside of Positron as well, and it also allows AI tools to access R. If the version of R included with Positron does not fully match your stand-alone one, that's generally not a problem. It can become an issue with packages, you might have to install them for each R session. It's generally best to point Positron to your stand-alone R installation.
+:::
 
 
 ## Setup
@@ -65,7 +69,7 @@ Once R is installed, you can open it. The graphical interface you see will look 
 
 ## Quick spin
 
-Just to make sure `R` is running, you can type some math into the console at the `>` sign. E.g. if you type `2+2`, you should get `4` as a result.
+To check that R is running, type `2 + 2` at the `>` prompt in the Console and press Enter. You should see `[1] 4`.
 
 Most of the power of R comes from add-ons called packages, which we'll cover shortly. For now, you can try to install one. Type `install.packages('dplyr')` into the console. You might be asked to select a CRAN mirror. Just pick the first one (Cloud) - or really any. This will download and install the `dplyr` package, which is a very useful package for data manipulation. To check if it worked, type `library(dplyr)`. You'll see some messages, maybe even a warning message about the package having been built under a different version of R. That's ok for now, as long as you don't get any error messages. 
 
@@ -76,13 +80,13 @@ R should be working and ready to use. You can close it.
 
 R is pretty stable and not much changes between versions. As long as you have one of the more recent versions installed, you should be good. If you want to upgrade, just install the new version. It will not override the old one, so if you want to get rid of that one, you need to uninstall it yourself. 
 
-Note that when you update to a new version of R, you might also need to re-install R packages (discussed shortly.)
+Note that when you update to a new version of R, you might also need to reinstall R packages (discussed in the R Packages unit).
 
 
-## Rtools Install
+## Installing Rtools {#rtools-install}
 
 If you just plan to use R and R packages as they are, you are all set and don't need Rtools. However, if you
-plan on compiling packages from source on Windows, you will [need to install Rtools.](https://cran.r-project.org/bin/windows/Rtools/). Make sure to download the version that matches your R version. Follow the installation instructions on that page.
+plan on compiling packages from source on Windows, you will [need to install Rtools](https://cran.r-project.org/bin/windows/Rtools/). Follow the instructions for the version that matches your R installation.
 
 :::
 <!-- end unit-reading div -->
@@ -99,7 +103,7 @@ We discussed how to install R and how to keep it updated. You should now be read
 ::: {.unit-resources}
 # Further Resources
 
-See the note in the further resources section of the introductory unit.
+See the [Further Resources section of Introduction to R](../r-introduction/r-introduction.qmd#further-resources).
 There is lots of information available online, including install/setup. If you have any issues, just ask Google or your favorite AI for help.
 
 
@@ -122,10 +126,14 @@ exams2forms::exams2forms(file = quizzes, title = 'r-install-setup-quiz')
 ::: {.unit-exercise}
 # Practice
 
-* Open R, run `2+2`, and confirm you see `4` in the console.
-* Run `sessionInfo()` or `version` in R to double-check your installation details.
-* Install a small package (e.g., `install.packages("palmerpenguins")`), load it with `library()`, and run one example from its help file.
-* Restart R and run a saved script via `source("path/to/script.R")` to ensure your setup works across sessions.
+* Open R and run `sessionInfo()` to check your installation details.
+* Install a small package, load it, and run an example from its help page. For instance, you can use `palmerpenguins`.
+
+    ```r
+    install.packages("palmerpenguins")
+    library(palmerpenguins)
+    ?penguins
+    ```
 
 :::
 <!-- end unit-exercise div -->

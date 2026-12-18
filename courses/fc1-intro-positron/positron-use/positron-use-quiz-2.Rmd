@@ -1,27 +1,27 @@
 Question
 ========
-How can you run code line by line from the editor in Positron?
+You edit a line and see a dot on the editor tab. What does the dot indicate?
 
 Answerlist
 ----------
-* Only the Run button can execute code
-* You must copy code into the Terminal manually
-* Place the cursor on a line and press Ctrl/Cmd + Enter to execute it
-* Line-by-line execution is not supported
+* The file contains a search match.
+* The file has been renamed.
+* The file has been saved to disk.
+* The open file has unsaved edits.
 
 Solution
 ========
-Use Ctrl/Cmd + Enter to execute the current line (and step through subsequent lines) directly from the editor.
+The dot indicates that the open file has changes that have yet to be saved to disk.
 
 Answerlist
 ----------
 * False
 * False
-* True
 * False
+* True
 
 Meta-information
 ================
-exname: positron-line-run
+exname: positron-unsaved-edit
 extype: schoice
-exsolution: 0010
+exsolution: 0001

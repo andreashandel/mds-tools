@@ -1,5 +1,5 @@
 ---
-title: A brief introduction to Git/GitHub  
+title: A brief introduction to Git/GitHub
 subtitle: ""
 ---
 
@@ -10,7 +10,7 @@ This course provides a brief introduction to Git and GitHub.
 
 The focus is on getting you set up so you can start using Git/GitHub. The information we provide is not a thorough course on Git/GitHub. You'll be doing a lot of _learning as you go_ once you start using these tools.
 
-This course focuses on the _how_ of Git/GitHub, and only briefly talks about the big-picture for _why_ to use Git/GitHub. 
+This course focuses on the _how_ of Git/GitHub, and only briefly talks about the big-picture for _why_ to use Git/GitHub.
 
 :::
 
@@ -44,7 +44,7 @@ This course focuses on the _how_ of Git/GitHub, and only briefly talks about the
 ::: {.course-prerequisites}
 # Course Prerequisites
 
-We show how to use Git/GitHub with Positron. For that, you should be familiar with Positron at least at the level covered in our [**Brief Introduction to Positron** course](fc1-intro-positron.qmd). 
+We show how to use Git/GitHub with Positron. For that, you should be familiar with Positron at least at the level covered in our [**Brief Introduction to Positron** course](fc1-intro-positron.qmd).
 
 If you don't want to use Git/GitHub through Positron, you can skip that part of the course and still follow along with the rest.
 
@@ -56,20 +56,20 @@ If you don't want to use Git/GitHub through Positron, you can skip that part of 
 ::: {.course-content}
 # Course Content
 
-The course covers these topics (and more):
-
-- Introduction
-- Install and Setup
+- Introduction to Git/GitHub
+- Installation and Setup
 - Basic Use
-- Branches, Forks and Pull Requests
-- Important Caveats and Limitations
+- Git and GitHub in Positron
+- Branches, Forks, and Pull Requests
+- Additional Topics
 - Further Resources
+
 :::
 
 
 ::: {.course-getstarted}
 # Get started
 
-[Click here to start this course.](/courses/fc4-intro-github/intro-github-toc.qmd)
+[View the course units](/courses/fc4-intro-github/intro-github-toc.qmd)
 
 :::

@@ -1,5 +1,5 @@
 ---
-title: A brief introduction to R 
+title: A brief introduction to R
 ---
 
 ::: {.course-overview}
@@ -39,7 +39,7 @@ This course provides a very brief introduction to the `R` programming language. 
 ::: {.course-prerequisites}
 # Course Prerequisites
 
-* We assume you have Positron up and running and can use it at the level covered in our [**Brief Introduction to Positron** course](fc1-intro-positron.qmd). 
+This course assumes you have installed Positron and are familiar with the material in [A brief introduction to Positron](fc1-intro-positron.qmd).
 
 :::
 
@@ -48,20 +48,20 @@ This course provides a very brief introduction to the `R` programming language. 
 ::: {.course-content}
 # Course Content
 
-The course covers these topics (and more):
-
-- Introduction
-- Install and Setup
-- Basic Functionality
-- Packages and the tidyverse ecosystem
-- Coding Tips
-- Further Resources
+- Introduction to R
+- R Installation and Setup
+- Using R through Positron
+- Basics of Coding in R
+- R Packages
+- R tidyverse, tidymodels and more
+- R Coding Tips
+- Further R Resources
 :::
 
 
 ::: {.course-getstarted}
 # Get started
 
-[Click here to start this course.](/courses/fc2a-intro-r/intro-r-toc.qmd)
+[View the course units](/courses/fc2a-intro-r/intro-r-toc.qmd)
 
 :::

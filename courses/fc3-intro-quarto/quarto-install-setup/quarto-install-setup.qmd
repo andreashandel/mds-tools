@@ -59,20 +59,24 @@ Visit the [Get started page](https://quarto.org/docs/get-started/) on the Quarto
 
 Install it like you would any other software. If you don't have administrator rights to your computer, choose the user installation, which hopefully will work without admin rights. If not, you might need to have your admin install Quarto for you.
 
+::: {.note}
+Positron comes with a built-in version of Quarto. It's still a good idea to install the latest version of Quarto on your system, so you can use it outside of Positron as well. This is also helpful to allow AI tools to access Quarto.
+:::
 
-## Testing/using Quarto
+## Testing Quarto {#testingusing-quarto}
 
-Quarto is a command-line tool. That means you run it from a terminal (Mac/Linux) or command prompt (Windows). We will essentially always call it from within Positron. 
+Quarto has a command-line interface. In this course, you will mostly use Quarto from inside Positron, either by clicking buttons or using the built-in terminal.
 
-But to test it, open a terminal/command prompt. If you are on Windows, look for the "Command Prompt" or "Terminal" application and open it. If you are on a Mac, open the "Terminal" application. At the `>` symbol, type the following:
+But it's good to know that you can get to and use Quarto outside of Positron. To test it, open Command Prompt or Terminal on Windows, or Terminal on a Mac. Type the following command at the prompt.
 
 ```bash
 quarto --version
 ```
 
-If the install worked, you should see it show the version of the software you just downloaded and installed.
+The command prints the Quarto version that the terminal is using.
 
-If you ever need to see what commands you can use with Quarto, type:
+To list the available commands, enter the following.
+
 ```bash
 quarto --help
 ```
@@ -82,13 +86,13 @@ Though to be honest, what you get is not that informative. It's just a quick way
 
 ## Quarto configuration
 
-Quarto interacts with a lot of other tools. Not all are needed, depending on what you want to do. To see this list of tools and if they are available on your system, type this into the console/terminal:
+Quarto interacts with a lot of other tools. Not all are needed, depending on what you want to do. To check which tools are available, run this command in the terminal.
 
 ```bash
 quarto check
 ```
 
-If you want to create PDF documents -- which is often very useful -- you will need to install a TeX distribution. Quarto recommends `TinyTeX` for this. You can install it by typing the following command into the console:
+You will likely want to turn some Quarto documents into `pdf` files at some point. To create PDF documents, you will need a TeX distribution. Quarto recommends TinyTeX. You can install it by typing the following command in the terminal.
 
 ```bash
 quarto install tinytex
@@ -132,7 +136,7 @@ exams2forms::exams2forms(file = quizzes, title = 'quarto-install-setup-quiz')
 ::: {.unit-exercise}
 # Practice
 
-There's nothing else to practice for now. We hope the install worked and you verified by trying the commands above. 
+There's nothing else to practice for now. We hope the install worked and you verified by trying the commands above.
 
 
 ::: 

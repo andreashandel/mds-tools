@@ -1,17 +1,17 @@
 Question
 ========
-Which Positron pane is designed to show plots, HTML widgets, and rendered Quarto previews?
+You create a plot with R, want to browse a data frame, and preview a Quarto HTML document inside Positron. Where would you find each result, in that order?
 
 Answerlist
 ----------
-* The Viewer pane (bottom right)
-* The Activity Bar on the left
-* The Environment pane
-* The Terminal tab
+* Session → Plots, Data Explorer, Viewer
+* Viewer, Data Explorer, Session → Plots
+* Session → Plots, Viewer, Data Explorer
+* Data Explorer, Session → Plots, Viewer
 
 Solution
 ========
-The Viewer pane displays visual output such as plots, HTML widgets, and internal Quarto previews.
+Session → Plots shows the plot from your R session. Data Explorer lets you browse the data frame. Viewer displays the internal Quarto HTML preview.
 
 Answerlist
 ----------

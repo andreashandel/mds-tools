@@ -134,9 +134,8 @@ website:
       collapse-level: 2
       contents: 
         - courses/fc5-intro-ai/intro-ai-toc.qmd
-        - courses/fc5-intro-ai/ai-introduction/ai-introduction.qmd
         - courses/fc5-intro-ai/ai-llm-introduction/ai-llm-introduction.qmd
-        - courses/fc5-intro-ai/ai-tools/ai-tools.qmd
+        - courses/fc5-intro-ai/ai-tools-setup/ai-tools-setup.qmd
         - courses/fc5-intro-ai/ai-coding/ai-coding.qmd
         - courses/fc5-intro-ai/ai-data-analysis/ai-data-analysis.qmd
         - courses/fc5-intro-ai/ai-resources/ai-resources.qmd

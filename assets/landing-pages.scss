@@ -67,6 +67,10 @@
 .course-content > :not(h1),
 .course-getstarted > :not(h1) {
   padding: 1em;
+
+  &:is(ul, ol) {
+    padding-inline-start: 2em;
+  }
 }
 
 /* Section-specific themes */

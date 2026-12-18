@@ -6,7 +6,7 @@ subtitle: ""
 ::: {.unit-overview}
 # Overview
 
-In this unit, we discuss a few additional topics related to Git/GitHub that are worth mentioning in the context of modeling and data science work.
+In this unit, we discuss a few additional topics related to Git/GitHub that come up in modeling and data science projects.
 
 :::
 <!-- end unit-overview div -->
@@ -72,7 +72,7 @@ If you do end up with merge conflicts -- we have all been there -- here are a fe
 
 ### Force push
 
-If you are sure your local version is the correct one, you can perform a **force push**. A force push will overwrite the remote repo with the local repo forcibly. This means that the remote will be updated with any changes that exist on your local computer. If any changes have been made to the code since you began editing (i.e. someone else has made a commit to the repo while you were working on it) they will be **destroyed** by the force push since they are not on your local repo. Use with care. 
+If you are sure your local version is the correct one, you can perform a **force push**. A force push will overwrite the remote repo with the local repo forcibly. This means that the remote will be updated with any changes that exist on your local computer. If any changes have been made to the code since you began editing (i.e. someone else has made a commit to the repo while you were working on it) they will be **destroyed** by the force push since they are not on your local repo. Use with care.
 
 
 ### Discard changes
@@ -86,7 +86,7 @@ One option is to copy the parts you changed to a safe location outside the repos
 
 If you want to keep updates from both your local and the remote repository, you have to resolve the merge conflict. 
 
-GitHub Desktop and Positron provide tools to help you resolve conflicts, they basically show you the two versions of the document and you can decide which parts you want. This works well for text files (code, Rmd, md, etc.). However, it doesn't work well for other files (Word, Excel, images, `Rds` files, etc.). 
+GitHub Desktop and Positron provide tools to help you resolve conflicts, they basically show you the two versions of the document and you can decide which parts you want. This works well for text files (code, Rmd, md, etc.). However, it doesn't work well for other files (Word, Excel, images, `.rds` files, etc.).
 
 
 
@@ -114,13 +114,13 @@ Git allows you to specify certain files and folders that are not being tracked, 
 ```
 data/raw/
 ```
-This would exclude the entire `raw` folder inside the `data` folder from being tracked by Git. You can add as many patterns as you want to the `.gitignore` file. 
+This would exclude the entire `raw` folder inside the `data` folder from being tracked by Git. You can add as many patterns as you want to the `.gitignore` file.
 
 An important drawback of this approach is that if you work on multiple machines, or work with collaborators, everyone needs to make sure to have the same sensitive files outside of the repository on their local machines. This can be a logistical challenge.
 
 A possible workaround is to place these files into another Sync service, such as Dropbox, OneDrive, or Google Drive that you consider to be safe. You can then load the files from there when running your code. This way, the sensitive files are not in the Git repository, but you can still share them with collaborators via the Sync service. (This approach also works well for large files that you can't sync with Git/GitHub.)
 
-:::{.warning}
+::: {.warning}
 Remember that Git tracks the full project history. So if at any time you added a file with sensitive information, even if you delete it later, it's still in the history and can be found. If that happens, you basically need to completely delete the GitHub repository (after copying all important files to a safe location) and starting over with a new repository, taking care to keep sensitive files out of this new repo.
 :::
 
@@ -141,7 +141,7 @@ Git LFS requires some effort at setting it up. It is only worth it if you know y
 
 ### Reduce files
 
-If you have large raw data files but won't need all of the content for your project, try to reduce their size before putting them into the GitHub repository. You basically perform some cleaning and processing outside the repo, with the aim of getting the data you need for our project into a smaller size. Then copy that reduced dataset into your repo and use it as a starting point. You might also want to change the format of the data to something that is compressed/optimized. For instance if you have raw data in `CSV` format, you can remove parts you don't need for your project and save the rest as an `Rds` or other compressed format. That file might be small enough to be tracked by GitHub.
+If you have large raw data files but won't need all of the content for your project, try to reduce their size before putting them into the GitHub repository. You basically perform some cleaning and processing outside the repo, with the aim of getting the data you need for your project into a smaller size. Then copy that reduced dataset into your repo and use it as a starting point. You might also want to change the format of the data to something that is compressed/optimized. For instance if you have raw data in `CSV` format, you can remove parts you don't need for your project and save the rest as an `.rds` file or other compressed format. That file might be small enough to be tracked by GitHub.
 
 
 ### Prevent large intermediate files
@@ -151,14 +151,14 @@ Some modeling workflows create large intermediate files (e.g., model output file
 
 ### Keeping files local
 
-You can also follow the steps outlined above in the `Confidentiality` section to keep some files out of the GitHub workflow.
+You can also follow the steps in [Confidentiality](#confidentiality) to keep some files out of the GitHub workflow.
 
 For instance, you can place large files into a special folder in your GitHub repository (e.g. one called `largefiles`) and then add an entry to the `.gitignore` file to tell GitHub to ignore this folder. The problem is of course the same as mentioned above: if someone else wants to work on your project, they won't automatically have those large files. If the files are generated by your code (e.g., they are the result of running a simulation), they can just re-run your code and get themselves a local copy of these files. If that's not possible, either because the files are input (such as data) or it takes too long to re-run the code, you will have to manually share these files/folder with them.
 
 
 ## Starting over
 
-Sometimes, you might have gotten yourself into a deep GitHub mess. For instance you just can't properly resolve your merge conflicts. Or you tried to track large files, even though you were told not to do so. Or you accidentally placed a confidential file into a public repo and pushed it online. 
+Sometimes, you might have gotten yourself into a deep GitHub mess. For instance you just can't properly resolve your merge conflicts. Or you tried to track large files, even though you were told not to do so. Or you accidentally placed a confidential file into a public repo and pushed it online.
 
 Fear not, there is always an option to start over. Here is how you can do that.
 
@@ -191,7 +191,7 @@ Using GitHub requires paying attention to common pitfalls like merge conflicts a
 ::: {.unit-resources}
 # Further Resources
 
-* [Git LFS documentation](https://git-lfs.github.com/) provides more information on setting up and using Git LFS.
+* [Git LFS documentation](https://git-lfs.com/) provides more information on setting up and using Git LFS.
 
 :::
 <!-- end unit-resources div -->

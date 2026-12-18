@@ -5,7 +5,7 @@ title: Configuring Positron
 ::: {.unit-overview}
 # Overview
 
-This unit discusses a few ways you can configure and customize Positron. 
+This unit shows how to customize Positron.
 :::
 <!-- end unit-overview div -->
 
@@ -53,7 +53,7 @@ Read the text transcript: [Text transcript](positron-configuration-transcript.md
 ## Introduction
 
 
-Positron is highly customizable just like VS Code the software it is based on. This flexibility allows you to tailor the editor to your specific workflow and preferences. There's a lot you can customize, we'll only briefly look at a few main areas here.
+Like VS Code, Positron lets you customize the editor to suit your workflow. This unit covers a few common settings.
 
 
 ## Settings 
@@ -63,8 +63,8 @@ Under the gear symbol in the lower left corner, you can access all of Positron's
 
 There are way too many settings to cover them all here, but you can search for specific settings using the search bar. Some of the most useful settings include:
 
-* **Editor Font Size**: Adjust the font size for better readability.
-* **Editor Word Wrap**: Enable or disable word wrapping in the editor.
+* Adjust **Editor Font Size** to make code easier to read.
+* Use **Editor Word Wrap** to control whether long lines wrap in the editor.
 
 One important fact to keep in mind: You can change settings globally (for all projects) or per project. If you want to change a setting only for the current project, make sure to select the *Workspace* tab at the top of the settings window. If you want to change it globally, select the *User* tab at the top of the settings window.
 
@@ -78,7 +78,7 @@ You can explore themes by clicking on the gear icon in the lower left corner, th
 Theme selection can help adjust things to make work as ergonomic for you as possible. It's completely your choice how you set up your colors. To be clear, the themes do not change anything about the code; they are just potentially helping you read/write code. 
 
 
-## Key Bindings
+## Key bindings
 
 
 Some users prefer different keyboard shortcuts for common commands. Positron allows you to customize these key bindings to match your workflow. 
@@ -95,7 +95,7 @@ It should be clear from just this brief discussion that Positron is highly custo
 
 In general, if you find yourself thinking "I wish I could change Positron to do/show X", there's probably a way to do so. If it's not built into Positron, you might find the needed functionality in an extension, which is discussed in a separate unit. 
 
-And again remember, while Positron is fairly new, it's based on VS Code which has been around for a while and is widely used. So if you are trying to figure out to customize something, it's probably better to search for "How do I do X in VS Code" instead of "How do I do X in Positron". Many of the same principles and settings apply.
+And again remember, while Positron is fairly new, it's based on VS Code which has been around for a while and is widely used. So if you are trying to figure out how to customize something, it's probably better to search for "How do I do X in VS Code" instead of "How do I do X in Positron". Many of the same principles and settings apply.
 
 :::
 <!-- end unit-reading div -->
@@ -133,7 +133,7 @@ exams2forms::exams2forms(file = quizzes, title = 'positron-configuration-quiz')
 ::: {.unit-exercise}
 # Practice
 
-* Change the font size to 16px and enable word wrap.
+* Change the font size to 16 px and enable word wrap.
 * Install a new color theme (for instance one of the many *Solarized* themes) and give it a try.
 
 :::

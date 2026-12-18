@@ -5,7 +5,7 @@ title: More Quarto
 ::: {.unit-overview}
 # Overview
 
-In this unit, you will learn a few additional features and use cases of Quarto. 
+This unit introduces presentations, websites, and other projects you can create with Quarto.
 :::
 
 <!-- end unit-overview div -->
@@ -58,9 +58,9 @@ Read the text transcript: [Text transcript](quarto-beyond-basics-transcript.md)
 
 Quarto can also be used to create presentations. Quarto supports multiple presentation formats, including HTML-based presentations using frameworks like Reveal.js, PowerPoint output, and Beamer for PDF presentations. In general, unless you need a specific format, we recommend using `revealjs`.
 
-To create a presentation, you start with a Quarto document (`.qmd`) and specify the presentation format in the YAML front matter. For example, to create a Reveal.js presentation, you would use:
+To create a presentation, you start with a Quarto document (`.qmd`) and specify the presentation format in the YAML front matter. For a Reveal.js presentation, use this YAML front matter.
 
-```{verbatim}
+```yaml
 ---
 title: "My Presentation"
 author: "Your Name"
@@ -83,7 +83,7 @@ To create a Quarto website, you typically start by creating a new Quarto project
 
 ## Other Quarto products
 
-In addition to documents, presentations, and websites, Quarto also supports other products such as dashboards, books and manuscripts. These products are built on the same principles as documents and websites but come with additional features tailored to their specific use cases.
+In addition to documents, presentations, and websites, Quarto also supports other products such as dashboards, books, and manuscripts. These products are built on the same principles as documents and websites but come with additional features tailored to their specific use cases.
 
 
 
@@ -101,9 +101,9 @@ In this unit, you learned about some additional features and use cases of Quarto
 
 ::: {.unit-resources}
 # Further Resources
-* The `Presentations` section of the [Quarto Guide](https://quarto.org/docs/guide/) contains a lot of useful information for creating presentations.
-* The `Websites` section of the [Quarto Guide](https://quarto.org/docs/guide/) is a rather comprehensive explanation of how to create Quarto based websites.
-* You guessed it - for information on some of the other products you can create with Quarto, check out the appropriate section of the [Quarto Guide](https://quarto.org/docs/guide/).
+* [Quarto presentations](https://quarto.org/docs/presentations/)
+* [Quarto websites](https://quarto.org/docs/websites/)
+* [Quarto Guide](https://quarto.org/docs/guide/)
 
 
 
