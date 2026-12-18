@@ -24,6 +24,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -47,9 +82,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-43791b49e25939f780b5153a5ae81071.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-ece7acc73b4709bdef635789fc0be26f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -210,7 +245,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#setup" id="toc-setup" class="nav-link" data-scroll-target="#setup">Setup</a></li>
   <li><a href="#quick-spin" id="toc-quick-spin" class="nav-link" data-scroll-target="#quick-spin">Quick spin</a></li>
   <li><a href="#updating-r" id="toc-updating-r" class="nav-link" data-scroll-target="#updating-r">Updating R</a></li>
-  <li><a href="#rtools-install" id="toc-rtools-install" class="nav-link" data-scroll-target="#rtools-install">Rtools Install</a></li>
+  <li><a href="#rtools-install" id="toc-rtools-install" class="nav-link" data-scroll-target="#rtools-install">Installing Rtools</a></li>
   </ul></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a></li>
   <li><a href="#further-resources" id="toc-further-resources" class="nav-link" data-scroll-target="#further-resources">Further Resources</a></li>
@@ -287,8 +322,11 @@ Read the text transcript: [Text transcript](r-install-setup-transcript.md)
 <h1>Reading</h1>
 <section id="installation" class="level2">
 <h2 class="anchored" data-anchor-id="installation">Installation</h2>
-<p>R can be freely downloaded from <a href="https://www.r-project.org/">its website</a>. Pick the version that matches your operating system and architecture. It should be possible for you to install it without having admin rights. However, your mileage might vary and it is possible that you might need administrator rights after all to install it.</p>
+<p>Download R for free from the <a href="https://www.r-project.org/">R website</a>. Choose the installer that matches your operating system and processor. It should be possible for you to install it without having admin rights. However, your mileage might vary and it is possible that you might need administrator rights after all to install it.</p>
 <p>You might be asked some questions during the install process. It is safe to always go with the defaults, unless you know you need something different.</p>
+<div class="note">
+<p>While Positron comes with R included, it’s still a good idea to install a separate version of R on your system. This allows you to use R outside of Positron as well, and it also allows AI tools to access R. If the version of R included with Positron does not fully match your stand-alone one, that’s generally not a problem. It can become an issue with packages, you might have to install them for each R session. It’s generally best to point Positron to your stand-alone R installation.</p>
+</div>
 </section>
 <section id="setup" class="level2">
 <h2 class="anchored" data-anchor-id="setup">Setup</h2>
@@ -296,18 +334,18 @@ Read the text transcript: [Text transcript](r-install-setup-transcript.md)
 </section>
 <section id="quick-spin" class="level2">
 <h2 class="anchored" data-anchor-id="quick-spin">Quick spin</h2>
-<p>Just to make sure <code>R</code> is running, you can type some math into the console at the <code>&gt;</code> sign. E.g. if you type <code>2+2</code>, you should get <code>4</code> as a result.</p>
+<p>To check that R is running, type <code>2 + 2</code> at the <code>&gt;</code> prompt in the Console and press Enter. You should see <code>[1] 4</code>.</p>
 <p>Most of the power of R comes from add-ons called packages, which we’ll cover shortly. For now, you can try to install one. Type <code>install.packages('dplyr')</code> into the console. You might be asked to select a CRAN mirror. Just pick the first one (Cloud) - or really any. This will download and install the <code>dplyr</code> package, which is a very useful package for data manipulation. To check if it worked, type <code>library(dplyr)</code>. You’ll see some messages, maybe even a warning message about the package having been built under a different version of R. That’s ok for now, as long as you don’t get any error messages.</p>
 <p>R should be working and ready to use. You can close it.</p>
 </section>
 <section id="updating-r" class="level2">
 <h2 class="anchored" data-anchor-id="updating-r">Updating R</h2>
 <p>R is pretty stable and not much changes between versions. As long as you have one of the more recent versions installed, you should be good. If you want to upgrade, just install the new version. It will not override the old one, so if you want to get rid of that one, you need to uninstall it yourself.</p>
-<p>Note that when you update to a new version of R, you might also need to re-install R packages (discussed shortly.)</p>
+<p>Note that when you update to a new version of R, you might also need to reinstall R packages (discussed in the R Packages unit).</p>
 </section>
 <section id="rtools-install" class="level2">
-<h2 class="anchored" data-anchor-id="rtools-install">Rtools Install</h2>
-<p>If you just plan to use R and R packages as they are, you are all set and don’t need Rtools. However, if you plan on compiling packages from source on Windows, you will <a href="https://cran.r-project.org/bin/windows/Rtools/">need to install Rtools.</a>. Make sure to download the version that matches your R version. Follow the installation instructions on that page.</p>
+<h2 class="anchored" data-anchor-id="rtools-install">Installing Rtools</h2>
+<p>If you just plan to use R and R packages as they are, you are all set and don’t need Rtools. However, if you plan on compiling packages from source on Windows, you will <a href="https://cran.r-project.org/bin/windows/Rtools/">need to install Rtools</a>. Follow the instructions for the version that matches your R installation.</p>
 </section>
 </section>
 <!-- end unit-reading div -->
@@ -318,7 +356,7 @@ Read the text transcript: [Text transcript](r-install-setup-transcript.md)
 <!-- end unit-summary div -->
 <section id="further-resources" class="level1 unit-resources">
 <h1>Further Resources</h1>
-<p>See the note in the further resources section of the introductory unit. There is lots of information available online, including install/setup. If you have any issues, just ask Google or your favorite AI for help.</p>
+<p>See the <a href="../../../courses/fc2a-intro-r/r-introduction/r-introduction.html#further-resources">Further Resources section of Introduction to R</a>. There is lots of information available online, including install/setup. If you have any issues, just ask Google or your favorite AI for help.</p>
 </section>
 <!-- end unit-resources div -->
 <section id="test-yourself" class="level1 unit-quiz">
@@ -326,8 +364,8 @@ Read the text transcript: [Text transcript](r-install-setup-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What is the recommended source for downloading the R installer to ensure you get the correct version?</p>
-<div id="webex-f6381e164664de5f5eb4dca2fda509c2" class="webex-radiogroup" data-answer="PQcfCB1VHQZp">
-<label><input type="radio" autocomplete="off" name="f6381e164664de5f5eb4dca2fda509c2"><span>The official R Project website (CRAN link)</span></label><label><input type="radio" autocomplete="off" name="f6381e164664de5f5eb4dca2fda509c2"><span>Any random download site that lists R</span></label><label><input type="radio" autocomplete="off" name="f6381e164664de5f5eb4dca2fda509c2"><span>A package manager from another programming language</span></label><label><input type="radio" autocomplete="off" name="f6381e164664de5f5eb4dca2fda509c2"><span>It comes preinstalled so no download is needed</span></label>
+<div id="webex-76a6ea73e46380b1e08e45a089cd6733" class="webex-radiogroup" data-answer="bAdNBklRGwM4">
+<label><input type="radio" autocomplete="off" name="76a6ea73e46380b1e08e45a089cd6733"><span>The official R Project website (CRAN link)</span></label><label><input type="radio" autocomplete="off" name="76a6ea73e46380b1e08e45a089cd6733"><span>Any random download site that lists R</span></label><label><input type="radio" autocomplete="off" name="76a6ea73e46380b1e08e45a089cd6733"><span>A package manager from another programming language</span></label><label><input type="radio" autocomplete="off" name="76a6ea73e46380b1e08e45a089cd6733"><span>It comes preinstalled so no download is needed</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -343,8 +381,8 @@ Read the text transcript: [Text transcript](r-install-setup-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>How can you quickly confirm that R is running after installation?</p>
-<div id="webex-bf04e24bcb3b0113c5f53ba24caaffdf" class="webex-radiogroup" data-answer="OVYcBEkDGFI+">
-<label><input type="radio" autocomplete="off" name="bf04e24bcb3b0113c5f53ba24caaffdf"><span>Immediately install RStudio before opening R</span></label><label><input type="radio" autocomplete="off" name="bf04e24bcb3b0113c5f53ba24caaffdf"><span>Edit the R installation directory by hand</span></label><label><input type="radio" autocomplete="off" name="bf04e24bcb3b0113c5f53ba24caaffdf"><span>Type <code>2+2</code> at the <code>&gt;</code> prompt and check that it returns <code>4</code></span></label><label><input type="radio" autocomplete="off" name="bf04e24bcb3b0113c5f53ba24caaffdf"><span>Disable all default settings during installation</span></label>
+<div id="webex-8dad0ea04417138ed09d2b2964604ef8" class="webex-radiogroup" data-answer="Y1RNVBxUTQBp">
+<label><input type="radio" autocomplete="off" name="8dad0ea04417138ed09d2b2964604ef8"><span>Immediately install RStudio before opening R</span></label><label><input type="radio" autocomplete="off" name="8dad0ea04417138ed09d2b2964604ef8"><span>Edit the R installation directory by hand</span></label><label><input type="radio" autocomplete="off" name="8dad0ea04417138ed09d2b2964604ef8"><span>Type <code>2+2</code> at the <code>&gt;</code> prompt and check that it returns <code>4</code></span></label><label><input type="radio" autocomplete="off" name="8dad0ea04417138ed09d2b2964604ef8"><span>Disable all default settings during installation</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -360,8 +398,8 @@ Read the text transcript: [Text transcript](r-install-setup-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What is the typical way to update R, and what might you need to redo afterward?</p>
-<div id="webex-3e7389313482ab089de1cb7dc421f4e5" class="webex-radiogroup" data-answer="aFQbAxQJHwFu">
-<label><input type="radio" autocomplete="off" name="3e7389313482ab089de1cb7dc421f4e5"><span>Install the new R version separately and be prepared to reinstall packages</span></label><label><input type="radio" autocomplete="off" name="3e7389313482ab089de1cb7dc421f4e5"><span>Use an automatic in-app updater built into the R GUI</span></label><label><input type="radio" autocomplete="off" name="3e7389313482ab089de1cb7dc421f4e5"><span>Wait for your operating system to push R updates through its app store</span></label><label><input type="radio" autocomplete="off" name="3e7389313482ab089de1cb7dc421f4e5"><span>Delete the old R folder manually and hope packages stay intact</span></label>
+<div id="webex-094a9743231079fefaa7da404f3dc102" class="webex-radiogroup" data-answer="awgYURUHGANv">
+<label><input type="radio" autocomplete="off" name="094a9743231079fefaa7da404f3dc102"><span>Install the new R version separately and be prepared to reinstall packages</span></label><label><input type="radio" autocomplete="off" name="094a9743231079fefaa7da404f3dc102"><span>Use an automatic in-app updater built into the R GUI</span></label><label><input type="radio" autocomplete="off" name="094a9743231079fefaa7da404f3dc102"><span>Wait for your operating system to push R updates through its app store</span></label><label><input type="radio" autocomplete="off" name="094a9743231079fefaa7da404f3dc102"><span>Delete the old R folder manually and hope packages stay intact</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -379,10 +417,11 @@ Read the text transcript: [Text transcript](r-install-setup-transcript.md)
 <section id="practice" class="level1 unit-exercise">
 <h1>Practice</h1>
 <ul>
-<li>Open R, run <code>2+2</code>, and confirm you see <code>4</code> in the console.</li>
-<li>Run <code>sessionInfo()</code> or <code>version</code> in R to double-check your installation details.</li>
-<li>Install a small package (e.g., <code>install.packages("palmerpenguins")</code>), load it with <code>library()</code>, and run one example from its help file.</li>
-<li>Restart R and run a saved script via <code>source("path/to/script.R")</code> to ensure your setup works across sessions.</li>
+<li><p>Open R and run <code>sessionInfo()</code> to check your installation details.</p></li>
+<li><p>Install a small package, load it, and run an example from its help page. For instance, you can use <code>palmerpenguins</code>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="st">"palmerpenguins"</span>)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(palmerpenguins)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>?penguins</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
 </ul>
 </section>
 <!-- end unit-exercise div -->

@@ -47,9 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-43791b49e25939f780b5153a5ae81071.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-ece7acc73b4709bdef635789fc0be26f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -141,7 +141,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc4-intro-github/intro-github-toc.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">TOC: A brief introduction to Git and GitHub</span></a>
+ <span class="menu-text">TOC: A brief introduction to Git/GitHub</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -171,7 +171,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc4-intro-github/github-forks-prs/github-forks-prs.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Branches, Forks and Pull Requests</span></a>
+ <span class="menu-text">Branches, Forks, and Pull Requests</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -252,7 +252,7 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="overview" class="level1 unit-overview">
 <h1>Overview</h1>
-<p>In this unit, we discuss a few additional topics related to Git/GitHub that are worth mentioning in the context of modeling and data science work.</p>
+<p>In this unit, we discuss a few additional topics related to Git/GitHub that come up in modeling and data science projects.</p>
 </section>
 <!-- end unit-overview div -->
 <section id="goals" class="level1 unit-goals">
@@ -313,7 +313,7 @@ Read the text transcript: [Text transcript](github-additional-topics-transcript.
 <section id="manually-resolving-the-conflict" class="level3">
 <h3 class="anchored" data-anchor-id="manually-resolving-the-conflict">Manually resolving the conflict</h3>
 <p>If you want to keep updates from both your local and the remote repository, you have to resolve the merge conflict.</p>
-<p>GitHub Desktop and Positron provide tools to help you resolve conflicts, they basically show you the two versions of the document and you can decide which parts you want. This works well for text files (code, Rmd, md, etc.). However, it doesn’t work well for other files (Word, Excel, images, <code>Rds</code> files, etc.).</p>
+<p>GitHub Desktop and Positron provide tools to help you resolve conflicts, they basically show you the two versions of the document and you can decide which parts you want. This works well for text files (code, Rmd, md, etc.). However, it doesn’t work well for other files (Word, Excel, images, <code>.rds</code> files, etc.).</p>
 </section>
 </section>
 <section id="confidentiality" class="level2">
@@ -352,7 +352,7 @@ Read the text transcript: [Text transcript](github-additional-topics-transcript.
 </section>
 <section id="reduce-files" class="level3">
 <h3 class="anchored" data-anchor-id="reduce-files">Reduce files</h3>
-<p>If you have large raw data files but won’t need all of the content for your project, try to reduce their size before putting them into the GitHub repository. You basically perform some cleaning and processing outside the repo, with the aim of getting the data you need for our project into a smaller size. Then copy that reduced dataset into your repo and use it as a starting point. You might also want to change the format of the data to something that is compressed/optimized. For instance if you have raw data in <code>CSV</code> format, you can remove parts you don’t need for your project and save the rest as an <code>Rds</code> or other compressed format. That file might be small enough to be tracked by GitHub.</p>
+<p>If you have large raw data files but won’t need all of the content for your project, try to reduce their size before putting them into the GitHub repository. You basically perform some cleaning and processing outside the repo, with the aim of getting the data you need for your project into a smaller size. Then copy that reduced dataset into your repo and use it as a starting point. You might also want to change the format of the data to something that is compressed/optimized. For instance if you have raw data in <code>CSV</code> format, you can remove parts you don’t need for your project and save the rest as an <code>.rds</code> file or other compressed format. That file might be small enough to be tracked by GitHub.</p>
 </section>
 <section id="prevent-large-intermediate-files" class="level3">
 <h3 class="anchored" data-anchor-id="prevent-large-intermediate-files">Prevent large intermediate files</h3>
@@ -360,7 +360,7 @@ Read the text transcript: [Text transcript](github-additional-topics-transcript.
 </section>
 <section id="keeping-files-local-1" class="level3">
 <h3 class="anchored" data-anchor-id="keeping-files-local-1">Keeping files local</h3>
-<p>You can also follow the steps outlined above in the <code>Confidentiality</code> section to keep some files out of the GitHub workflow.</p>
+<p>You can also follow the steps in <a href="#confidentiality">Confidentiality</a> to keep some files out of the GitHub workflow.</p>
 <p>For instance, you can place large files into a special folder in your GitHub repository (e.g.&nbsp;one called <code>largefiles</code>) and then add an entry to the <code>.gitignore</code> file to tell GitHub to ignore this folder. The problem is of course the same as mentioned above: if someone else wants to work on your project, they won’t automatically have those large files. If the files are generated by your code (e.g., they are the result of running a simulation), they can just re-run your code and get themselves a local copy of these files. If that’s not possible, either because the files are input (such as data) or it takes too long to re-run the code, you will have to manually share these files/folder with them.</p>
 </section>
 </section>
@@ -384,7 +384,7 @@ Read the text transcript: [Text transcript](github-additional-topics-transcript.
 <section id="further-resources" class="level1 unit-resources">
 <h1>Further Resources</h1>
 <ul>
-<li><a href="https://git-lfs.github.com/">Git LFS documentation</a> provides more information on setting up and using Git LFS.</li>
+<li><a href="https://git-lfs.com/">Git LFS documentation</a> provides more information on setting up and using Git LFS.</li>
 </ul>
 </section>
 <!-- end unit-resources div -->
@@ -393,8 +393,8 @@ Read the text transcript: [Text transcript](github-additional-topics-transcript.
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What does a force push do?</p>
-<div id="webex-8b0ce9cb5c7977e896bbaccffaf6f841" class="webex-radiogroup" data-answer="Y1IcUkkJT1Jo">
-<label><input type="radio" autocomplete="off" name="8b0ce9cb5c7977e896bbaccffaf6f841"><span>Adds a new collaborator to the repository</span></label><label><input type="radio" autocomplete="off" name="8b0ce9cb5c7977e896bbaccffaf6f841"><span>Overwrites the remote repository with your local version</span></label><label><input type="radio" autocomplete="off" name="8b0ce9cb5c7977e896bbaccffaf6f841"><span>Creates a new branch for you automatically</span></label><label><input type="radio" autocomplete="off" name="8b0ce9cb5c7977e896bbaccffaf6f841"><span>Fixes merge conflicts without changes</span></label>
+<div id="webex-4332887ed3765801e2514bb37ea9f47c" class="webex-radiogroup" data-answer="bwMfAxQIG1U5">
+<label><input type="radio" autocomplete="off" name="4332887ed3765801e2514bb37ea9f47c"><span>Adds a new collaborator to the repository</span></label><label><input type="radio" autocomplete="off" name="4332887ed3765801e2514bb37ea9f47c"><span>Overwrites the remote repository with your local version</span></label><label><input type="radio" autocomplete="off" name="4332887ed3765801e2514bb37ea9f47c"><span>Creates a new branch for you automatically</span></label><label><input type="radio" autocomplete="off" name="4332887ed3765801e2514bb37ea9f47c"><span>Fixes merge conflicts without changes</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -410,8 +410,8 @@ Read the text transcript: [Text transcript](github-additional-topics-transcript.
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>How can you keep sensitive files out of a GitHub repository?</p>
-<div id="webex-c3f91504c478a2f674e9b115170dc4a3" class="webex-radiogroup" data-answer="OANKCR0EHAQ+">
-<label><input type="radio" autocomplete="off" name="c3f91504c478a2f674e9b115170dc4a3"><span>Store them in the docs folder</span></label><label><input type="radio" autocomplete="off" name="c3f91504c478a2f674e9b115170dc4a3"><span>Rename the files to start with a dot</span></label><label><input type="radio" autocomplete="off" name="c3f91504c478a2f674e9b115170dc4a3"><span>Keep them outside the repo and add patterns to .gitignore</span></label><label><input type="radio" autocomplete="off" name="c3f91504c478a2f674e9b115170dc4a3"><span>Push them once, then delete them</span></label>
+<div id="webex-96684ff16caea3e2b18e94d760cea9ed" class="webex-radiogroup" data-answer="YgYaCBhXSgFr">
+<label><input type="radio" autocomplete="off" name="96684ff16caea3e2b18e94d760cea9ed"><span>Store them in the docs folder</span></label><label><input type="radio" autocomplete="off" name="96684ff16caea3e2b18e94d760cea9ed"><span>Rename the files to start with a dot</span></label><label><input type="radio" autocomplete="off" name="96684ff16caea3e2b18e94d760cea9ed"><span>Keep them outside the repo and add patterns to .gitignore</span></label><label><input type="radio" autocomplete="off" name="96684ff16caea3e2b18e94d760cea9ed"><span>Push them once, then delete them</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -427,8 +427,8 @@ Read the text transcript: [Text transcript](github-additional-topics-transcript.
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What is a key risk if you ever commit sensitive data to a public repository?</p>
-<div id="webex-e9a61f7e4fe12a7e42f22f1feeccf512" class="webex-radiogroup" data-answer="PglNBh1WG1Rp">
-<label><input type="radio" autocomplete="off" name="e9a61f7e4fe12a7e42f22f1feeccf512"><span>Git automatically anonymizes sensitive fields</span></label><label><input type="radio" autocomplete="off" name="e9a61f7e4fe12a7e42f22f1feeccf512"><span>Deleting the file removes it from the full history</span></label><label><input type="radio" autocomplete="off" name="e9a61f7e4fe12a7e42f22f1feeccf512"><span>The file becomes private after 24 hours</span></label><label><input type="radio" autocomplete="off" name="e9a61f7e4fe12a7e42f22f1feeccf512"><span>The data remains in history unless you start over with a new repo</span></label>
+<div id="webex-5f717b8155eaeb81c85040cbabf5c5b1" class="webex-radiogroup" data-answer="blYbARtSFABo">
+<label><input type="radio" autocomplete="off" name="5f717b8155eaeb81c85040cbabf5c5b1"><span>Git automatically anonymizes sensitive fields</span></label><label><input type="radio" autocomplete="off" name="5f717b8155eaeb81c85040cbabf5c5b1"><span>Deleting the file removes it from the full history</span></label><label><input type="radio" autocomplete="off" name="5f717b8155eaeb81c85040cbabf5c5b1"><span>The file becomes private after 24 hours</span></label><label><input type="radio" autocomplete="off" name="5f717b8155eaeb81c85040cbabf5c5b1"><span>The data remains in history unless you start over with a new repo</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -2032,8 +2032,8 @@ window.onload = function() {
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../../../courses/fc4-intro-github/github-forks-prs/github-forks-prs.html" class="pagination-link" aria-label="Branches, Forks and Pull Requests">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Branches, Forks and Pull Requests</span>
+      <a href="../../../courses/fc4-intro-github/github-forks-prs/github-forks-prs.html" class="pagination-link" aria-label="Branches, Forks, and Pull Requests">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Branches, Forks, and Pull Requests</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">

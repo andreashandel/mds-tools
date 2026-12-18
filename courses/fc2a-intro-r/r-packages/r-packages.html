@@ -82,9 +82,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-43791b49e25939f780b5153a5ae81071.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-ece7acc73b4709bdef635789fc0be26f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -276,15 +276,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <section id="overview" class="level1 unit-overview">
 <h1>Overview</h1>
-<p>This unit covers R packages, and how to install and use them.</p>
+<p>This unit explains what R packages are and how to install and use them.</p>
 </section>
 <!-- end unit-overview div -->
 <section id="goals" class="level1 unit-goals">
 <h1>Goals</h1>
 <ul>
-<li>Understand what R packages are</li>
-<li>Install R packages from CRAN</li>
-<li>Load R packages for use in an R session</li>
+<li>Understand what R packages are.</li>
+<li>Install R packages from CRAN.</li>
+<li>Load R packages for use in an R session.</li>
 </ul>
 </section>
 <!-- end unit-goals div -->
@@ -327,23 +327,17 @@ Read the text transcript: [Text transcript](r-packages-transcript.md)
 <section id="installing-and-loading-r-packages" class="level2">
 <h2 class="anchored" data-anchor-id="installing-and-loading-r-packages">Installing and loading R packages</h2>
 <p>There are tens of thousands of packages available, some big, some small, some well documented, some not. We’ll be using many different packages in this course. Of course, you are free to install and use any package you come across for any of the assignments.</p>
-<p>The “official” place for packages is the <a href="https://cran.r-project.org/web/packages/available_packages_by_name.html">CRAN website</a>. To install a package from CRAN, go to the R console prompt (the <code>&gt;</code> symbol) inside the R session console and type <code>install.packages("PACKAGENAME")</code>. Often, a package needs other packages to work (called dependencies), and they are installed automatically. It usually doesn’t matter if you use a single or double quotation mark around the name of the package. Note that R cares about capitalization, so you need to get the upper and lower case exactly right. Otherwise, it won’t work.</p>
+<p>The “official” place for packages is the <a href="https://cran.r-project.org/web/packages/available_packages_by_name.html">CRAN website</a>. To install a package from CRAN, go to the <code>&gt;</code> prompt in the R Console and type <code>install.packages("PACKAGENAME")</code>. Often, a package needs other packages to work (called dependencies), and they are installed automatically. It usually doesn’t matter if you use a single or double quotation mark around the name of the package. Note that R cares about capitalization, so you need to get the upper and lower case exactly right. Otherwise, it won’t work.</p>
 <p>Try installing a package yourself. Open a workspace/project in Positron. Then go to the R prompt (the <code>&gt;</code> symbol) and type</p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="st">'DSAIRM'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="st">"DSAIRM"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>This installs a package that gives you access to various infectious disease within-host simulation/QSP models. We won’t do anything with that package, we just installed it for practice. If you want to learn more, take a look at the <a href="https://ahgroup.github.io/DSAIRM/">package website</a>.</p>
 <p>If this is the first time you are installing packages, you’ll see that a lot of other packages are installed, too. You might get a message about <em>Installing from source packages that need compilation</em>. You should generally say <strong>No</strong> to this. If you are on a Windows computer, compilation requires you to have <a href="https://cran.r-project.org/bin/windows/Rtools/">Rtools installed</a>. It’s not a bad idea to install Rtools (if you do, make sure you pick the version that matches your <code>R</code> version.) But even then, or if you use a Mac or Linux (which have the equivalent of Rtools already pre-installed) sometimes the compilation doesn’t work. So if you have a choice, say <strong>No</strong>. (On some Mac/Linux setups, things happen automatically, then just let it run.)</p>
 <p>To see which packages are needed by a specific package, e.g.&nbsp;<code>DSAIRM</code>, and thus are being installed if not present, type <code>tools::package_dependencies("DSAIRM")</code> into the R console. Of course it can be that those packages depend on other packages, so you end up installing even more. At some point, you’ll have the most common packages all installed and installing new packages will lead to less overall installing. The package install process generally works well.</p>
-<p>It is very common these days for packages to be developed on GitHub. It is possible to install packages from GitHub directly. Those usually contain the latest version of the package, with features that might not be available yet on the CRAN website. Sometimes, in early development stages, a package is only on GitHub until the developer(s) feel it’s good enough for CRAN submission. So installing from GitHub gives you the latest. The downside is that packages under development can often be buggy and not working right. To install packages from GitHub, you need to install the <code>remotes</code> package and then use the <code>install_github</code> function. You don’t need to do that now, but will be asked to do it in the exercise.</p>
+<p>It is very common these days for packages to be developed on GitHub. It is possible to install packages from GitHub directly. Those usually contain the latest version of the package, with features that might not be available yet on the CRAN website. Sometimes, in early development stages, a package is only on GitHub until the developer(s) feel it’s good enough for CRAN submission. So installing from GitHub gives you the latest. The downside is that packages under development can often be buggy and not working right. To install packages from GitHub, you need to install the <code>remotes</code> package and then use the <code>install_github</code> function. You don’t need to do that now, but you will be asked to do it in the exercise.</p>
 <p>You only need to install a package once, unless you upgrade/re-install R. Once installed, you still need to load the package before you can use it. That has to happen every time you start a new R session. You do that using the <code>library()</code> command (an alternative is <code>require()</code> but <code>library()</code> is recommended). For instance to load the package you just installed, type</p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">'DSAIRM'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(DSAIRM)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>You should see a short message on the screen. Some packages show messages when you load them, and others don’t. In this case, the package tells you how to start it. Try it briefly, by typing the code below into the R console</p>
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">dsairmmenu</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">dsairmmenu</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Hopefully, a menu should open either inside Positron or an external browser. If the former happens, you can open it in your browser by clicking the pop-out symbol in the upper right corner that says “Open the current URL in the default browser”. You can use this R package to explore different infectious disease models/apps. Explore for as long or as short as you like, then exit the app. You will have to go back to the R console to see a goodbye message from the package.</p>
 <p>And this concludes our very quick introduction to R packages. You’ll use a lot of them, so you’ll get used to them rather quickly.</p>
 </section>
@@ -371,8 +365,8 @@ Read the text transcript: [Text transcript](r-packages-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What does <code>install.packages("dplyr")</code> do?</p>
-<div id="webex-b826fa18e40e1a845f5a216d10c9ece9" class="webex-radiogroup" data-answer="OQgeB0pRHQg4">
-<label><input type="radio" autocomplete="off" name="b826fa18e40e1a845f5a216d10c9ece9"><span>Loads <code>dplyr</code> into your current R session</span></label><label><input type="radio" autocomplete="off" name="b826fa18e40e1a845f5a216d10c9ece9"><span>Downloads and installs <code>dplyr</code> so it can be used later</span></label><label><input type="radio" autocomplete="off" name="b826fa18e40e1a845f5a216d10c9ece9"><span>Updates R itself to the latest version</span></label><label><input type="radio" autocomplete="off" name="b826fa18e40e1a845f5a216d10c9ece9"><span>Removes all other packages from your library</span></label>
+<div id="webex-638dec9d1035b88d9c53da5b8b7feddd" class="webex-radiogroup" data-answer="bQMUVUlTFVRs">
+<label><input type="radio" autocomplete="off" name="638dec9d1035b88d9c53da5b8b7feddd"><span>Loads <code>dplyr</code> into your current R session</span></label><label><input type="radio" autocomplete="off" name="638dec9d1035b88d9c53da5b8b7feddd"><span>Downloads and installs <code>dplyr</code> so it can be used later</span></label><label><input type="radio" autocomplete="off" name="638dec9d1035b88d9c53da5b8b7feddd"><span>Updates R itself to the latest version</span></label><label><input type="radio" autocomplete="off" name="638dec9d1035b88d9c53da5b8b7feddd"><span>Removes all other packages from your library</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -388,8 +382,8 @@ Read the text transcript: [Text transcript](r-packages-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>How should you think about package quality on CRAN or Bioconductor?</p>
-<div id="webex-22581cf42b432c8d30a5a7bf3888f6cb" class="webex-radiogroup" data-answer="aQIZCR1TSgRv">
-<label><input type="radio" autocomplete="off" name="22581cf42b432c8d30a5a7bf3888f6cb"><span>They are guaranteed bug-free because they passed checks</span></label><label><input type="radio" autocomplete="off" name="22581cf42b432c8d30a5a7bf3888f6cb"><span>They have passed basic checks, but you still need to judge fit and reliability</span></label><label><input type="radio" autocomplete="off" name="22581cf42b432c8d30a5a7bf3888f6cb"><span>They are always less stable than GitHub-only packages</span></label><label><input type="radio" autocomplete="off" name="22581cf42b432c8d30a5a7bf3888f6cb"><span>They cannot be used for data analysis</span></label>
+<div id="webex-aa5b3d968ade5d03bff54340cd14d26f" class="webex-radiogroup" data-answer="OlEZUx9UFQZl">
+<label><input type="radio" autocomplete="off" name="aa5b3d968ade5d03bff54340cd14d26f"><span>They are guaranteed bug-free because they passed checks</span></label><label><input type="radio" autocomplete="off" name="aa5b3d968ade5d03bff54340cd14d26f"><span>They have passed basic checks, but you still need to judge fit and reliability</span></label><label><input type="radio" autocomplete="off" name="aa5b3d968ade5d03bff54340cd14d26f"><span>They are always less stable than GitHub-only packages</span></label><label><input type="radio" autocomplete="off" name="aa5b3d968ade5d03bff54340cd14d26f"><span>They cannot be used for data analysis</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -405,8 +399,8 @@ Read the text transcript: [Text transcript](r-packages-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Which statement about using packages is correct?</p>
-<div id="webex-ee865d739159563148cf391be2dc7d8d" class="webex-radiogroup" data-answer="PlQUBhlUGwNk">
-<label><input type="radio" autocomplete="off" name="ee865d739159563148cf391be2dc7d8d"><span>After installing a package, you must still call <code>library(packageName)</code> to use it in a session</span></label><label><input type="radio" autocomplete="off" name="ee865d739159563148cf391be2dc7d8d"><span>Running <code>library(packageName)</code> will automatically install missing packages</span></label><label><input type="radio" autocomplete="off" name="ee865d739159563148cf391be2dc7d8d"><span>Packages from GitHub are always higher quality than those on CRAN</span></label><label><input type="radio" autocomplete="off" name="ee865d739159563148cf391be2dc7d8d"><span>You should always install every dependency manually, even if R offers to handle them</span></label>
+<div id="webex-c36ebaef1f7594167704203c232559ca" class="webex-radiogroup" data-answer="OAIaVU5RSVZs">
+<label><input type="radio" autocomplete="off" name="c36ebaef1f7594167704203c232559ca"><span>After installing a package, you must still call <code>library(packageName)</code> to use it in a session</span></label><label><input type="radio" autocomplete="off" name="c36ebaef1f7594167704203c232559ca"><span>Running <code>library(packageName)</code> will automatically install missing packages</span></label><label><input type="radio" autocomplete="off" name="c36ebaef1f7594167704203c232559ca"><span>Packages from GitHub are always higher quality than those on CRAN</span></label><label><input type="radio" autocomplete="off" name="c36ebaef1f7594167704203c232559ca"><span>You should always install every dependency manually, even if R offers to handle them</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -424,7 +418,7 @@ Read the text transcript: [Text transcript](r-packages-transcript.md)
 <section id="practice" class="level1 unit-exercise">
 <h1>Practice</h1>
 <ul>
-<li>Install a small package from CRAN (e.g., <code>glue</code>) with <code>install.packages()</code> and load it using <code>library(glue)</code>.</li>
+<li>Install a small package from CRAN (e.g., <code>glue</code>) with <code>install.packages()</code> and load it with <code>library()</code>.</li>
 <li>Read the help page for one function in that package and run its simplest example.</li>
 <li>Uninstall a package you no longer need with <code>remove.packages()</code> to see the full install/remove cycle.</li>
 <li>Find a package on GitHub, read its README to assess quality/maintenance, and decide whether you would trust it for a project.</li>

@@ -46,9 +46,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-43791b49e25939f780b5153a5ae81071.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-ece7acc73b4709bdef635789fc0be26f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -182,7 +182,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc1-intro-positron/positron-projects/positron-projects.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Positron projects</span></a>
+ <span class="menu-text">Positron Projects</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -206,9 +206,9 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#reading" id="toc-reading" class="nav-link" data-scroll-target="#reading">Reading</a>
   <ul class="collapse">
   <li><a href="#introduction" id="toc-introduction" class="nav-link" data-scroll-target="#introduction">Introduction</a></li>
-  <li><a href="#positron-vs-code-often" id="toc-positron-vs-code-often" class="nav-link" data-scroll-target="#positron-vs-code-often">Positron = VS Code (often)</a></li>
-  <li><a href="#trust-issues" id="toc-trust-issues" class="nav-link" data-scroll-target="#trust-issues">Trust Issues</a></li>
-  <li><a href="#tutorials-and-other-resources" id="toc-tutorials-and-other-resources" class="nav-link" data-scroll-target="#tutorials-and-other-resources">Tutorials and other Resources</a></li>
+  <li><a href="#positron-vs-code-often" id="toc-positron-vs-code-often" class="nav-link" data-scroll-target="#positron-vs-code-often">Using VS Code resources</a></li>
+  <li><a href="#trust-issues" id="toc-trust-issues" class="nav-link" data-scroll-target="#trust-issues">Workspace trust</a></li>
+  <li><a href="#tutorials-and-other-resources" id="toc-tutorials-and-other-resources" class="nav-link" data-scroll-target="#tutorials-and-other-resources">Tutorials and other resources</a></li>
   </ul></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a></li>
   <li><a href="#further-resources" id="toc-further-resources" class="nav-link" data-scroll-target="#further-resources">Further Resources</a></li>
@@ -241,7 +241,7 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="overview" class="level1 unit-overview">
 <h1>Overview</h1>
-<p>This unit provides a few more bits of information, and a listing of hopefully useful resources for further learning.</p>
+<p>This unit explains where to find help with Positron and how to approach workspace trust prompts.</p>
 </section>
 <!-- end unit-overview div -->
 <section id="goals" class="level1 unit-goals">
@@ -288,17 +288,17 @@ Read the text transcript: [Text transcript](positron-resources-transcript.md)
 <p>Positron is still fairly new and under active development. As such, the available documentation is still a bit sparse, and things might change. Here are a few pointers that hopefully help you as you learn more about Positron.</p>
 </section>
 <section id="positron-vs-code-often" class="level2">
-<h2 class="anchored" data-anchor-id="positron-vs-code-often">Positron = VS Code (often)</h2>
+<h2 class="anchored" data-anchor-id="positron-vs-code-often">Using VS Code resources</h2>
 <p>As mentioned multiple times, Positron is built on VS Code (technically Code OSS, which is the source behind VS Code). That means that almost always, any tip you find for VS Code will also work in Positron. There might be exceptions, especially as Positron continues to evolve and possibly move further away from VS Code. But it’s always a good idea to search for help for VS Code if you can’t find something for Positron, and try if the VS Code solution works.</p>
 <p>It also means that most - <a href="https://positron.posit.co/extensions.html">though not all</a> - extensions that work in VS Code will also work in Positron. So if you find a useful extension for VS Code, you can likely install it in Positron as well.</p>
 </section>
 <section id="trust-issues" class="level2">
-<h2 class="anchored" data-anchor-id="trust-issues">Trust Issues</h2>
+<h2 class="anchored" data-anchor-id="trust-issues">Workspace trust</h2>
 <p>When you open a folder or workspace in Positron for the first time, you might be asked if you trust the authors of the files in that folder/workspace. This is a security feature to prevent malicious code from running on your computer without your knowledge. If you are working on your own projects, you can generally safely trust the folder. If you are working on projects from others, make sure you know and trust the source before trusting the folder.</p>
 <p>If you want to change the overall trust settings, you can go to ‘Settings’, then search for ‘trust’. You can adjust various settings related to trust. For instance if you don’t want to get these notifications, you can set <code>Trust: Startup Prompt</code> to <em>never</em>.</p>
 </section>
 <section id="tutorials-and-other-resources" class="level2">
-<h2 class="anchored" data-anchor-id="tutorials-and-other-resources">Tutorials and other Resources</h2>
+<h2 class="anchored" data-anchor-id="tutorials-and-other-resources">Tutorials and other resources</h2>
 <ul>
 <li>The Positron website has a number of <a href="https://positron.posit.co/welcome.html">Guides</a> that cover various topics. They are a good starting point to learn more about specific topics. These are still fairly new and expected to grow over time.</li>
 <li>The VS Code website has a large number of <a href="https://code.visualstudio.com/docs/getstarted/getting-started">Getting Started Tutorials</a> that are also applicable to Positron.</li>
@@ -315,7 +315,7 @@ Read the text transcript: [Text transcript](positron-resources-transcript.md)
 <!-- end unit-summary div -->
 <section id="further-resources" class="level1 unit-resources">
 <h1>Further Resources</h1>
-<p>Well, this whole unit is about further resources, so follow the links mentioned above ðŸ˜.</p>
+<p>See the tutorials and resources linked above.</p>
 </section>
 <!-- end unit-resources div -->
 <section id="test-yourself" class="level1 unit-quiz">
@@ -323,8 +323,8 @@ Read the text transcript: [Text transcript](positron-resources-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What is the best way to think about VS Code extensions when using Positron?</p>
-<div id="webex-50d1caabeea46b2ff161c3dab17cd8f3" class="webex-radiogroup" data-answer="bgBIAU9QTVI4">
-<label><input type="radio" autocomplete="off" name="50d1caabeea46b2ff161c3dab17cd8f3"><span>Every VS Code extension works unchanged in Positron</span></label><label><input type="radio" autocomplete="off" name="50d1caabeea46b2ff161c3dab17cd8f3"><span>No VS Code extensions work in Positron</span></label><label><input type="radio" autocomplete="off" name="50d1caabeea46b2ff161c3dab17cd8f3"><span>Many VS Code extensions work, but some do not—check the Positron list if unsure</span></label><label><input type="radio" autocomplete="off" name="50d1caabeea46b2ff161c3dab17cd8f3"><span>Only Positron-branded extensions will load</span></label>
+<div id="webex-197866538377337f50948e8e7c3b8aab" class="webex-radiogroup" data-answer="agkbCBoHGQNl">
+<label><input type="radio" autocomplete="off" name="197866538377337f50948e8e7c3b8aab"><span>Every VS Code extension works unchanged in Positron</span></label><label><input type="radio" autocomplete="off" name="197866538377337f50948e8e7c3b8aab"><span>No VS Code extensions work in Positron</span></label><label><input type="radio" autocomplete="off" name="197866538377337f50948e8e7c3b8aab"><span>Many VS Code extensions work, but some do not—check the Positron list if unsure</span></label><label><input type="radio" autocomplete="off" name="197866538377337f50948e8e7c3b8aab"><span>Only Positron-branded extensions will load</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -340,8 +340,8 @@ Read the text transcript: [Text transcript](positron-resources-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>If you can’t find Positron-specific instructions for something, what is the recommended next step?</p>
-<div id="webex-db1de9c0effde4949e9157c9078506bf" class="webex-radiogroup" data-answer="P1MdVEkJTwA4">
-<label><input type="radio" autocomplete="off" name="db1de9c0effde4949e9157c9078506bf"><span>Try the same solution you’d use in VS Code, since most tips work in Positron too</span></label><label><input type="radio" autocomplete="off" name="db1de9c0effde4949e9157c9078506bf"><span>Assume the feature isn’t possible in Positron yet</span></label><label><input type="radio" autocomplete="off" name="db1de9c0effde4949e9157c9078506bf"><span>Reinstall Positron before trying anything else</span></label><label><input type="radio" autocomplete="off" name="db1de9c0effde4949e9157c9078506bf"><span>Avoid searching for VS Code guidance because it won’t apply</span></label>
+<div id="webex-3ff0a251ab879ba99f4c282ad2b768c1" class="webex-radiogroup" data-answer="aFdKAE0CGQE8">
+<label><input type="radio" autocomplete="off" name="3ff0a251ab879ba99f4c282ad2b768c1"><span>Try the same solution you’d use in VS Code, since most tips work in Positron too</span></label><label><input type="radio" autocomplete="off" name="3ff0a251ab879ba99f4c282ad2b768c1"><span>Assume the feature isn’t possible in Positron yet</span></label><label><input type="radio" autocomplete="off" name="3ff0a251ab879ba99f4c282ad2b768c1"><span>Reinstall Positron before trying anything else</span></label><label><input type="radio" autocomplete="off" name="3ff0a251ab879ba99f4c282ad2b768c1"><span>Avoid searching for VS Code guidance because it won’t apply</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -357,8 +357,8 @@ Read the text transcript: [Text transcript](positron-resources-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>When Positron asks whether you trust the authors of a newly opened folder, what should you generally do?</p>
-<div id="webex-722c7c27dedf503beb7d6e82fc04229a" class="webex-radiogroup" data-answer="bAMeUxtTHgc5">
-<label><input type="radio" autocomplete="off" name="722c7c27dedf503beb7d6e82fc04229a"><span>Only trust the folder if you know and trust the source; otherwise review before allowing</span></label><label><input type="radio" autocomplete="off" name="722c7c27dedf503beb7d6e82fc04229a"><span>Always trust every folder to avoid prompts</span></label><label><input type="radio" autocomplete="off" name="722c7c27dedf503beb7d6e82fc04229a"><span>Never trust any folder, even your own projects</span></label><label><input type="radio" autocomplete="off" name="722c7c27dedf503beb7d6e82fc04229a"><span>Delete the folder to avoid the decision</span></label>
+<div id="webex-a611edf8cbac7bc07718d67f908c51a0" class="webex-radiogroup" data-answer="OgcdAUlUSgg+">
+<label><input type="radio" autocomplete="off" name="a611edf8cbac7bc07718d67f908c51a0"><span>Only trust the folder if you know and trust the source; otherwise review before allowing</span></label><label><input type="radio" autocomplete="off" name="a611edf8cbac7bc07718d67f908c51a0"><span>Always trust every folder to avoid prompts</span></label><label><input type="radio" autocomplete="off" name="a611edf8cbac7bc07718d67f908c51a0"><span>Never trust any folder, even your own projects</span></label><label><input type="radio" autocomplete="off" name="a611edf8cbac7bc07718d67f908c51a0"><span>Delete the folder to avoid the decision</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -376,8 +376,8 @@ Read the text transcript: [Text transcript](positron-resources-transcript.md)
 <section id="practice" class="level1 unit-exercise">
 <h1>Practice</h1>
 <ul>
-<li>Read one of the <a href="https://positron.posit.co/welcome.html">Guides</a> on the Positron website that interest you.</li>
-<li>Test Google or your favorite AI by asking about a topic related to Positron you are interested in.</li>
+<li>Read one of the <a href="https://positron.posit.co/welcome.html">Guides</a> on the Positron website that interests you.</li>
+<li>Ask your preferred AI assistant a question about a Positron feature that interests you.</li>
 </ul>
 </section>
 <!-- end unit-exercise div -->
@@ -1962,8 +1962,8 @@ window.onload = function() {
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../../../courses/fc1-intro-positron/positron-projects/positron-projects.html" class="pagination-link" aria-label="Positron projects">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Positron projects</span>
+      <a href="../../../courses/fc1-intro-positron/positron-projects/positron-projects.html" class="pagination-link" aria-label="Positron Projects">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Positron Projects</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">

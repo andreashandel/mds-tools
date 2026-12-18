@@ -47,9 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-43791b49e25939f780b5153a5ae81071.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-ece7acc73b4709bdef635789fc0be26f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -141,7 +141,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc4-intro-github/intro-github-toc.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">TOC: A brief introduction to Git and GitHub</span></a>
+ <span class="menu-text">TOC: A brief introduction to Git/GitHub</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -171,7 +171,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc4-intro-github/github-forks-prs/github-forks-prs.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Branches, Forks and Pull Requests</span></a>
+ <span class="menu-text">Branches, Forks, and Pull Requests</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -203,7 +203,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#gitgithub-terminology" id="toc-gitgithub-terminology" class="nav-link" data-scroll-target="#gitgithub-terminology">Git/GitHub terminology</a></li>
   <li><a href="#github-repositories" id="toc-github-repositories" class="nav-link" data-scroll-target="#github-repositories">GitHub repositories</a></li>
   <li><a href="#cloning-and-pulling" id="toc-cloning-and-pulling" class="nav-link" data-scroll-target="#cloning-and-pulling">Cloning and pulling</a></li>
-  <li><a href="#committing-and-pushing" id="toc-committing-and-pushing" class="nav-link" data-scroll-target="#committing-and-pushing">Committing and Pushing</a></li>
+  <li><a href="#committing-and-pushing" id="toc-committing-and-pushing" class="nav-link" data-scroll-target="#committing-and-pushing">Committing and pushing</a></li>
   <li><a href="#basic-github-workflow" id="toc-basic-github-workflow" class="nav-link" data-scroll-target="#basic-github-workflow">Basic GitHub workflow</a>
   <ul class="collapse">
   <li><a href="#create-a-repository" id="toc-create-a-repository" class="nav-link" data-scroll-target="#create-a-repository">Create a repository</a></li>
@@ -297,7 +297,7 @@ Read the text transcript: [Text transcript](github-basic-use-transcript.md)
 <h1>Reading</h1>
 <section id="gitgithub-terminology" class="level2">
 <h2 class="anchored" data-anchor-id="gitgithub-terminology">Git/GitHub terminology</h2>
-<p>Git/GitHub has a lot of specialized terminology that takes getting used to. The GitHub folks posted a <a href="https://docs.github.com/en/github/getting-started-with-github/github-glossary">handy page with short descriptions of terms</a> - including many that are not important for us. Some of the terms you will encounter often are <em>Repository</em> (also often called <em>repo</em>), <em>User</em>, <em>Branch</em>, <em>Fork</em>, <em>Push</em>, <em>Pull</em>, <em>Commit</em>, <em>Stage</em> and more. It can be a bit confusing at first, but you’ll get the hang of it quickly.</p>
+<p>Git/GitHub has a lot of specialized terminology that takes getting used to. The GitHub folks posted a <a href="https://docs.github.com/en/get-started/learning-about-github/github-glossary">handy page with short descriptions of terms</a> - including many that are not important for us. Some of the terms you will encounter often are <em>Repository</em> (also often called <em>repo</em>), <em>User</em>, <em>Branch</em>, <em>Fork</em>, <em>Push</em>, <em>Pull</em>, <em>Commit</em>, <em>Stage</em> and more. It can be a bit confusing at first, but you’ll get the hang of it quickly.</p>
 </section>
 <section id="github-repositories" class="level2">
 <h2 class="anchored" data-anchor-id="github-repositories">GitHub repositories</h2>
@@ -310,7 +310,7 @@ Read the text transcript: [Text transcript](github-basic-use-transcript.md)
 <p>Once you have a local copy of a repository, you can get future updates from GitHub.com to your local machine by <em>pulling</em> remote updates to your local computer. (Sometimes, you might also see the word <em>fetch</em>, which is similar to <em>pull</em>, but does not automatically merge changes into your local files. For simplicity, we will mainly just use <em>pull</em> here since you usually want to merge anything from the online repository with your local version of that repo.)</p>
 </section>
 <section id="committing-and-pushing" class="level2">
-<h2 class="anchored" data-anchor-id="committing-and-pushing">Committing and Pushing</h2>
+<h2 class="anchored" data-anchor-id="committing-and-pushing">Committing and pushing</h2>
 <p>The reverse process of getting your local changes up to GitHub.com is called <em>pushing</em>. If you start a repository locally, or any time you make updates on your local machine, you can <em>push</em> it to GitHub.com to back it up and share it.</p>
 <p>Before you can push your local updates, you need to <em>commit</em> them. Committing means recording a snapshot of your changes in the local repository. You can make multiple commits locally before pushing them to GitHub.com. Commits are important because they allow you to track the history of changes and revert to previous versions if needed.</p>
 <p>To be precise, before you can commit you need to stage your changes. Staging means selecting which changes you want to include in the next commit. This allows you to group related changes together in a single commit, making it easier to understand the history of your project. For our purposes, doing separate staging and committing is usually not necessary, and we will often just refer to committing, but keep in mind that staging is a step that happens before committing. Most of the time you won’t even realize that the staging happened.</p>
@@ -322,8 +322,8 @@ Read the text transcript: [Text transcript](github-basic-use-transcript.md)
 <h2 class="anchored" data-anchor-id="basic-github-workflow">Basic GitHub workflow</h2>
 <section id="create-a-repository" class="level3">
 <h3 class="anchored" data-anchor-id="create-a-repository">Create a repository</h3>
-<p>Let’s give this whole workflow a try. We will start by creating a repository online. Go to GitHub.com, make sure you are logged into your account and on your main screen. The URL should be something like <code>https://github.com/githubusername</code>. Click on the <code>Repositories</code> tab. Then create a new repository by clicking on the <code>New</code> button. Give the new repo, e.g., <code>my-test-repo</code>. Give it a short description, turn on ‘add README’, keep visibility to public, and keep the rest of the settings as they are. Then click <strong>Create repository</strong>.</p>
-<p>This has now created a new public repository on GitHub.com. At the moment, it is mostly empty apart from the README.md file we told it to create.</p>
+<p>Let’s give this whole workflow a try. We will start by creating a repository online. Go to GitHub.com, make sure you are logged into your account and on your main screen. The URL should be something like <code>https://github.com/githubusername</code>. Click on the <code>Repositories</code> tab. Then create a new repository by clicking on the <code>New</code> button. Give the new repository a name such as <code>my-test-repo</code>. Give it a short description, turn on ‘add README’, set visibility to <strong>Public</strong>, and keep the rest of the settings as they are. Then click <strong>Create repository</strong>.</p>
+<p>This has now created a new public repository on GitHub.com. At the moment, it is mostly empty apart from the <code>README.md</code> file you added.</p>
 </section>
 <section id="clone-the-repository" class="level3">
 <h3 class="anchored" data-anchor-id="clone-the-repository">Clone the repository</h3>
@@ -356,7 +356,7 @@ Read the text transcript: [Text transcript](github-basic-use-transcript.md)
 <h2 class="anchored" data-anchor-id="best-practices">Best practices</h2>
 <section id="commit-with-a-clear-message" class="level3">
 <h3 class="anchored" data-anchor-id="commit-with-a-clear-message">Commit with a clear message</h3>
-<p>Commit messages should be short and specific. A good pattern is: <strong>verb + object</strong> (e.g., “Add data cleaning script”).</p>
+<p>Commit messages should be short and specific. Start with a verb and name what changed. For example, use “Add data cleaning script.”</p>
 </section>
 <section id="keep-commits-reasonably-small" class="level3">
 <h3 class="anchored" data-anchor-id="keep-commits-reasonably-small">Keep commits reasonably small</h3>
@@ -388,8 +388,8 @@ Read the text transcript: [Text transcript](github-basic-use-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What does it mean to clone a repository?</p>
-<div id="webex-469ad80c7da232372f782a14ae561a12" class="webex-radiogroup" data-answer="bwYVUEgIHFNq">
-<label><input type="radio" autocomplete="off" name="469ad80c7da232372f782a14ae561a12"><span>Delete a repository and start over</span></label><label><input type="radio" autocomplete="off" name="469ad80c7da232372f782a14ae561a12"><span>Copy a repository from GitHub.com to your local machine for the first time</span></label><label><input type="radio" autocomplete="off" name="469ad80c7da232372f782a14ae561a12"><span>Upload local changes to GitHub.com</span></label><label><input type="radio" autocomplete="off" name="469ad80c7da232372f782a14ae561a12"><span>Rename a repository on GitHub.com</span></label>
+<div id="webex-2be455c8958e2a79cfd32abfb897ae3a" class="webex-radiogroup" data-answer="aVJJBRkFTwhk">
+<label><input type="radio" autocomplete="off" name="2be455c8958e2a79cfd32abfb897ae3a"><span>Delete a repository and start over</span></label><label><input type="radio" autocomplete="off" name="2be455c8958e2a79cfd32abfb897ae3a"><span>Copy a repository from GitHub.com to your local machine for the first time</span></label><label><input type="radio" autocomplete="off" name="2be455c8958e2a79cfd32abfb897ae3a"><span>Upload local changes to GitHub.com</span></label><label><input type="radio" autocomplete="off" name="2be455c8958e2a79cfd32abfb897ae3a"><span>Rename a repository on GitHub.com</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -405,8 +405,8 @@ Read the text transcript: [Text transcript](github-basic-use-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What must happen before you can push changes to GitHub.com?</p>
-<div id="webex-2708aa63b076f6062147f5f891b1074c" class="webex-radiogroup" data-answer="aQccCE1QGgM/">
-<label><input type="radio" autocomplete="off" name="2708aa63b076f6062147f5f891b1074c"><span>You must open a pull request</span></label><label><input type="radio" autocomplete="off" name="2708aa63b076f6062147f5f891b1074c"><span>You must rename the repository</span></label><label><input type="radio" autocomplete="off" name="2708aa63b076f6062147f5f891b1074c"><span>You must commit your changes locally</span></label><label><input type="radio" autocomplete="off" name="2708aa63b076f6062147f5f891b1074c"><span>You must fork the repository</span></label>
+<div id="webex-cf3c512d196e56f1e67e7df08502bf17" class="webex-radiogroup" data-answer="OFYfUxkAHlRs">
+<label><input type="radio" autocomplete="off" name="cf3c512d196e56f1e67e7df08502bf17"><span>You must open a pull request</span></label><label><input type="radio" autocomplete="off" name="cf3c512d196e56f1e67e7df08502bf17"><span>You must rename the repository</span></label><label><input type="radio" autocomplete="off" name="cf3c512d196e56f1e67e7df08502bf17"><span>You must commit your changes locally</span></label><label><input type="radio" autocomplete="off" name="cf3c512d196e56f1e67e7df08502bf17"><span>You must fork the repository</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -422,8 +422,8 @@ Read the text transcript: [Text transcript](github-basic-use-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What is the recommended step before you start working on a repository locally?</p>
-<div id="webex-87916847acbf538d1f7eedb0f90480aa" class="webex-radiogroup" data-answer="YwcVARoIGAY8">
-<label><input type="radio" autocomplete="off" name="87916847acbf538d1f7eedb0f90480aa"><span>Delete the local repository and re-clone it</span></label><label><input type="radio" autocomplete="off" name="87916847acbf538d1f7eedb0f90480aa"><span>Push your local changes immediately</span></label><label><input type="radio" autocomplete="off" name="87916847acbf538d1f7eedb0f90480aa"><span>Create a new branch every time</span></label><label><input type="radio" autocomplete="off" name="87916847acbf538d1f7eedb0f90480aa"><span>Pull the latest changes from GitHub.com</span></label>
+<div id="webex-29396e416094ba3f1cb266db23c524fa" class="webex-radiogroup" data-answer="aQkfCRpVGABr">
+<label><input type="radio" autocomplete="off" name="29396e416094ba3f1cb266db23c524fa"><span>Delete the local repository and re-clone it</span></label><label><input type="radio" autocomplete="off" name="29396e416094ba3f1cb266db23c524fa"><span>Push your local changes immediately</span></label><label><input type="radio" autocomplete="off" name="29396e416094ba3f1cb266db23c524fa"><span>Create a new branch every time</span></label><label><input type="radio" autocomplete="off" name="29396e416094ba3f1cb266db23c524fa"><span>Pull the latest changes from GitHub.com</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -441,8 +441,7 @@ Read the text transcript: [Text transcript](github-basic-use-transcript.md)
 <section id="practice" class="level1 unit-exercise">
 <h1>Practice</h1>
 <ul>
-<li>Find some repository online and clone it to your computer. Open it and edit it. Try to push changes back to the original repository. This will fail, since while repositories are publicly viewable and you can clone them, only the owner (or collaborators) can make edits and push changes.<br>
-</li>
+<li>Find some repository online and clone it to your computer. Open it and edit it. Try to push changes back to the original repository. This will fail, since while repositories are publicly viewable and you can clone them, only the owner (or collaborators) can make edits and push changes.</li>
 <li>In the repo you created above, add a new file (e.g.&nbsp;a Quarto file or R script). Make sure you change more than one file, then stage/commit and push all those changes.</li>
 </ul>
 </section>

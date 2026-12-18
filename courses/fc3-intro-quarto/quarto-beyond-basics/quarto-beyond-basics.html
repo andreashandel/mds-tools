@@ -82,9 +82,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-43791b49e25939f780b5153a5ae81071.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-ece7acc73b4709bdef635789fc0be26f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -264,7 +264,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <section id="overview" class="level1 unit-overview">
 <h1>Overview</h1>
-<p>In this unit, you will learn a few additional features and use cases of Quarto.</p>
+<p>This unit introduces presentations, websites, and other projects you can create with Quarto.</p>
 </section>
 <!-- end unit-overview div -->
 <section id="goals" class="level1 unit-goals">
@@ -309,12 +309,12 @@ Read the text transcript: [Text transcript](quarto-beyond-basics-transcript.md)
 <section id="quarto-for-presentations" class="level2">
 <h2 class="anchored" data-anchor-id="quarto-for-presentations">Quarto for presentations</h2>
 <p>Quarto can also be used to create presentations. Quarto supports multiple presentation formats, including HTML-based presentations using frameworks like Reveal.js, PowerPoint output, and Beamer for PDF presentations. In general, unless you need a specific format, we recommend using <code>revealjs</code>.</p>
-<p>To create a presentation, you start with a Quarto document (<code>.qmd</code>) and specify the presentation format in the YAML front matter. For example, to create a Reveal.js presentation, you would use:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>---</span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>title: "My Presentation"</span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>author: "Your Name"</span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>format: revealjs</span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>---</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>To create a presentation, you start with a Quarto document (<code>.qmd</code>) and specify the presentation format in the YAML front matter. For a Reveal.js presentation, use this YAML front matter.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="pp">---</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">"My Presentation"</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">author</span><span class="kw">:</span><span class="at"> </span><span class="st">"Your Name"</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="fu">format</span><span class="kw">:</span><span class="at"> revealjs</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="pp">---</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>You can then add content to the slides in basically the same way as you do for other Quarto documents. This allows you to easily reuse materials.</p>
 </section>
 <section id="quarto-for-websites" class="level2">
@@ -324,7 +324,7 @@ Read the text transcript: [Text transcript](quarto-beyond-basics-transcript.md)
 </section>
 <section id="other-quarto-products" class="level2">
 <h2 class="anchored" data-anchor-id="other-quarto-products">Other Quarto products</h2>
-<p>In addition to documents, presentations, and websites, Quarto also supports other products such as dashboards, books and manuscripts. These products are built on the same principles as documents and websites but come with additional features tailored to their specific use cases.</p>
+<p>In addition to documents, presentations, and websites, Quarto also supports other products such as dashboards, books, and manuscripts. These products are built on the same principles as documents and websites but come with additional features tailored to their specific use cases.</p>
 </section>
 </section>
 <!-- end unit-reading div -->
@@ -336,9 +336,9 @@ Read the text transcript: [Text transcript](quarto-beyond-basics-transcript.md)
 <section id="further-resources" class="level1 unit-resources">
 <h1>Further Resources</h1>
 <ul>
-<li>The <code>Presentations</code> section of the <a href="https://quarto.org/docs/guide/">Quarto Guide</a> contains a lot of useful information for creating presentations.</li>
-<li>The <code>Websites</code> section of the <a href="https://quarto.org/docs/guide/">Quarto Guide</a> is a rather comprehensive explanation of how to create Quarto based websites.</li>
-<li>You guessed it - for information on some of the other products you can create with Quarto, check out the appropriate section of the <a href="https://quarto.org/docs/guide/">Quarto Guide</a>.</li>
+<li><a href="https://quarto.org/docs/presentations/">Quarto presentations</a></li>
+<li><a href="https://quarto.org/docs/websites/">Quarto websites</a></li>
+<li><a href="https://quarto.org/docs/guide/">Quarto Guide</a></li>
 </ul>
 </section>
 <!-- end unit-resources div -->
@@ -347,8 +347,8 @@ Read the text transcript: [Text transcript](quarto-beyond-basics-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Which presentation format does the unit recommend as a default choice?</p>
-<div id="webex-d1ee4306d8936d5f7cca2a0dc31b0dc4" class="webex-radiogroup" data-answer="PwFJVBgDHAY5">
-<label><input type="radio" autocomplete="off" name="d1ee4306d8936d5f7cca2a0dc31b0dc4"><span>beamer</span></label><label><input type="radio" autocomplete="off" name="d1ee4306d8936d5f7cca2a0dc31b0dc4"><span>revealjs</span></label><label><input type="radio" autocomplete="off" name="d1ee4306d8936d5f7cca2a0dc31b0dc4"><span>docx</span></label><label><input type="radio" autocomplete="off" name="d1ee4306d8936d5f7cca2a0dc31b0dc4"><span>pdf</span></label>
+<div id="webex-86689e035548bbb21d56b5fb7b373033" class="webex-radiogroup" data-answer="YwYaCRVVHANo">
+<label><input type="radio" autocomplete="off" name="86689e035548bbb21d56b5fb7b373033"><span>beamer</span></label><label><input type="radio" autocomplete="off" name="86689e035548bbb21d56b5fb7b373033"><span>revealjs</span></label><label><input type="radio" autocomplete="off" name="86689e035548bbb21d56b5fb7b373033"><span>docx</span></label><label><input type="radio" autocomplete="off" name="86689e035548bbb21d56b5fb7b373033"><span>pdf</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -364,8 +364,8 @@ Read the text transcript: [Text transcript](quarto-beyond-basics-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Which file is used to configure a Quarto website project?</p>
-<div id="webex-2219bd6b23b6e5255542ef0da0fb7427" class="webex-radiogroup" data-answer="aQIdCU5VGlJv">
-<label><input type="radio" autocomplete="off" name="2219bd6b23b6e5255542ef0da0fb7427"><span>index.qmd</span></label><label><input type="radio" autocomplete="off" name="2219bd6b23b6e5255542ef0da0fb7427"><span>quarto.yml</span></label><label><input type="radio" autocomplete="off" name="2219bd6b23b6e5255542ef0da0fb7427"><span>_quarto.yml</span></label><label><input type="radio" autocomplete="off" name="2219bd6b23b6e5255542ef0da0fb7427"><span>site.json</span></label>
+<div id="webex-f74ff69363bb818fbc3b508d0ef8a2f8" class="webex-radiogroup" data-answer="PQcYVkoHFQNr">
+<label><input type="radio" autocomplete="off" name="f74ff69363bb818fbc3b508d0ef8a2f8"><span>index.qmd</span></label><label><input type="radio" autocomplete="off" name="f74ff69363bb818fbc3b508d0ef8a2f8"><span>quarto.yml</span></label><label><input type="radio" autocomplete="off" name="f74ff69363bb818fbc3b508d0ef8a2f8"><span>_quarto.yml</span></label><label><input type="radio" autocomplete="off" name="f74ff69363bb818fbc3b508d0ef8a2f8"><span>site.json</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -381,8 +381,8 @@ Read the text transcript: [Text transcript](quarto-beyond-basics-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Which option lists other Quarto products mentioned in the unit?</p>
-<div id="webex-c168d18fec34667556dd61b5ac63f70d" class="webex-radiogroup" data-answer="OAEaCEgBFFc4">
-<label><input type="radio" autocomplete="off" name="c168d18fec34667556dd61b5ac63f70d"><span>Spreadsheets and databases</span></label><label><input type="radio" autocomplete="off" name="c168d18fec34667556dd61b5ac63f70d"><span>Mobile apps and games</span></label><label><input type="radio" autocomplete="off" name="c168d18fec34667556dd61b5ac63f70d"><span>Audio editors and image filters</span></label><label><input type="radio" autocomplete="off" name="c168d18fec34667556dd61b5ac63f70d"><span>Dashboards, books, and manuscripts</span></label>
+<div id="webex-30e26ad04989ebdbc28c4792a40a6362" class="webex-radiogroup" data-answer="aABJAhpRSAFp">
+<label><input type="radio" autocomplete="off" name="30e26ad04989ebdbc28c4792a40a6362"><span>Spreadsheets and databases</span></label><label><input type="radio" autocomplete="off" name="30e26ad04989ebdbc28c4792a40a6362"><span>Mobile apps and games</span></label><label><input type="radio" autocomplete="off" name="30e26ad04989ebdbc28c4792a40a6362"><span>Audio editors and image filters</span></label><label><input type="radio" autocomplete="off" name="30e26ad04989ebdbc28c4792a40a6362"><span>Dashboards, books, and manuscripts</span></label>
 </div>
 </div>
 <div class="webex-solution">

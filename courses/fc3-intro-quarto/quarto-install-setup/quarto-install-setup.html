@@ -82,9 +82,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-43791b49e25939f780b5153a5ae81071.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-44ac110f091ecb7b04f03f6b4b493d27.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-ece7acc73b4709bdef635789fc0be26f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -230,7 +230,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#reading" id="toc-reading" class="nav-link" data-scroll-target="#reading">Reading</a>
   <ul class="collapse">
   <li><a href="#installing-quarto" id="toc-installing-quarto" class="nav-link" data-scroll-target="#installing-quarto">Installing Quarto</a></li>
-  <li><a href="#testingusing-quarto" id="toc-testingusing-quarto" class="nav-link" data-scroll-target="#testingusing-quarto">Testing/using Quarto</a></li>
+  <li><a href="#testingusing-quarto" id="toc-testingusing-quarto" class="nav-link" data-scroll-target="#testingusing-quarto">Testing Quarto</a></li>
   <li><a href="#quarto-configuration" id="toc-quarto-configuration" class="nav-link" data-scroll-target="#quarto-configuration">Quarto configuration</a></li>
   </ul></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a></li>
@@ -314,20 +314,20 @@ Read the text transcript: [Text transcript](quarto-install-setup-transcript.md)
 </div>
 </section>
 <section id="testingusing-quarto" class="level2">
-<h2 class="anchored" data-anchor-id="testingusing-quarto">Testing/using Quarto</h2>
-<p>Quarto is a command-line tool. That means you run it from a terminal (Mac/Linux) or command prompt (Windows). We will essentially always call it from within Positron.</p>
-<p>But to test it, open a terminal/command prompt. If you are on Windows, look for the “Command Prompt” or “Terminal” application and open it. If you are on a Mac, open the “Terminal” application. At the <code>&gt;</code> symbol, type the following:</p>
+<h2 class="anchored" data-anchor-id="testingusing-quarto">Testing Quarto</h2>
+<p>Quarto has a command-line interface. In this course, you will mostly use Quarto from inside Positron, either by clicking buttons or using the built-in terminal.</p>
+<p>But it’s good to know that you can get to and use Quarto outside of Positron. To test it, open Command Prompt or Terminal on Windows, or Terminal on a Mac. Type the following command at the prompt.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> <span class="at">--version</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>If the install worked, you should see it show the version of the software you just downloaded and installed.</p>
-<p>If you ever need to see what commands you can use with Quarto, type:</p>
+<p>The command prints the Quarto version that the terminal is using.</p>
+<p>To list the available commands, enter the following.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> <span class="at">--help</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Though to be honest, what you get is not that informative. It’s just a quick way to look up syntax if you forgot it. To learn in detail what each of these commands do, refer to the Quarto website and its documentation.</p>
 </section>
 <section id="quarto-configuration" class="level2">
 <h2 class="anchored" data-anchor-id="quarto-configuration">Quarto configuration</h2>
-<p>Quarto interacts with a lot of other tools. Not all are needed, depending on what you want to do. To see this list of tools and if they are available on your system, type this into the console/terminal:</p>
+<p>Quarto interacts with a lot of other tools. Not all are needed, depending on what you want to do. To check which tools are available, run this command in the terminal.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> check</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>If you want to create PDF documents – which is often very useful – you will need to install a TeX distribution. Quarto recommends <code>TinyTeX</code> for this. You can install it by typing the following command into the console:</p>
+<p>You will likely want to turn some Quarto documents into <code>pdf</code> files at some point. To create PDF documents, you will need a TeX distribution. Quarto recommends TinyTeX. You can install it by typing the following command in the terminal.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> install tinytex</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>If you are already familiar with TeX distributions and have a preferred one, you can also use that one. See the <a href="https://quarto.org/docs/output-formats/pdf-basics.html">Quarto documentation on PDF output</a> for more details.</p>
 </section>
@@ -350,8 +350,8 @@ Read the text transcript: [Text transcript](quarto-install-setup-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Which command checks the installed Quarto version?</p>
-<div id="webex-6dff2fac26a9195c8a14dd43dd276f12" class="webex-radiogroup" data-answer="bVRKVh5WTVJv">
-<label><input type="radio" autocomplete="off" name="6dff2fac26a9195c8a14dd43dd276f12"><span>quarto check</span></label><label><input type="radio" autocomplete="off" name="6dff2fac26a9195c8a14dd43dd276f12"><span>quarto –help</span></label><label><input type="radio" autocomplete="off" name="6dff2fac26a9195c8a14dd43dd276f12"><span>quarto render</span></label><label><input type="radio" autocomplete="off" name="6dff2fac26a9195c8a14dd43dd276f12"><span>quarto –version</span></label>
+<div id="webex-aab1499f4dc60d349bb9b96083c4b00c" class="webex-radiogroup" data-answer="OlFOARgJFVdp">
+<label><input type="radio" autocomplete="off" name="aab1499f4dc60d349bb9b96083c4b00c"><span>quarto check</span></label><label><input type="radio" autocomplete="off" name="aab1499f4dc60d349bb9b96083c4b00c"><span>quarto –help</span></label><label><input type="radio" autocomplete="off" name="aab1499f4dc60d349bb9b96083c4b00c"><span>quarto render</span></label><label><input type="radio" autocomplete="off" name="aab1499f4dc60d349bb9b96083c4b00c"><span>quarto –version</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -367,8 +367,8 @@ Read the text transcript: [Text transcript](quarto-install-setup-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What does the command <code>quarto check</code> do?</p>
-<div id="webex-5d85f143bfd6f9802dc1202081ae758f" class="webex-radiogroup" data-answer="blQUBEoBGAM/">
-<label><input type="radio" autocomplete="off" name="5d85f143bfd6f9802dc1202081ae758f"><span>Renders the current document to HTML</span></label><label><input type="radio" autocomplete="off" name="5d85f143bfd6f9802dc1202081ae758f"><span>Lists system tools Quarto can use and whether they are available</span></label><label><input type="radio" autocomplete="off" name="5d85f143bfd6f9802dc1202081ae758f"><span>Creates a new Quarto project</span></label><label><input type="radio" autocomplete="off" name="5d85f143bfd6f9802dc1202081ae758f"><span>Opens the Quarto website in a browser</span></label>
+<div id="webex-676ee8c6192490900feb5720d582bc91" class="webex-radiogroup" data-answer="bQcaVEkITwZs">
+<label><input type="radio" autocomplete="off" name="676ee8c6192490900feb5720d582bc91"><span>Renders the current document to HTML</span></label><label><input type="radio" autocomplete="off" name="676ee8c6192490900feb5720d582bc91"><span>Lists system tools Quarto can use and whether they are available</span></label><label><input type="radio" autocomplete="off" name="676ee8c6192490900feb5720d582bc91"><span>Creates a new Quarto project</span></label><label><input type="radio" autocomplete="off" name="676ee8c6192490900feb5720d582bc91"><span>Opens the Quarto website in a browser</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -384,8 +384,8 @@ Read the text transcript: [Text transcript](quarto-install-setup-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Why would you install TinyTeX when using Quarto?</p>
-<div id="webex-0d11db896b78e297536b325d3584356d" class="webex-radiogroup" data-answer="a1UdAUhSFAlr">
-<label><input type="radio" autocomplete="off" name="0d11db896b78e297536b325d3584356d"><span>To enable PDF output rendering</span></label><label><input type="radio" autocomplete="off" name="0d11db896b78e297536b325d3584356d"><span>To speed up HTML rendering</span></label><label><input type="radio" autocomplete="off" name="0d11db896b78e297536b325d3584356d"><span>To install R packages</span></label><label><input type="radio" autocomplete="off" name="0d11db896b78e297536b325d3584356d"><span>To edit YAML metadata</span></label>
+<div id="webex-75fa098a02f940c141c5dd6f163ab4e1" class="webex-radiogroup" data-answer="bARKURwJFFFt">
+<label><input type="radio" autocomplete="off" name="75fa098a02f940c141c5dd6f163ab4e1"><span>To enable PDF output rendering</span></label><label><input type="radio" autocomplete="off" name="75fa098a02f940c141c5dd6f163ab4e1"><span>To speed up HTML rendering</span></label><label><input type="radio" autocomplete="off" name="75fa098a02f940c141c5dd6f163ab4e1"><span>To install R packages</span></label><label><input type="radio" autocomplete="off" name="75fa098a02f940c141c5dd6f163ab4e1"><span>To edit YAML metadata</span></label>
 </div>
 </div>
 <div class="webex-solution">
