@@ -14,7 +14,7 @@ This unit introduces a few basic R coding concepts and ways to get help.
 # Goals
 
 -   Be familiar with basic R coding concepts.
--   Be able to write a few lines of R code and run it.
+-   Write and run a few lines of R code.
 :::
 
 <!-- end unit-goals div -->
@@ -236,7 +236,7 @@ out anything you like!
 
 We discussed some basics of writing R code. To reiterate, this course
 is not a learn-to-code course. For resources that can help you learn R
-coding, see the *Further Resources* unit.
+coding, see the *Further R resources* unit.
 :::
 
 <!-- end unit-summary div -->

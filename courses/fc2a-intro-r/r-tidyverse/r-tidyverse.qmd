@@ -53,7 +53,7 @@ Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 ::: {.unit-reading}
 # Reading
 
-In the prior unit, we discussed R packages, what they are and how to install them. This unit focuses on a few R collections of packages that are widely used for modeling and data science work.
+In the prior unit, we discussed R packages, what they are and how to install them. This unit focuses on a few collections of R packages that are widely used for modeling and data science work.
 
 ## tidyverse R packages
 
@@ -96,9 +96,8 @@ The problem, especially when you start out, is that things can (and
 will) go wrong at some of those steps, and it's difficult to figure out
 where the problem is. At least when starting out, it is in my opinion
 often better to save the result of some cleaning operation as a new
-intermediate variable. That lets you more easily check for bugs, and to
-see how the data changed from step to step and if it does what you think
-it should. So instead of using a long chain of pipes, you can write the
+intermediate variable. That makes it easier to check for bugs and see how the data changed from
+step to step and whether each step did what you expected. So instead of using a long chain of pipes, you can write the
 code like so:
 
 ```r

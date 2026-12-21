@@ -137,7 +137,7 @@ exams2forms::exams2forms(file = quizzes, title = 'quarto-install-setup-quiz')
 ::: {.unit-exercise}
 # Practice
 
-There's nothing else to practice for now. We hope the install worked and you verified by trying the commands above.
+Use the commands above to verify your installation.
 
 
 ::: 

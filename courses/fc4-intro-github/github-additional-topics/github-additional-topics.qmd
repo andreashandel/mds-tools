@@ -106,11 +106,11 @@ As mentioned, the default for GitHub is to have repositories that are publicly v
 You can switch repositories from public to private and vice versa in the repository settings on GitHub. However, be careful when switching from private to public. Make sure that no sensitive data is in the repository before making it public.
 
 
-### Keeping files local
+### Keeping sensitive files local {#keeping-files-local}
 
 It might be that you do need to work with data that cannot be anonymized and that you cannot or don't want to put into a private repository. In that case, you should keep such data files outside of your Git repository. You can still use GitHub for your code and non-sensitive files, but keep the sensitive files on your local machine only. You can then load the sensitive data from your local machine when running your code. This way, the sensitive data never enters the Git repository.
 
-Git allows you to specify certain files and folders that are not being tracked, and thus not being pushed to your repository on GitHub.com. This is done via a special file called `.gitignore` placed in the root of your repository. You can add patterns to this file to exclude files or directories that contain sensitive information. For instance, if you have a raw data folder that you want to not track with Git/GitHub, you would place this into your `.gitignore` file:
+Git allows you to specify certain files and folders that are not being tracked, and thus not being pushed to your repository on GitHub. This is done via a special file called `.gitignore` placed in the root of your repository. You can add patterns to this file to exclude files or directories that contain sensitive information. For instance, if you have a raw data folder that you want to not track with Git/GitHub, you would place this into your `.gitignore` file:
 ```
 data/raw/
 ```
@@ -149,7 +149,7 @@ If you have large raw data files but won't need all of the content for your proj
 Some modeling workflows create large intermediate files (e.g., model output files). If these files are not needed for further analysis, make sure to keep them out of the Git repository by adding them to the `.gitignore` file. The only drawback is that if you need these files later, you'll have to re-generate them from scratch, which could involve running the model again. Based on model complexity, this could be time-consuming.
 
 
-### Keeping files local
+### Keeping large files local {#keeping-files-local-1}
 
 You can also follow the steps in [Confidentiality](#confidentiality) to keep some files out of the GitHub workflow.
 
@@ -162,13 +162,13 @@ Sometimes, you might have gotten yourself into a deep GitHub mess. For instance 
 
 Fear not, there is always an option to start over. Here is how you can do that.
 
-First, move the local main repo folder and its contents to a safe location on your computer, and maybe rename it to be safe, e.g. call it `myrepo-local-old`. Then re-clone the repo from GitHub.com to your local computer and also move it to a safe location, again maybe renaming it to `myrepo-remote-old`. You now have local copies of all content in a safe location.
+First, move the local main repo folder and its contents to a safe location on your computer, and maybe rename it to be safe, e.g. call it `myrepo-local-old`. Then re-clone the repo from GitHub to your local computer and also move it to a safe location, again maybe renaming it to `myrepo-remote-old`. You now have local copies of all content in a safe location.
 
-Next, delete the entire repository both locally and on GitHub.com. To do that on GitHub.com, go to your repo, then go to **Settings** (the gear icon), scroll all the way down to the bottom, and find the **Delete this repository** button in the **Danger Zone** section. Click on it and follow the instructions.
+Next, delete the entire repository both locally and on GitHub. To do that on GitHub, go to your repo, then go to **Settings** (the gear icon), scroll all the way down to the bottom, and find the **Delete this repository** button in the **Danger Zone** section. Click on it and follow the instructions.
 
-Now, recreate an empty repository on GitHub.com. You probably want to give it the same name as before, but don't have to. Clone this new empty repository to your local computer. Then copy all the files you want to keep into this new local repository folder. Make sure to **not** copy over any files that caused problems before (e.g., large files, confidential files, etc.). Also make sure you have the right `.gitignore` file. You can also do this in bits and pieces, committing and pushing as you go along, to make sure everything works.
+Now, recreate an empty repository on GitHub. You probably want to give it the same name as before, but don't have to. Clone this new empty repository to your local computer. Then copy all the files you want to keep into this new local repository folder. Make sure to **not** copy over any files that caused problems before (e.g., large files, confidential files, etc.). Also make sure you have the right `.gitignore` file. You can also do this in bits and pieces, committing and pushing as you go along, to make sure everything works.
 
-Finally, once everything is in your new repo on your local machine, and everything runs/works/renders, push the new local repository to GitHub.com. 
+Finally, once everything is in your new repo on your local machine, and everything runs/works/renders, push the new local repository to GitHub.
 
 If everything works, you can now delete the old copies you saved on your computer. You might decide to keep them around for a while, since by creating a new repo you lost the history, so you can't go back to prior versions in the new repo.
 
@@ -216,7 +216,7 @@ exams2forms::exams2forms(file = quizzes, title = 'github-additional-topics-quiz'
 # Practice
 
 * Create a `.gitignore` file for one of your repositories. Add entries to exclude files or folders that should not be tracked (e.g., large data files, temporary files, or sensitive information).
-* Intentionally create a merge conflict by editing the same file in two different locations (e.g., on GitHub.com and on your local machine). Then practice resolving the conflict.
+* Intentionally create a merge conflict by editing the same file in two different locations (e.g., on GitHub and on your local machine). Then practice resolving the conflict.
 
 :::
 <!-- end unit-exercise div -->

@@ -65,7 +65,7 @@ While Positron comes with R included, it's still a good idea to install a separa
 
 ## Setup
 
-Once R is installed, you can open it. The graphical interface you see will look pretty outdated. That's ok, we basically never use R through its own interface, instead we are going to only use it through an IDE like Positron.
+Once R is installed, you can open it. The graphical interface you see will look pretty outdated. That's fine. In this course, you'll use R through an IDE such as Positron.
 
 ## Quick spin
 

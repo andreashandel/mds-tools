@@ -7,7 +7,7 @@ Answerlist
 * Delete the local repository and re-clone it
 * Push your local changes immediately
 * Create a new branch every time
-* Pull the latest changes from GitHub.com
+* Pull the latest changes from GitHub
 
 Solution
 ========

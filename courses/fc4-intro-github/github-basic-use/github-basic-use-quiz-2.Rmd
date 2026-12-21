@@ -1,6 +1,6 @@
 Question
 ========
-What must happen before you can push changes to GitHub.com?
+What must happen before you can push changes to GitHub?
 
 Answerlist
 ----------
@@ -11,7 +11,7 @@ Answerlist
 
 Solution
 ========
-Pushing sends committed changes to GitHub.com, so you need a local commit first.
+Pushing sends committed changes to GitHub, so you need a local commit first.
 
 Answerlist
 ----------

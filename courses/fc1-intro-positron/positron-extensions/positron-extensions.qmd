@@ -67,7 +67,7 @@ By default, you see a list of installed extensions. If you just installed Positr
 
 Extensions can be turned on and off. Enabled extensions are shown normally. Those that are installed but disabled are grayed out. It's generally safe to disable extensions you don't need. Just click on the gear icon next to the extension name, then click on **Disable**. You can always re-enable it later.
 
-Enabling or disabling extensions can be helpful for specific situations. For instance there are various extensions that can give you access to AI support. It could be that you don't want to use one of them for a while, since it is getting in the way of your coding or writing. You can then disable the extension by clicking on the gear icon, then on **Disable** (you have to likely restart it). You can also disable extensions for specific projects (which Positron calls workspaces). Say you have some project with sensitive data where you don't want AI to operate on. You can turn the AI off for that project/workspace.
+Enabling or disabling extensions can be helpful for specific situations. For instance there are various extensions that can give you access to AI support. It could be that you don't want to use one of them for a while, since it is getting in the way of your coding or writing. You can then disable the extension by clicking on the gear icon, then on **Disable** (you may need to restart it). You can also disable extensions for specific projects (which Positron calls workspaces). Say you have some project with sensitive data where you don't want AI to operate on. You can turn the AI off for that project/workspace.
 
 Finally, if you decide you don't like an extension at all, just click on it to completely uninstall it.
 
@@ -77,7 +77,7 @@ Finally, if you decide you don't like an extension at all, just click on it to c
 
 You can install more extensions to get extra functionality. Getting extensions is easy. Let's practice and install an additional extension. First, choose **File → Open File** and open a CSV file on your computer. If you don't have one readily available, ask your favorite AI to make you one, e.g. with a prompt like _"Generate a small, realistic dataset with 10 variables and 20 observations. Return the result as a downloadable CSV file."_
 
-The file should open in the main window, and you should see a nicely formatted data frame. This formatting is courtesy of Positron, one of the many nice features of this IDE. But let's say we don't want to have it pre-formatted by Positron. Select **Open as Plain Text File** in the action bar. This should open the CSV file as simple text, you'll see entries separated by commas. That's ok, but a bit hard to read. So let's improve this with an extension.
+The file should open in the main window, and you should see a nicely formatted data frame. This formatting is courtesy of Positron, one of the many nice features of this IDE. But let's say we don't want to have it pre-formatted by Positron. Select **Open as Plain Text File** in the action bar. This opens the CSV file as plain text. You’ll see entries separated by commas. That's ok, but a bit hard to read. So let's improve this with an extension.
 
 Open the Extensions view, search for **Rainbow CSV**, and click **Install** (trust the publisher). Now go back to your open CSV file. You should now see each column in a different color, courtesy of this new extension. This makes CSV files easier to read.
 

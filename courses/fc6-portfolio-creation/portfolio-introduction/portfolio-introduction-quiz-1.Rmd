@@ -7,7 +7,7 @@ Answerlist
 * A private backup of your files stored on a hard drive
 * An organized collection of work that showcases your skills and experience
 * A list of websites you like to read
-* A single resume file uploaded to GitHub
+* A single résumé file uploaded to GitHub
 
 Solution
 ========

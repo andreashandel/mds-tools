@@ -4,7 +4,7 @@ title: Introduction to online portfolios
 
 ::: {.unit-overview}
 # Overview
-In this unit, we discuss what an online portfolio is, and why having one is a good idea.
+In this unit, we discuss what an online portfolio is and why having one is a good idea.
 
 :::
 <!-- end unit-overview div -->
@@ -61,7 +61,7 @@ In our context, a portfolio is an organized collection of work that showcases sk
 
 It is useful to showcase your skills for several reasons.
 
-If you are looking for a new job, the application materials you submit, such as a cover letter and a CV or résumé, generally need to be fairly short. You can mention specific skills in those documents, but you can't really demonstrate them. But you can add a link to your application materials to point interested readers to a website that showcases your skills in more detail.
+If you are looking for a new job, the application materials you submit, such as a cover letter and a CV or résumé, generally need to be fairly short. You can mention specific skills in those documents, but you can't really demonstrate them. Add a link to your portfolio in your application materials so interested readers can see examples of your work.
 
 Even if you are not looking for a new job, having your work and skills out there is a good way of having potential opportunities come your way. Say someone is looking for a speaker/presenter for an event who could talk about a particular topic. They might ask colleagues for recommendations, or search online. If you have work online that shows that you are proficient in that topic, you might be contacted.
 

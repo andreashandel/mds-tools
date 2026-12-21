@@ -68,16 +68,16 @@ Currently, the main AI tools that are widely used are from OpenAI (ChatGPT), Goo
 
 Almost all of the major players provide free access to their less powerful models, and paid access to their more powerful ones. The more powerful ones tend to be much better, so in general, trying to get access to those flagship models is a good idea. That said, even the free ones can be quite useful.
 
-For open-source tools, one still needs a server to run them, and that for most people requires a subscription to some service (e.g. Positron's _Posit AI Pass_ through the _Posit Assistant_).
+For open-source tools, one still needs a server to run them, and that for most people requires a subscription to some service (e.g. the Posit AI Pass through Posit Assistant).
 
 **It is important to use a tool that has _agentic_ abilities. That means the AI tool should be set up such that it can directly work in your project and can access and write/edit/change files and folders inside the project. Without this ability, the performance of the AI tool will be severely limited.**
 
 
 ## Posit Assistant
 
-One of the great features of Positron is that it provides AI integration. It comes with a built-in AI assistant that you can use to get help with coding and data analysis tasks. You can access it by clicking on the _Posit Assistant_ icon in the left sidebar. 
+One of the great features of Positron is that it provides AI integration. It comes with a built-in AI assistant that you can use to get help with coding and data analysis tasks. You can access it by clicking on the **Posit Assistant** icon in the left sidebar.
 
-The assistant is under rapid development. Please [check the official Posit AI assistant documentation](https://assistant.posit.co/) for detailed and up-to-date information. To use Posit Assistant, you need to have a subscription to some AI model provider. Posit itself provides access through their (paid) [Posit AI Pass](https://posit.ai/). Posit Assistant also supports [many other models](https://assistant.posit.co/docs/getting-started/providers/).
+The assistant is under rapid development. Please consult the [Posit Assistant documentation](https://assistant.posit.co/) for detailed and up-to-date information. To use Posit Assistant, you need to have a subscription to some AI model provider. Posit itself provides access through their (paid) [Posit AI Pass](https://posit.ai/). Posit Assistant also supports [many other models](https://assistant.posit.co/docs/getting-started/providers/).
 
 If you are a student and qualify for the [GitHub Student Developer Pack](https://education.github.com/pack) you get GitHub Pro, which comes with GitHub Copilot. This is one of the AI tools supported by Posit Assistant. Thus, this is a free way to get access to an AI tool that works within Positron. Through GitHub Copilot, you can get access to models from several providers, including OpenAI and Anthropic.
 
@@ -85,9 +85,9 @@ If you are a student and qualify for the [GitHub Student Developer Pack](https:/
 
 ## Positron AI extensions
 
-Positron also supports other AI tools through _Extensions_. There is for instance an extension for OpenAI's Codex and Anthropic's Claude Code. It is very easy to install and activate these extensions. Just make sure you install the official extensions, i.e. Claude Code from Anthropic or Codex from OpenAI. Once you have installed the extensions and logged in, you can then access the tools through a sidebar inside Positron. The problem is that you'll need an account with the provider of the LLM model you want to use, and will likely need to pay for use, either per token or through a subscription. The free accounts with either provider do not work for this.
+Positron also supports other AI tools through the **Extensions** view. For example, OpenAI offers a Codex extension and Anthropic offers a Claude Code extension. It is very easy to install and activate these extensions. Just make sure you install the official extensions, i.e. Claude Code from Anthropic or Codex from OpenAI. Once you have installed the extensions and logged in, you can then access the tools through a sidebar inside Positron. The problem is that you'll need an account with the provider of the model you want to use, and will likely need to pay for use, either per token or through a subscription. The free accounts with either provider do not work for this.
 
-Note that this use removes the _Posit Assistant_ layer. This means the AI might behave differently, even if you use the same underlying model (for example, a Claude model through the Claude Code extension or Posit Assistant). It might be worth experimenting to decide if you prefer to go through the Posit Assistant or not.
+Note that this use removes the Posit Assistant layer. This means the AI might behave differently, even if you use the same underlying model (for example, a Claude model through the Claude Code extension or Posit Assistant). It might be worth experimenting to decide if you prefer to go through the Posit Assistant or not.
 
 
 ## AI tools outside Positron
@@ -98,7 +98,7 @@ At this point, the main providers have apps you can install that give you access
 ## Recommended setup 
 
 Unfortunately, UGA currently does not provide all students with a subscription to one of the AI models that includes the ability to use it in agentic mode, i.e. one of the ways just described. Some students have been able to get such a subscription to a UGA pilot program, but it's not universal. 
-The current recommendations for AI setup for this class are as follows:
+Use one of the following setups for this tutorial.
 
 - If you have access to a premium tool through UGA (Codex or Claude Code, unfortunately, UGA's Google Gemini subscription doesn't work), use it.
 - Get the GitHub Pro student account with Copilot, then connect Copilot inside Posit Assistant and use one of the available models.

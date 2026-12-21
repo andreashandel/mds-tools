@@ -6,7 +6,7 @@ subtitle: ""
 ::: {.unit-overview}
 # Overview
 
-This unit provides an introduction to the use of artificial intelligence (AI) tools based on large language models (LLMs) (such as ChatGPT, Claude, Gemini) for modeling and data science projects.
+This unit introduces artificial intelligence (AI) tools for modeling and data science projects. Examples include ChatGPT, Claude, and Gemini, which are based on large language models (LLMs).
 
 :::
 <!-- end unit-overview div -->

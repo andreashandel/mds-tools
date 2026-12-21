@@ -77,7 +77,7 @@ If you are familiar with R and RStudio, you know it has the concept of a project
 
 Positron does support `.Rproj` files. However, since Positron is designed to work with multiple programming languages, it also allows for other types of files to indicate the project folder. The naming convention in Positron-world is to call a project a _workspace_. 
 
-A very common setup is where a project/workspace corresponds to a Git/GitHub repository (Git/GitHub are explained in *A brief introduction to Git/GitHub*). In this case, the project folder is the folder that contains the `.git` folder (which is hidden by default). Everything inside this folder - including subfolders - is part of the project.
+A common setup is for a workspace to correspond to a Git repository (Git/GitHub are explained in *A brief introduction to Git/GitHub*). In this case, the project folder is the folder that contains the `.git` folder (which is hidden by default). Everything inside this folder - including subfolders - is part of the project.
 
 Similarly, for a Quarto project, e.g. a Quarto-based website, if Positron finds a `_quarto.yml` file in a folder, it considers it the main folder of a project/workspace.
 
@@ -100,7 +100,7 @@ Another approach is to first create a new GitHub repository (see *A brief introd
 
 If you already have a folder that corresponds to a project (with or without Git/GitHub tracking), you can simply open that folder in Positron using **File → Open Folder**. Positron will then recognize it as a project/workspace, and everything inside that folder and subfolders will be part of the project.
 
-There are more ways to open a project, for instance in Windows one can add `Open with Positron` in the context menu of folders, allowing you to right-click on a folder and open it directly in Positron. As you start working with projects and Positron, you'll quickly figure out the most efficient ways for your personal style and setup. The further resources section below has some links with more information.
+There are more ways to open a project, for instance in Windows one can add **Open with Positron** in the context menu of folders, allowing you to right-click on a folder and open it directly in Positron. As you start working with projects and Positron, you'll quickly figure out the most efficient ways for your personal style and setup. The further resources section below has some links with more information.
 
 ::: 
 <!-- end unit-reading div -->

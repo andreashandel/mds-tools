@@ -51,7 +51,7 @@ lightbox:
   loop: false
 description-meta: "Short introductory courses that cover some modeling and data science tools."
 website:
-  title: "Modeling and Data Science Tools"
+  title: "Modeling and Data Science (MDS) Tools"
   description: "Short introductory courses that cover some modeling and data science tools."
   site-url: ""
   favicon: /assets/images/mds-tools-favicon.png

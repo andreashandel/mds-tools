@@ -140,7 +140,7 @@ Quarto is a powerful, flexible framework that allows you to perform modeling and
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 - [Official Quarto Documentation](https://quarto.org/docs/guide/)
 - [Getting Started with Quarto](https://quarto.org/docs/get-started/)
@@ -165,7 +165,7 @@ exams2forms::exams2forms(file = quizzes, title = 'quarto-introduction-quiz')
 ::: {.unit-exercise}
 # Practice
 
-* Browse through some of the examples in the [Quarto Examples Gallery](https://quarto.org/docs/gallery/) to see the variety of documents you can create.
+* Browse through some of the examples in the [Quarto Gallery](https://quarto.org/docs/gallery/) to see the variety of documents you can create.
 
 * If you want to sample even more Quarto content and examples, check out the [awesome Quarto GitHub repository](https://github.com/mcanouil/awesome-quarto) which contains a large collection of links to all sorts of useful Quarto resources.
 

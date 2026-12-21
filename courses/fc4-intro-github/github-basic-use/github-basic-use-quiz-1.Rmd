@@ -5,9 +5,9 @@ What does it mean to clone a repository?
 Answerlist
 ----------
 * Delete a repository and start over
-* Copy a repository from GitHub.com to your local machine for the first time
-* Upload local changes to GitHub.com
-* Rename a repository on GitHub.com
+* Copy a repository from GitHub to your local machine for the first time
+* Upload local changes to GitHub
+* Rename a repository on GitHub
 
 Solution
 ========

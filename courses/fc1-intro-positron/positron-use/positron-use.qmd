@@ -62,7 +62,7 @@ At the heart of every IDE, such as Positron, is the editor. Positron allows you 
 
 Choose **File → Open Folder** and open a folder where you can save practice files. **Explorer**, on the left, shows the files in that folder. Create a new text file. 
 
-After you create a new file, type a few lines in the Editor. Use the word `meeting` in one line so you have something to search for later. Choose **File → Save** to write your changes to disk. Close the editor tab and reopen the file from Explorer to check that your text was saved.
+After you create a new file, type a few lines in the Editor. Use the word `meeting` in one line so you have something to search for later. Choose **File → Save** to write your changes to disk. Close the editor tab and reopen the file from **Explorer** to check that your text was saved.
 
 ## Edit, undo, and save
 
@@ -72,7 +72,7 @@ Change one line in the file. A dot on the editor tab indicates an unsaved change
 
 With your file open and the cursor in the Editor, press **Ctrl+F** on Windows or Linux or **Cmd+F** on macOS. Search for `meeting`. **Find** highlights matches in the file you have open.
 
-Choose **File → Save As** to save a copy under a new name. Your original file stays in Explorer. Select the magnifying glass in the **Activity Bar** to open the **Search** view. Search for `meeting` again. The results are grouped by file. Click a match to open the file at that line.
+Choose **File → Save As** to save a copy under a new name. Your original file stays in **Explorer**. Select the magnifying glass in the **Activity Bar** to open the **Search** view. Search for `meeting` again. The results are grouped by file. Click a match to open the file at that line.
 
 
 ## Beyond basic text files
@@ -118,7 +118,7 @@ exams2forms::exams2forms(file = quizzes, title = 'positron-use-quiz')
 ::: {.unit-exercise}
 # Practice
 
-Find some text file on your computer, load it in Positron. Make a copy of the file, then make some edits to the copy. Undo one of the edits, then save the file. Use Find to locate a word in the file, then use Search to locate it across the folder.
+Find some text file on your computer, load it in Positron. Make a copy of the file, then make some edits to the copy. Undo one of the edits, then save the file. Use **Find** to locate a word in the file, then use **Search** to locate it across the folder.
 
 
 :::
