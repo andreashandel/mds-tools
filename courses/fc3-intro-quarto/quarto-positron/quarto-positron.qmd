@@ -3,7 +3,7 @@ title: Quarto and Positron
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit explains how to use Quarto within the Positron IDE. 
 :::
@@ -11,7 +11,7 @@ This unit explains how to use Quarto within the Positron IDE.
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 Be able to create and render basic Quarto documents through Positron.
 
@@ -20,7 +20,7 @@ Be able to create and render basic Quarto documents through Positron.
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -32,7 +32,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](quarto-positron-slides.qmd){target="_blank" rel="noopener"}
 
@@ -42,7 +42,7 @@ View the slide deck for this unit: [Slides](quarto-positron-slides.qmd){target="
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](quarto-positron-transcript.md)
 
@@ -50,13 +50,13 @@ Read the text transcript: [Text transcript](quarto-positron-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
-## Quarto and Positron
+### Quarto and Positron
 
 Quarto documents are text files with the `.qmd` extension. You can create and edit them in Positron.
 
-## Creating Quarto documents with Positron
+### Creating Quarto documents with Positron
 
 Start Positron. Then start a project (or open an existing one) as you learned in the *A brief introduction to Positron* course. Next, create a new file by going to **File → New File → Quarto Document**. A new tab opens with a basic Quarto document template.
 
@@ -99,7 +99,7 @@ If you do switch back and forth, you might notice that sometimes the formatting 
 
 
 
-## Rendering
+### Rendering
 
 Once you have written your document and want to see the result, you can render it. Rendering is the name used by Quarto for turning your source document(s) (your `.qmd` files) into some other output, such as HTML, PDF, or Word. The easiest way to do this is to click the **Preview** button at the top left of the editor window. Positron will execute the `quarto preview` command in the terminal (go there to see it). This both renders the document and opens the resulting file either in Positron’s **Viewer** or in your default software (e.g. a browser for HTML output or Microsoft Word for Word documents).
 
@@ -120,13 +120,13 @@ quarto render name-of-file.qmd
 Run the command from the folder where you saved the Quarto file. The HTML output will appear in that folder. You should see the file show up in the **Explorer** view in Positron (the top icon on the left sidebar).
 
 
-## Customizing Quarto settings in Positron
+### Customizing Quarto settings in Positron
 
 Positron comes with the Quarto extension pre-installed, providing seamless integration for Quarto document creation and rendering. You can change settings for Quarto as described in the Positron extensions unit of *A brief introduction to Positron*.
 
 
 
-## Debugging and troubleshooting
+### Debugging and troubleshooting
 
 If you encounter issues when using Quarto, you will usually see an error message in the **Terminal** pane that explains what might be going wrong. Quite often, rendering fails if links are broken, code doesn't run properly, or the YAML block is not properly formatted.
 
@@ -135,7 +135,7 @@ If you encounter issues when using Quarto, you will usually see an error message
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 Quarto is nicely integrated into Positron, allowing you to create, edit, and render Quarto documents directly within the IDE.
 
@@ -143,7 +143,7 @@ Quarto is nicely integrated into Positron, allowing you to create, edit, and ren
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 * The [Quarto section of the Positron documentation](https://positron.posit.co/quarto.html) has more details on using Quarto within Positron.
 * The [Quarto website](https://quarto.org/) provides comprehensive documentation on all Quarto features.
@@ -152,7 +152,7 @@ Quarto is nicely integrated into Positron, allowing you to create, edit, and ren
 <!-- end unit-resources div -->
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r quarto-positron-quiz}
 #| echo: false
@@ -164,7 +164,7 @@ exams2forms::exams2forms(file = quizzes, title = 'quarto-positron-quiz')
 <!-- end unit-quiz div -->
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 
 * Find a Quarto file somewhere online. Copy it to your computer, open it in Positron, and render it.
 * Open the Quarto settings and change some of the options. Then create and render a new Quarto document and see if or how the changed settings affect the new document.

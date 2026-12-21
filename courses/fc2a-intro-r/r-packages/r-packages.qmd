@@ -3,7 +3,7 @@ title: R packages
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit explains what R packages are and how to install and use them.
 
@@ -11,7 +11,7 @@ This unit explains what R packages are and how to install and use them.
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 * Understand what R packages are.
 * Install R packages from CRAN.
 * Load R packages for use in an R session.
@@ -21,7 +21,7 @@ This unit explains what R packages are and how to install and use them.
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -33,7 +33,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](r-packages-slides.qmd){target="_blank" rel="noopener"}
 
@@ -43,7 +43,7 @@ View the slide deck for this unit: [Slides](r-packages-slides.qmd){target="_blan
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](r-packages-transcript.md)
 
@@ -51,10 +51,10 @@ Read the text transcript: [Text transcript](r-packages-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
 
-## Overview
+### Overview
 
 One of the strengths of R (and also a source of confusion) is that it is
 very flexible and almost always lets you do things in more than one way.
@@ -69,7 +69,7 @@ You will always use packages when you do modeling and data science work in R, th
 
 
 
-## Installing and loading R packages
+### Installing and loading R packages
 
 There are tens of thousands of packages available, some big, some small, some well documented, some not. We'll be using many different packages in this course. Of course, you are free to install and use any package you come across for any of the assignments.
 
@@ -108,7 +108,7 @@ Hopefully, a menu should open either inside Positron or an external browser. If 
 And this concludes our very quick introduction to R packages. You'll use a lot of them, so you'll get used to them rather quickly.
 
 
-## Note about R packages
+### Note about R packages
 
 The quality of R packages varies. In general, if they are on `CRAN` or `Bioconductor`, they passed some quality checks. That does however not mean that the functions do the right thing, just that they run. Other packages might be more experimental, and while they might work well, there might also be bugs. In general, packages that are used by many people, packages that involve people who work at R-centric companies (e.g., Posit), and packages that have many developers/contributors and are actively maintained are good signs that it's a stable and reliable package. That said, there are many packages that are developed by a single person and are only available from GitHub, and they are still very good packages. Ideally, for a new package, test it and see if it does things stably and correctly. If yes, you can start using it. Just always carefully inspect the results you get to make sure things are reliable. 
 
@@ -121,7 +121,7 @@ Depending on your work setting, it is also quite possible that your organization
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 This unit covered R packages, what they are, how to install them, and how to load them for use.
 
@@ -129,7 +129,7 @@ This unit covered R packages, what they are, how to install them, and how to loa
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 If you are interested in packages on a specific topic, the [CRAN task views](https://cran.r-project.org/web/views/) provide curated descriptions of packages sorted by topic.
 
@@ -137,7 +137,7 @@ If you are interested in packages on a specific topic, the [CRAN task views](htt
 <!-- end unit-resources div -->
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r r-packages-quiz}
 #| echo: false
@@ -150,7 +150,7 @@ exams2forms::exams2forms(file = quizzes, title = 'r-packages-quiz')
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 * Install a small package from CRAN (e.g., `glue`) with `install.packages()` and load it with `library()`.
 * Read the help page for one function in that package and run its simplest example.
 * Uninstall a package you no longer need with `remove.packages()` to see the full install/remove cycle.

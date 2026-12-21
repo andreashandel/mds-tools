@@ -4,7 +4,7 @@ subtitle: ""
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit walks you through creating a portfolio website. You will set up a GitHub repository from a template, customize Quarto files, and publish the site with GitHub Pages.
 
@@ -12,7 +12,7 @@ This unit walks you through creating a portfolio website. You will set up a GitH
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 * Set up a portfolio repository.
 * Build and preview a Quarto website locally.
@@ -24,7 +24,7 @@ This unit walks you through creating a portfolio website. You will set up a GitH
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -36,7 +36,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](portfolio-creation-slides.qmd){target="_blank" rel="noopener"}
 
@@ -46,7 +46,7 @@ View the slide deck for this unit: [Slides](portfolio-creation-slides.qmd){targe
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](portfolio-creation-transcript.md)
 
@@ -54,11 +54,11 @@ Read the text transcript: [Text transcript](portfolio-creation-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
 This unit will walk you through the creation of a basic website that will serve as your portfolio. 
 
-## GitHub repository creation
+### GitHub repository creation
 
 We will use GitHub to both manage this project and host the website. 
 
@@ -69,7 +69,7 @@ Using this template, create a new repository, name it `FirstnameLastname-portfol
 Next, use GitHub Desktop or any other tool you prefer and **clone** the repository to your local computer. We recommend organizing your local repository folders in some way that works well for you. Remember that GitHub repositories/folders should not be nested inside each other, and should not be synced with some other software (e.g., Dropbox/OneDrive).
 
 
-## Quick initial check
+### Quick initial check
 
 Open the repository folder on your computer as a project/workspace in Positron. Then open the main `index.qmd` file in the editor. You should see the **Preview** button in the upper left corner of the editor. Click it to render **the website**. Alternatively, you can type `quarto render` into the terminal.
 
@@ -78,7 +78,7 @@ You should see in the terminal window what Quarto is doing. It is not only rende
 You will likely get an error message during rendering, telling you about missing R packages. Install those packages as needed. Once rendering works without errors and is complete, you should see the website preview in the Viewer pane, or your browser (depending on your settings). If it is in the Viewer pane and you want to see it in your browser, click the **Open in Browser** button (the box with an arrow pointing out of it, in the upper right of the Viewer pane).
 
 
-## Quarto content creation
+### Quarto content creation
 
 The `index.qmd` file is the main landing page for your website. Change the text however you want to. What you are writing here is Markdown, so now would be a good time to check out some of the Markdown resources and play with them. The [Markdown basics](https://quarto.org/docs/authoring/markdown-basics.html) section of the Quarto guide might be helpful - or any of the other many Markdown resources available online.
 
@@ -100,7 +100,7 @@ This portfolio website and everything you put on it is public. So don’t put an
 :::
 
 
-## Website configuration
+### Website configuration
 
 For Quarto, a lot of the look/feel and structure of a website is controlled in what's called a YAML file (it has the ending `.yml`). YAML stands for "YAML Ain't Markup Language". Now that you learned this, you can immediately forget it again since it's not important 😁.
 
@@ -119,12 +119,12 @@ YAML (which is the format of `_quarto.yml`) is VERY finicky when it comes to for
 :::
 
 
-## Sending updates to GitHub
+### Sending updates to GitHub
 
 Once you are happy with your updates, or if you want to take a break, make sure to commit and push your updates to your remote repository on GitHub.
 
 
-## Making the website public
+### Making the website public
 
 So far, we just have a GitHub repository on your computer and on GitHub that contains the files for your website. When you render the website locally, it is created by Quarto and placed into the `docs` folder. This is what you see when you do the preview in the Viewer window or the browser.
 
@@ -137,7 +137,7 @@ To see your public website, go to its URL, which has the form `https://username.
 You might have noticed that all the files that contain the content of your new website live on the domain `github.com`, while your shiny new website lives at the domain `github.io`. This is how GitHub Pages works. It takes files from your repository and turns them into a website with a distinct URL. Those files can either be in the main repository folder or in a subfolder (`/docs` for our setup). Your website URL and your repository URL are distinct. All GitHub actions, like pushing, pulling, cloning, etc. are done with **the repository** on the `github.com` domain. The `github.io` domain is only there to display websites.
 
 
-## Update your repository's `README.md` file {#update-your-repository-readme-file}
+### Update your repository's `README.md` file {#update-your-repository-readme-file}
 
 To allow quick switching between your repository and the website created from that repository, we'll add that information to the repository's `README.md` file. Open the `README.md` file. This file does not show on your website, but it is what people see if they land at your GitHub repository (i.e. if they visit `https://github.com/githubusername/FirstnameLastname-portfolio`). Add a link to `README.md` that points to your new website. Replace `username` and `FirstnameLastname-portfolio` in this example with your own GitHub username and repository name.
 
@@ -159,7 +159,7 @@ If you find anything not yet working, make edits, re-render the website with Qua
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 You created a portfolio repository, customized Quarto content, and published the site with GitHub Pages.
 
@@ -168,7 +168,7 @@ You created a portfolio repository, customized Quarto content, and published the
 
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 [A beginner’s guide to building a simple website with Quarto & Netlify](https://jadeyryan.com/blog/2024-02-19_beginner-quarto-netlify/) by Jadey Ryan is a potentially good resource. Her instructions are very detailed. She uses RStudio instead of Positron, and doesn't use GitHub but instead uses Netlify for hosting. Still, a lot of the information is relevant and possibly useful.
 
@@ -181,7 +181,7 @@ You created a portfolio repository, customized Quarto content, and published the
 
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r portfolio-creation-quiz}
 #| echo: false
@@ -194,7 +194,7 @@ exams2forms::exams2forms(file = quizzes, title = 'portfolio-creation-quiz')
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 
 If you executed all the steps above, you hopefully got a good bit of practice 😄.
 

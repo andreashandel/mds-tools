@@ -1,17 +1,17 @@
 Question
 ========
-When Positron asks whether you trust the authors of a newly opened folder, what should you generally do?
+You open a folder from an unfamiliar source and Positron asks whether you trust it. What should you do?
 
 Answerlist
 ----------
-* Only trust the folder if you know and trust the source; otherwise review before allowing
-* Always trust every folder to avoid prompts
-* Never trust any folder, even your own projects
-* Delete the folder to avoid the decision
+* Leave the folder untrusted until you have checked its source and contents
+* Trust it because its name matches the project you expected
+* Trust it because Positron opened the folder without an error
+* Trust it because you downloaded it into your own workspace folder
 
 Solution
 ========
-Trust prompts help prevent malicious code from running; you should only trust folders from sources you know and review unfamiliar ones before allowing.
+Trust depends on who provided the folder and what it contains, regardless of where you saved it.
 
 Answerlist
 ----------

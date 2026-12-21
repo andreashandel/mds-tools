@@ -1,27 +1,27 @@
 Question
 ========
-You want to find the word `meeting` in both `notes.txt` and notes-copy.txt. Which view should you use?
+You want to find the word `meeting` in both `notes.txt` and `notes-copy.txt`. Which control should you use?
 
 Answerlist
 ----------
-* The Search view in the Activity Bar
-* The Find box in the current editor tab
-* The Terminal tab
-* The Extensions view
+* **Find** in the current **Editor** tab
+* The file picker in the **Top Bar**
+* **Explorer** in the **Activity Bar**
+* The **Search** view in the **Activity Bar**
 
 Solution
 ========
-The Search view finds text across files in the open folder. Find searches within the current file.
+**Search** finds text across files in the open folder. **Find** searches within the current file.
 
 Answerlist
 ----------
+* False
+* False
+* False
 * True
-* False
-* False
-* False
 
 Meta-information
 ================
 exname: positron-search-files
 extype: schoice
-exsolution: 1000
+exsolution: 0001

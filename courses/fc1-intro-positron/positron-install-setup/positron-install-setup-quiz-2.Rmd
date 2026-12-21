@@ -21,7 +21,6 @@ Answerlist
 * True
 * False
 
-
 Meta-information
 ================
 exname: positron-first-startup

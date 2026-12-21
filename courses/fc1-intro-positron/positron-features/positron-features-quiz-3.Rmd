@@ -1,22 +1,22 @@
 Question
 ========
-What is the primary purpose of the first icon (file explorer) on the Activity Bar?
+What can you do in the **Explorer** view?
 
 Answerlist
 ----------
-* Quickly open, create, and navigate project files
-* Display plots and HTML widgets
-* Show workspace variables and history
-* Configure extensions and their settings
+* Find occurrences of a word across several files
+* Browse, create, and open files in the workspace
+* Install an extension from the gallery
+* Inspect objects created in the running R session
 
 Solution
 ========
-The file explorer view lets you browse and manage project files from the left Activity Bar.
+**Explorer** shows the workspace’s folders and files. Use **Search** for text across files, **Extensions** for add-ons, and **Variables** for objects in a session.
 
 Answerlist
 ----------
-* True
 * False
+* True
 * False
 * False
 
@@ -24,4 +24,4 @@ Meta-information
 ================
 exname: positron-activity-bar
 extype: schoice
-exsolution: 1000
+exsolution: 0100

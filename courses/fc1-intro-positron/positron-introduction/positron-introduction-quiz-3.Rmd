@@ -1,27 +1,27 @@
 Question
 ========
-Positron is built on top of which popular code editor platform?
+Which editor shares the Code OSS foundation used by Positron?
 
 Answerlist
 ----------
-* Eclipse
-* Atom
-* Sublime Text
+* RStudio
+* JupyterLab
 * Visual Studio Code
+* Sublime Text
 
 Solution
 ========
-Positron takes the open‑source Visual Studio Code core and layers additional data‑science functionality on top.
+Positron and Visual Studio Code share the Code OSS foundation. Positron adds tools for data science workflows.
 
 Answerlist
 ----------
 * False
 * False
-* False
 * True
+* False
 
 Meta-information
 ================
 exname: Positron base
 extype: schoice
-exsolution: 0001
+exsolution: 0010

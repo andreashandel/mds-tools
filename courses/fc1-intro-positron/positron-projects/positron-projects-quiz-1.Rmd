@@ -4,10 +4,10 @@ Which of the following automatically marks a folder as the root of a Positron pr
 
 Answerlist
 ----------
-* A `.git` directory inside the folder
-* A screenshot saved in the folder
-* Any file named `notes.txt`
 * A `.csv` data file
+* A folder named `scripts`
+* A file named `notes.txt`
+* A `.git` directory inside the folder
 
 Solution
 ========
@@ -15,13 +15,13 @@ Positron treats common project markers like a `.git` directory as a signal that 
 
 Answerlist
 ----------
+* False
+* False
+* False
 * True
-* False
-* False
-* False
 
 Meta-information
 ================
 exname: positron-project-marker
 extype: schoice
-exsolution: 1000
+exsolution: 0001

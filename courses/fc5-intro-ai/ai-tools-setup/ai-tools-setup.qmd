@@ -4,7 +4,7 @@ subtitle: ""
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This is a brief introduction to some currently available AI tools useful for coding and data analysis tasks, especially within our tool stack.
 
@@ -14,7 +14,7 @@ This is a rapidly changing area, so be sure to explore and try out new tools as 
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 * Be familiar with current AI tools and when/how to use them.
 * Know what tools work nicely with R, Quarto and Positron.
@@ -24,7 +24,7 @@ This is a rapidly changing area, so be sure to explore and try out new tools as 
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -36,7 +36,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](ai-tools-slides.qmd){target="_blank" rel="noopener"}
 
@@ -46,7 +46,7 @@ View the slide deck for this unit: [Slides](ai-tools-slides.qmd){target="_blank"
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](ai-tools-transcript.md)
 
@@ -54,15 +54,15 @@ Read the text transcript: [Text transcript](ai-tools-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
-## Introduction
+### Introduction
 
 As with the underlying AI tools, the way to use them is changing rapidly. This is a brief exploration of setting up and using tools for MDS projects, with a focus on our tool stack of R, Quarto and Positron. It is important to explore and stay on top, as things keep evolving quickly.
 
 
 
-## Common AI tools {#main-llm-ai-tools}
+### Common AI tools {#main-llm-ai-tools}
 
 Currently, the main AI tools that are widely used are from OpenAI (ChatGPT), Google (Gemini) and Anthropic (Claude). GitHub also offers GitHub Copilot. Other tools exist, including open-source tools.
 
@@ -73,7 +73,7 @@ For open-source tools, one still needs a server to run them, and that for most p
 **It is important to use a tool that has _agentic_ abilities. That means the AI tool should be set up such that it can directly work in your project and can access and write/edit/change files and folders inside the project. Without this ability, the performance of the AI tool will be severely limited.**
 
 
-## Posit Assistant
+### Posit Assistant
 
 One of the great features of Positron is that it provides AI integration. It comes with a built-in AI assistant that you can use to get help with coding and data analysis tasks. You can access it by clicking on the **Posit Assistant** icon in the left sidebar.
 
@@ -83,19 +83,19 @@ If you are a student and qualify for the [GitHub Student Developer Pack](https:/
 
 
 
-## Positron AI extensions
+### Positron AI extensions
 
 Positron also supports other AI tools through the **Extensions** view. For example, OpenAI offers a Codex extension and Anthropic offers a Claude Code extension. It is very easy to install and activate these extensions. Just make sure you install the official extensions, i.e. Claude Code from Anthropic or Codex from OpenAI. Once you have installed the extensions and logged in, you can then access the tools through a sidebar inside Positron. The problem is that you'll need an account with the provider of the model you want to use, and will likely need to pay for use, either per token or through a subscription. The free accounts with either provider do not work for this.
 
 Note that this use removes the Posit Assistant layer. This means the AI might behave differently, even if you use the same underlying model (for example, a Claude model through the Claude Code extension or Posit Assistant). It might be worth experimenting to decide if you prefer to go through the Posit Assistant or not.
 
 
-## AI tools outside Positron
+### AI tools outside Positron
 
 At this point, the main providers have apps you can install that give you access to their agentic tools like Codex and Claude Code. If you use these tools in their coding mode and point them to your project repository, they can do work in the same way as they would do if you used them through the Positron extension. The experience and results you get should be pretty much the same. The only difference is the setup. If you use the Positron extension, it's all inside the same app, but the AI only lives in an often small window inside Positron. If you use the stand-alone app, you will have to switch back and forth between Positron and the app, but you get a full window in which to interact with the AI.
 
 
-## Recommended setup 
+### Recommended setup
 
 Unfortunately, UGA currently does not provide all students with a subscription to one of the AI models that includes the ability to use it in agentic mode, i.e. one of the ways just described. Some students have been able to get such a subscription to a UGA pilot program, but it's not universal. 
 Use one of the following setups for this tutorial.
@@ -110,7 +110,7 @@ Use one of the following setups for this tutorial.
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 AI tools are changing rapidly, both the underlying foundation models from providers such as OpenAI, Anthropic, and Google, and the many tools that integrate those models into your modeling and data science workflow. The ones described above are great starting points. The important thing is to try existing ones, and keep exploring as new ones become available.
 
@@ -121,7 +121,7 @@ AI tools are changing rapidly, both the underlying foundation models from provid
 
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 [Posit Assistant documentation](https://positron.posit.co/assistant.html)
 
@@ -130,7 +130,7 @@ AI tools are changing rapidly, both the underlying foundation models from provid
 
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r ai-tools-quiz}
 #| echo: false
@@ -144,7 +144,7 @@ exams2forms::exams2forms(file = quizzes, title = 'ai-tools-quiz')
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 * Explore Posit Assistant and try using it to help with a coding or data analysis task.
 * Install `ellmer` and try using it to interact with an AI tool from within R.
 

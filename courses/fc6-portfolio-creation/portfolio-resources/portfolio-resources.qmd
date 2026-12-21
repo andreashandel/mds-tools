@@ -4,7 +4,7 @@ subtitle: ""
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit lists a few resources to help you build and improve your portfolio website or similar future products.
 
@@ -12,7 +12,7 @@ This unit lists a few resources to help you build and improve your portfolio web
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 * Understand what kind of (portfolio) websites you can build.
 * Know about other options to host your portfolio website.
@@ -23,7 +23,7 @@ This unit lists a few resources to help you build and improve your portfolio web
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -35,7 +35,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](portfolio-resources-slides.qmd){target="_blank" rel="noopener"}
 
@@ -45,7 +45,7 @@ View the slide deck for this unit: [Slides](portfolio-resources-slides.qmd){targ
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](portfolio-resources-transcript.md)
 
@@ -53,12 +53,12 @@ Read the text transcript: [Text transcript](portfolio-resources-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
 Quarto allows you to create many different types of websites, including portfolios, blogs, documentation sites, and more. Here are some resources to help you explore further.
 
 
-## Portfolio website features and examples
+### Portfolio website features and examples
 
 The basic setup is a static website that contains text and images. But with Quarto, you can go beyond that. You can include interactive visualizations, code snippets, and even embed data analysis results directly into your portfolio. 
 
@@ -67,7 +67,7 @@ The [official Quarto guide](https://quarto.org/docs/guide/) is a great place to 
 The [Gallery section](https://quarto.org/docs/gallery/) of the Quarto website showcases a variety of examples created by other users. Browsing through these examples can provide inspiration and ideas for your own future products.
 
 
-## Different publishing platforms
+### Different publishing platforms
 
 Using GitHub Pages is a great option for hosting your portfolio website, but there are other alternatives. A popular one is the Netlify web hosting service. Netlify offers a free tier that is quite generous and easy to use. You can connect your GitHub repository to Netlify, and it will automatically build and deploy your site whenever you push changes. Or you can publish to Netlify directly with Quarto. 
 
@@ -78,7 +78,7 @@ Another good resource is the [Netlify section of the Quarto documentation websit
 [Dissemination using Quarto and GitHub Pages](https://bartlettje.github.io/dissemination_quarto/) is an online book by James Bartlett which contains a lot of information about using Quarto and GitHub Pages, not just for websites but also other output formats.
 
 
-## Other portfolio-type products
+### Other portfolio-type products
 
 In addition to a website that showcases some of your work, you can create other products that demonstrate your skills. For instance, you could write a book with Quarto, which is very nicely supported. See the [Quarto book documentation](https://quarto.org/docs/books/) for more information. As an example [The R for Data Science book](https://r4ds.had.co.nz/) by Hadley Wickham and Garrett Grolemund is written with Quarto/bookdown.
 
@@ -89,7 +89,7 @@ It is often also useful to combine different products. For instance, you could h
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 We briefly discussed resources and examples to further help you extend your online portfolio and more generally your online presence to showcase your skills to others.
 
@@ -98,7 +98,7 @@ We briefly discussed resources and examples to further help you extend your onli
 
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 See above.
 
@@ -107,7 +107,7 @@ See above.
 
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r portfolio-resources-quiz}
 #| echo: false
@@ -120,7 +120,7 @@ exams2forms::exams2forms(file = quizzes, title = 'portfolio-resources-quiz')
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 
 * Check out at least 3 of the examples in the [Quarto Gallery](https://quarto.org/docs/gallery/) and note down what you like about each of them. If available, go to the GitHub repository for each example and see how they were built.
 

@@ -3,7 +3,7 @@ title: Positron projects
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit introduces projects and explains how to work with them in Positron.
 
@@ -11,7 +11,7 @@ This unit introduces projects and explains how to work with them in Positron.
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 * Know what the idea behind a project is.
 * Understand how Positron implements projects.
@@ -22,7 +22,7 @@ This unit introduces projects and explains how to work with them in Positron.
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -34,7 +34,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](positron-projects-slides.qmd){target="_blank" rel="noopener"}
 
@@ -44,7 +44,7 @@ View the slide deck for this unit: [Slides](positron-projects-slides.qmd){target
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](positron-projects-transcript.md)
 
@@ -52,15 +52,15 @@ Read the text transcript: [Text transcript](positron-projects-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
-## Introduction
+### Introduction
 
 
 Projects help you organize modeling and data analysis work. In Positron, projects are implemented in several flexible ways.
 
 
-## Projects
+### Projects
 
 
 The general idea of a project is a collection of files and settings that are used together to accomplish a specific task, such as a modeling and data analysis project. Everything related to that project, such as data files, code files, documents, images, and settings, is stored in one place, namely a folder (with subfolders) on your computer (and probably also in the cloud).
@@ -70,7 +70,7 @@ This way, you can easily find and access all the resources you need for that par
 Organizing work into projects is very important for reproducibility, efficiency, automation and collaboration. 
 
 
-## Projects in Positron
+### Projects in Positron
 
 
 If you are familiar with R and RStudio, you know it has the concept of a project through an `.Rproj` file which is stored in some folder. The folder with this file indicates the top-level project folder, and everything inside this folder - including subfolders - is part of the project.
@@ -87,7 +87,7 @@ If at least one of these files/folders is present, Positron recognizes it as the
 
 
 
-## Project creation in Positron
+### Project creation in Positron
 
 
 If you want to start a new project, there are multiple ways you can do so with Positron. One option is to go under **File** and select **New Folder from Template**. Then pick one of the available templates and follow the instructions. If unsure, you can always start with an empty project. If you know that you will be using Git/GitHub for the project (in general highly recommended), you can initialize it. Then open the new folder in Positron, and start working. Everything in that folder and subfolders is now considered part of your project.
@@ -95,7 +95,7 @@ If you want to start a new project, there are multiple ways you can do so with P
 Another approach is to first create a new GitHub repository (see *A brief introduction to Git/GitHub* course) online, and then use **New Folder from Git** to clone it to your local machine and start using it as a new project/workspace within Positron.
 
 
-## Project use in Positron
+### Project use in Positron
 
 
 If you already have a folder that corresponds to a project (with or without Git/GitHub tracking), you can simply open that folder in Positron using **File → Open Folder**. Positron will then recognize it as a project/workspace, and everything inside that folder and subfolders will be part of the project.
@@ -107,7 +107,7 @@ There are more ways to open a project, for instance in Windows one can add **Ope
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 You learned how projects organize files and how to create and open a workspace in Positron.
 
@@ -116,7 +116,7 @@ You learned how projects organize files and how to create and open a workspace i
 
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 * [Official Positron documentation on projects](https://positron.posit.co/rstudio-rproj-file.html) - the focus is on those who are used to the `.Rproj` setup, but it also provides good general information.
 * [VS Code workspace documentation](https://code.visualstudio.com/docs/editing/workspaces/workspaces) - more information on how VS Code (and thus Positron) handles workspaces. Some of this is advanced, e.g. multi-root workspaces, which we generally don't recommend.
@@ -126,7 +126,7 @@ You learned how projects organize files and how to create and open a workspace i
 
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r positron-projects-quiz}
 #| echo: false
@@ -140,7 +140,7 @@ exams2forms::exams2forms(file = quizzes, title = 'positron-projects-quiz')
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 
 * Try to create a new project/workspace using one of the approaches described above. 
 * Open an existing project/workspace, either the one you just created or something you already have. Navigate the folder structure to see what files are included in the project.

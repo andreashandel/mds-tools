@@ -3,7 +3,7 @@ title: Title of unit
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit provides a brief..
 
@@ -11,7 +11,7 @@ This unit provides a brief..
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 * Know how to do X.
 * Be able to mess with Y.
@@ -21,7 +21,7 @@ This unit provides a brief..
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -32,7 +32,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 <!-- end unit-video div -->
 
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](unit-template-slides.qmd){target="_blank" rel="noopener"}
 
@@ -41,7 +41,7 @@ View the slide deck for this unit: [Slides](unit-template-slides.qmd){target="_b
 
 
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](unit-template-transcript.md)
 
@@ -53,30 +53,30 @@ Listen to the audio transcript: [Audio transcript](AUDIO_LINK)
 
 
 ::: {.unit-reading}
-# Reading
+## Reading
 
-## Introduction
+### Introduction
 
 This unit is about XYZ
 
-## A topic
+### A topic
 
 Sub-levels as needed.
-Use markdown level 2 headings and below within this section. 
+Use Markdown level 3 headings and below within this section.
 
-### Subtopic 1
+#### Subtopic 1
 
 A sublevel for this topic.
 
-### Subtopic 2
+#### Subtopic 2
 
 Another sublevel for this topic.
 
-## Another topic 
+### Another topic
 
 Not all topics need further sub-level division.
 
-## Yet another topic 
+### Yet another topic
 
 This topic also doesn't have subdivision.
 
@@ -86,7 +86,7 @@ This topic also doesn't have subdivision.
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 In this unit, we covered XYZ.
 
@@ -95,7 +95,7 @@ In this unit, we covered XYZ.
 
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 * This is a [good additional reading](URL).
 * Here is some more good information.
@@ -105,7 +105,7 @@ In this unit, we covered XYZ.
 
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r topic-title-of-quiz}
 | echo: false
@@ -119,7 +119,7 @@ In this unit, we covered XYZ.
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 
 * Do task X.
 * Do task Y.

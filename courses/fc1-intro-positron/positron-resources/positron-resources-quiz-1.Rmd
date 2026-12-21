@@ -1,17 +1,17 @@
 Question
 ========
-What is the best way to think about VS Code extensions when using Positron?
+You find a useful extension in VS Code documentation. What should you do before relying on it in Positron?
 
 Answerlist
 ----------
-* Every VS Code extension works unchanged in Positron
-* No VS Code extensions work in Positron
-* Many VS Code extensions work, but some do not—check the Positron list if unsure
-* Only Positron-branded extensions will load
+* Assume it is available because it appears in VS Code documentation
+* Assume it is already installed because Positron includes some extensions
+* Check whether it is available in Positron’s extension gallery and works for your task
+* Look only among extensions published by Posit
 
 Solution
 ========
-Positron is built on the VS Code codebase, so many extensions work, but not all; consult the Positron extension list if you’re unsure.
+Many VS Code extensions work in Positron. Confirm that the extension is available in your gallery and suitable for your task.
 
 Answerlist
 ----------

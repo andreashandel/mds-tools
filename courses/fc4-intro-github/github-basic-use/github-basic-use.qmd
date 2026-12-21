@@ -4,7 +4,7 @@ subtitle: ""
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit covers the essential steps to using GitHub, and how to implement a simple GitHub-based workflow. We'll cover topics such as clone, edit, stage, commit, pull, and push.
 
@@ -12,7 +12,7 @@ This unit covers the essential steps to using GitHub, and how to implement a sim
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 * Clone a repository from GitHub.
 * Check status and stage changes.
@@ -24,7 +24,7 @@ This unit covers the essential steps to using GitHub, and how to implement a sim
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -36,7 +36,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](github-basic-use-slides.qmd){target="_blank" rel="noopener"}
 
@@ -46,7 +46,7 @@ View the slide deck for this unit: [Slides](github-basic-use-slides.qmd){target=
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](github-basic-use-transcript.md)
 
@@ -54,19 +54,19 @@ Read the text transcript: [Text transcript](github-basic-use-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
-## Git/GitHub terminology
+### Git/GitHub terminology
 
 Git/GitHub has a lot of specialized terminology that takes getting used to. The GitHub folks posted a [handy page with short descriptions of terms](https://docs.github.com/en/get-started/learning-about-github/github-glossary) - including many that are not important for us. Some of the terms you will encounter often are *Repository* (also often called *repo*), **User**, **Branch**, *Fork*, **Push**, *Pull*, **Commit**, *Stage* and more. It can be a bit confusing at first, but you'll get the hang of it quickly.
 
 
-## GitHub repositories
+### GitHub repositories
 
 As mentioned previously, the main unit of organization in GitHub is a *repository* (or *repo* for short). A repository is a folder that contains all subfolders and files related to a project, along with the full history of changes made to those files. Each repository is tracked independently, and has its own URL on GitHub, making it easy to share and collaborate on projects.
 
 
-## Cloning and pulling
+### Cloning and pulling
 
 When you start a new project that you plan on tracking with Git/GitHub, you first create a repository either on your local computer or on GitHub. Here, we will focus on starting repositories on GitHub and won't describe the reverse process, but it is also possible to start local and then push and thus initialize a new repository online.
 
@@ -74,7 +74,7 @@ If you start a repository on GitHub, you can then *clone* it to your local machi
 
 Once you have a local copy of a repository, you can get future updates from GitHub to your local machine by *pulling* remote updates to your local computer. (Sometimes, you might also see the word *fetch*, which is similar to *pull*, but does not automatically merge changes into your local files. For simplicity, we will mainly just use *pull* here since you usually want to merge anything from the online repository with your local version of that repo.)
 
-## Committing and pushing
+### Committing and pushing
 
 The reverse process of getting your local changes up to GitHub is called *pushing*.
 If you start a repository locally, or any time you make updates on your local machine, you can *push* it to GitHub to back it up and share it.
@@ -88,20 +88,20 @@ To be precise, before you can commit you need to stage your changes. Staging mea
 In contrast to sync services like OneDrive or Google Drive, pushing and pulling to make sure things are in sync between your local machine and the online platform are a manual process and are your responsibility. Make sure to always pull before you start working on a repository on your local machine, and commit and push to GitHub when you are done.
 :::
 
-## Basic GitHub workflow
+### Basic GitHub workflow
 
-### Create a repository
+#### Create a repository
 
 Let's give this whole workflow a try.  We will start by creating a repository online. Go to GitHub, make sure you are logged into your account and on your main screen. The URL should be something like `https://github.com/githubusername`. Click on the `Repositories` tab. Then create a new repository by clicking on the `New` button. Give the new repository a name such as `my-test-repo`. Give it a short description, turn on 'add README', set visibility to **Public**, and keep the rest of the settings as they are. Then click **Create repository**.
 
 This has now created a new public repository on GitHub. At the moment, it is mostly empty apart from the `README.md` file you added.
 
-### Clone the repository
+#### Clone the repository
 
 Now that we have a repository on GitHub, we can clone it to our local machine. Open GitHub Desktop. In the menu, click on **File → Clone repository...**. In the dialog that opens, select the `my-test-repo` repository you just created (it should show up under the **GitHub.com** tab - make sure you are logged into your GitHub account inside GitHub Desktop). Select a local path where you want to clone it to, and click **Clone**. _Remember that you don't want to place the local copy in a location that is synced by other tools such as OneDrive or Google Drive._
 
 
-### Work on your project
+#### Work on your project
 
 Once you have the repository on your local machine, open the folder in Positron. Since this is a GitHub repository, Positron will recognize it as a project/workspace.
 
@@ -113,7 +113,7 @@ Once you are done with your edits, either because you finished a task or because
 
 
 
-### Committing and pushing changes
+#### Committing and pushing changes
 
 Now go back to GitHub Desktop. You should see that it detected the change you made to the `README.md` file. You can now **stage and commit** that change. In GitHub Desktop, enter a short commit message, e.g., "Updated README", and click **Commit to main**. You can leave the **Description** field empty. After you commit, you are ready to **push** your changes to GitHub. The online location is referred to as `origin`. Click the **Push origin** button to push your changes. To verify that the changes are online, go back to GitHub and refresh the page for your repository. You should see that the `README.md` file has been updated and there should be your commit with its title.
 
@@ -121,7 +121,7 @@ As you keep working on the project, you can repeat this process of editing files
 
 These commits that will accumulate as you work on the project will create a history of changes that you can always go back to if needed. So if you did something a few weeks ago, then changed your code and now realized you need the old version back, you can click on that commit in GitHub Desktop and restore the files to that version. You can then pull out the changes you need from that version.
 
-## Recap of GitHub workflow
+### Recap of GitHub workflow
 
 In the future, if you work on repositories like this one (or any others), your workflow should be as follows:
 
@@ -131,21 +131,21 @@ In the future, if you work on repositories like this one (or any others), your w
 
 
 
-## Best practices
+### Best practices
 
-### Commit with a clear message
+#### Commit with a clear message
 
 Commit messages should be short and specific. Start with a verb and name what changed. For example, use “Add data cleaning script.”
 
-### Keep commits reasonably small
+#### Keep commits reasonably small
 
 Small commits make it easier to review and undo changes. If a change is unrelated, make a separate commit.
 
-### Pull before you start working
+#### Pull before you start working
 
 Check for updates before you start working locally, and pull any changes. This helps avoid conflicts.
 
-### Coordinate if you collaborate
+#### Coordinate if you collaborate
 If you are working with others, communicate about who is working on what to minimize conflicts. A conflict happens if two people change the same file. GitHub will try to merge changes automatically, but if it can't, you'll need to resolve the conflict manually. Sooner or later, you will encounter such merge conflicts. They can be aggravating at first, but you'll soon learn how to deal with them. The best approach is to avoid them as much as possible.
 
 :::
@@ -153,7 +153,7 @@ If you are working with others, communicate about who is working on what to mini
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 The core workflow is: clone (once). Then pull/push. In between, edit. Whenever you made substantial changes or are taking a break, stage/commit and push. When you resume working, check that no changes happened to the online repo, and pull if necessary.
 
@@ -162,7 +162,7 @@ The core workflow is: clone (once). Then pull/push. In between, edit. Whenever y
 
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 The [GitHub Desktop documentation](https://docs.github.com/en/desktop) contains a lot of useful information about using GitHub Desktop. Check there if you run into any issues with the workflow described above.
 
@@ -172,7 +172,7 @@ The [GitHub Desktop documentation](https://docs.github.com/en/desktop) contains 
 
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r github-basic-use-quiz}
 #| echo: false
@@ -186,7 +186,7 @@ exams2forms::exams2forms(file = quizzes, title = 'github-basic-use-quiz')
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 
 * Find some repository online and clone it to your computer. Open it and edit it. Try to push changes back to the original repository. This will fail, since while repositories are publicly viewable and you can clone them, only the owner (or collaborators) can make edits and push changes.
 * In the repo you created above, add a new file (e.g. a Quarto file or R script). Make sure you change more than one file, then stage/commit and push all those changes.

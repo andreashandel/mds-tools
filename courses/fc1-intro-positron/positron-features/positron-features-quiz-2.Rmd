@@ -1,27 +1,27 @@
 Question
 ========
-How do you open the Command Palette to quickly run commands in Positron?
+How can you open the **Command Palette** from the **Top Bar**?
 
 Answerlist
 ----------
-* Open the Terminal tab and type `palette`
-* Right-click the Activity Bar and select “Command Mode”
-* The Command Palette is only available in VS Code, not Positron
-* Click the search box at the top, choose “Show and Run Commands,” and start typing
+* Click the interpreter picker and choose **New Console Session…**
+* Click the folder selector and open a recent folder
+* Click the search box and choose **Show and Run Commands**
+* Click the search box and choose a file from the results
 
 Solution
 ========
-Use the search box at the top of the window, pick “Show and Run Commands,” and type the command you want.
+The search box can find files or run commands. **Show and Run Commands** switches it to command mode.
 
 Answerlist
 ----------
 * False
 * False
-* False
 * True
+* False
 
 Meta-information
 ================
 exname: positron-command-palette
 extype: schoice
-exsolution: 0001
+exsolution: 0010

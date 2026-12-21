@@ -38,7 +38,7 @@ format:
     include-after-body: assets/exams2forms-webex.js # from the exam2forms R package for quizzes    
     anchor-sections: true
     toc: true
-    toc_depth: 4
+    toc-depth: 4
     toc_float:
       collapsed: false
     link-external-newwindow: true
@@ -80,8 +80,8 @@ website:
           file: courses/fc1-intro-positron/intro-positron-toc.qmd
         - courses/fc1-intro-positron/positron-introduction/positron-introduction.qmd
         - courses/fc1-intro-positron/positron-install-setup/positron-install-setup.qmd
-        - courses/fc1-intro-positron/positron-extensions/positron-extensions.qmd
         - courses/fc1-intro-positron/positron-features/positron-features.qmd
+        - courses/fc1-intro-positron/positron-extensions/positron-extensions.qmd
         - courses/fc1-intro-positron/positron-configuration/positron-configuration.qmd
         - courses/fc1-intro-positron/positron-use/positron-use.qmd
         - courses/fc1-intro-positron/positron-projects/positron-projects.qmd

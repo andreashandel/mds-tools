@@ -3,7 +3,7 @@ title: R coding tips
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit offers tips for writing readable R code and troubleshooting package installations.
 
@@ -11,7 +11,7 @@ This unit offers tips for writing readable R code and troubleshooting package in
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 * Recognize common coding practices that improve readability.
 * Be aware of some pitfalls related to R packages.
 * Know a few R coding tips to make your code more efficient and easier to read.
@@ -21,7 +21,7 @@ This unit offers tips for writing readable R code and troubleshooting package in
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -33,7 +33,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](r-coding-tips-slides.qmd){target="_blank" rel="noopener"}
 
@@ -43,7 +43,7 @@ View the slide deck for this unit: [Slides](r-coding-tips-slides.qmd){target="_b
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](r-coding-tips-transcript.md)
 
@@ -52,11 +52,11 @@ Read the text transcript: [Text transcript](r-coding-tips-transcript.md)
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
 
-# Reading
+## Reading
 
 This is a collection of guides and tips related to getting started and using R.
 
-## General coding tips
+### General coding tips
 
 Here are a few brief suggestions for good coding practices in R (and any other language).
 
@@ -71,7 +71,7 @@ Here are a few brief suggestions for good coding practices in R (and any other l
 **Allow your code to fail.** When you write code for scientific projects, you want to make sure it does the right thing. Code that fails if 'something goes wrong' is annoying but ok. Code that keeps running and does the wrong thing is bad. For instance, if you want to compute the mean of some numbers and one of them is say a letter, it's probably a good thing if the code fails, so you can look at the bad data and decide what to do about it. What isn't good is code that silently removes the letter and computes the mean on the rest of the numbers. Unfortunately, AI, which is trained on lots of code that was written for production purposes (e.g. people typing in a letter by accident), often writes code that tries to work even if something is wrong. Be sure to review AI-generated code and tell your AI (and yourself) that it's usually better for your code to fail than to silently do the wrong thing.
 
 
-## R packages
+### R packages
 
 -   Sometimes when you install or update a package, you might get the message **`Do you want to install from sources the packages which need compilation?`** What that means is that there is an R package available that has just been updated and exists as *source* but not yet turned into what's called a *binary* format that's pre-compiled for whatever operating system you use. There is almost never a reason to get the very latest *source* version. And if you want to install from source, you might need [Rtools](https://cran.r-project.org/bin/windows/Rtools/) to do so. **Therefore, I suggest that when you get this question/message, you check `No`.**
 
@@ -79,7 +79,7 @@ Here are a few brief suggestions for good coding practices in R (and any other l
 
 -   Sometimes when you try to install a package you get the message **`package ‘PACKAGENAME’ is not available for this version of R.`** This is a bit confusing, it sounds like you need to upgrade your R version. What really happens most of the time is that you mistyped the package name, and that package just doesn't exist (for any version of R). So first make sure you are spelling the package name correctly, including all capitalization being correct. That almost always fixes things. It is rare to find an R package you want that is incompatible with your version of R, unless your R installation is several years out of date.
 
-## R coding
+### R coding
 
 **Vectorize.** In R, most things you do can be vectorized. What that means is that if you have multiple elements in an object, e.g., multiple entries in a vector, or many rows and columns in a data frame, you can use functions that process each entry at once. For instance if you use the `filter` function from `dplyr` like this: `filter(mydata, age > 50)`, the function looks at the age for **each row in the column called age** and keeps those that are larger than 50. If you wanted to do the same in another programming language, like C/C++, you would need to write code that explicitly runs through each row of `mydata` and looks at `age` for each row and decides to keep it or not. That would be multiple lines of code. There are other languages that are vectorized like R, so it's not just R. But it's an important feature of R and whenever possible, you should try to apply your operations on all elements at the same time instead of writing `for` loops. (Though sometimes, loops are easier to read and code, so don't feel like you can't ever use them again).
 
@@ -92,7 +92,7 @@ Here are a few brief suggestions for good coding practices in R (and any other l
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 In this unit, we briefly discussed a few general tips and guidelines for writing good R code.
 
@@ -100,7 +100,7 @@ In this unit, we briefly discussed a few general tips and guidelines for writing
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 * If you are completely new to functions, you might want to check out the *Functions* section in [Hands-On Programming with R](https://rstudio-education.github.io/hopr/).
 * The tidyverse has a [style guide](https://style.tidyverse.org/) which is a good one to use. But you don't have to follow it, you can have your own style.
 
@@ -109,7 +109,7 @@ In this unit, we briefly discussed a few general tips and guidelines for writing
 <!-- end unit-resources div -->
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r r-coding-tips-quiz}
 #| echo: false
@@ -122,7 +122,7 @@ exams2forms::exams2forms(file = quizzes, title = 'r-coding-tips-quiz')
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 * Find some code, either online or your own or something AI produced, and see if you can identify ways to make it more modular, DRY, or otherwise improved.
 * Find some code, and ask AI to rewrite it in multiple ways. For instance with as many functions as possible, or in a certain style (e.g. tidyverse versus base R), etc.
 

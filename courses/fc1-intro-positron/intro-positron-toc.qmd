@@ -8,8 +8,8 @@ title: A brief introduction to Positron
 
 - [Introduction to IDEs and Positron](positron-introduction/positron-introduction.qmd)
 - [Positron installation and setup](positron-install-setup/positron-install-setup.qmd)
-- [Positron extensions](positron-extensions/positron-extensions.qmd)
 - [Basic Positron features](positron-features/positron-features.qmd)
+- [Positron extensions](positron-extensions/positron-extensions.qmd)
 - [Configuring Positron](positron-configuration/positron-configuration.qmd)
 - [Basic Positron use](positron-use/positron-use.qmd)
 - [Positron projects](positron-projects/positron-projects.qmd)

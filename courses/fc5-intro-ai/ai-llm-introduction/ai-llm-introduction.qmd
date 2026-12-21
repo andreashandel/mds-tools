@@ -4,7 +4,7 @@ subtitle: ""
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit introduces artificial intelligence (AI) tools for modeling and data science projects. Examples include ChatGPT, Claude, and Gemini, which are based on large language models (LLMs).
 
@@ -12,7 +12,7 @@ This unit introduces artificial intelligence (AI) tools for modeling and data sc
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 - Be familiar with common AI tools.
 - Understand strengths, weaknesses and dangers of using AI.
@@ -22,7 +22,7 @@ This unit introduces artificial intelligence (AI) tools for modeling and data sc
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -34,7 +34,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](ai-llm-introduction-slides.qmd){target="_blank" rel="noopener"}
 
@@ -44,7 +44,7 @@ View the slide deck for this unit: [Slides](ai-llm-introduction-slides.qmd){targ
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](ai-llm-introduction-transcript.md)
 
@@ -52,16 +52,16 @@ Read the text transcript: [Text transcript](ai-llm-introduction-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
-## Introduction
+### Introduction
 
 AI tools are changing the way we do a lot of things. Here, we only discuss their use for modeling and data science (MDS) projects. For such projects, AI tools can come into play in two ways. The first way is to use these tools as part of the modeling and analysis approach. For instance one could use neural nets to analyze data or implement physics-informed neural networks for specific modeling tasks. This short course will **not** discuss these topics. We will fully focus on the second way to use AI tools, namely using LLM-based AI to help with things like coding, data analysis, and overall project work.
 
 Currently, the best tools for that are those based on large language models (LLMs). For simplicity, we are going to just call them AI tools here. The focus is on using them to help with modeling and data science projects.
 
 
-## Opportunities and risks of AI tools {#the-opportunity-and-danger-of-llm-ai}
+### Opportunities and risks of AI tools {#the-opportunity-and-danger-of-llm-ai}
 
 AI tools are still fairly new, and are evolving rapidly. It is very likely that soon, no modeling and data science project will be done without them. The important part is to figure out how to use these tools in a maximally efficient, productive and responsible manner. 
 
@@ -75,7 +75,7 @@ There are two approaches to AI use that I believe are not ideal:
 The first approach might be fast initially, but at some point it will likely fail badly if AI does something that doesn't make sense and you are not able to figure it out. The second approach is just too slow, and prevents you from learning how to use AI tools in the best way possible. In this age of AI, it is important that you use these tools from the start.
 
 
-## How you should use AI
+### How you should use AI
 
 In my opinion the best approach is to think of AI as a mix of assistant and tutor. Ask it to help with certain tasks, but then also ask it to explain why it suggests or does things a certain way, so you can learn. 
 
@@ -90,12 +90,12 @@ Note that if it feels easy, you are likely not learning. If it feels too hard an
 
 
 
-## Shortcomings and dangers of AI tools
+### Shortcomings and dangers of AI tools
 
 For all their promise, AI tools continue to have shortcomings and there are dangers. The following topics are most relevant in the context of using AI tools to help with modeling and data science.
 
 
-### Privacy and confidentiality {#privacyconfidentiality}
+#### Privacy and confidentiality {#privacyconfidentiality}
 
 When you use AI to help with data analysis, you might want to show your data to the AI and ask it to do something with it. The problem is that this could mean your data finds its way onto the servers of the company whose tool you are using. While many companies might have a version of an AI tool running that is not supposed to leak data, it's basically impossible for a regular end user to verify this.
 
@@ -106,7 +106,7 @@ Beyond the data, it is important to keep in mind that if you have the AI running
 **In general, be careful what information you let the AI access and be aware that it might end up on the server of whatever company is running the AI tool.**
 
 
-### Wrong answers
+#### Wrong answers
 
 AI has gotten very good very quickly, so obviously dumb errors have become rare. But at times, it still fails. For instance it might write code that seems to work, but some critical bit is not doing what it is supposed to do.
 
@@ -119,12 +119,12 @@ A still common occurrence is that AI produces something that is not technically 
 All of this means that in the end, you need to take responsibility. The best practices outlined above will help.
 
 
-### Reproducibility
+#### Reproducibility
 
 AI tools receive constant updates. Further, the underlying methods often have random components. This means that if you give the same instructions to an AI tool on different occasions, the results/code you get might differ. This means things might be non-reproducible. Thus, while AI tools can be useful helpers during the data analysis process, they should not be considered part of the final workflow, which instead should contain results/code (possibly generated with AI help) which can run in such a way to allow full reproducibility.
 
 
-### Ethics and etiquette of using AI
+#### Ethics and etiquette of using AI
 
 The ethics of AI being trained on data that might be owned by others is a major issue we are not discussing here. 
 
@@ -141,7 +141,7 @@ Until then, you should be as transparent and explicit about your AI use as possi
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 AI tools are very useful for MDS projects. Use the tools wisely so that you can both be productive and learn along the way. Remember, in the end you are responsible for whatever is part of your project, no matter if you or the AI produced it.
 :::
@@ -149,7 +149,7 @@ AI tools are very useful for MDS projects. Use the tools wisely so that you can 
 
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 Some very good thoughts and writings on AI can be found on Ethan Mollick's blog [One Useful Thing](https://www.oneusefulthing.org/).
 
@@ -158,7 +158,7 @@ Some very good thoughts and writings on AI can be found on Ethan Mollick's blog 
 
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r ai-llm-introduction-quiz}
 #| echo: false
@@ -172,7 +172,7 @@ exams2forms::exams2forms(file = quizzes, title = 'ai-llm-introduction-quiz')
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 
 * Try the same task in two AI tools and note differences in results.
 * Go online and look for some AI use guidelines from peer-reviewed journals or scientific societies that interest you.

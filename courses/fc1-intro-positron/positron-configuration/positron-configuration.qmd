@@ -3,14 +3,14 @@ title: Configuring Positron
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit explains how you can customize Positron.
 :::
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 Change themes, fonts, and key bindings to suit your preferences.
 
@@ -19,7 +19,7 @@ Change themes, fonts, and key bindings to suit your preferences.
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -31,7 +31,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](positron-configuration-slides.qmd){target="_blank" rel="noopener"}
 
@@ -41,7 +41,7 @@ View the slide deck for this unit: [Slides](positron-configuration-slides.qmd){t
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](positron-configuration-transcript.md)
 
@@ -49,18 +49,18 @@ Read the text transcript: [Text transcript](positron-configuration-transcript.md
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
-## Introduction
+### Introduction
 
 
 Like VS Code, Positron lets you customize the editor to suit your workflow. You can adjust almost everything. This unit covers a few common settings. 
 
 
-## Settings 
+### Settings
 
 
-Under the gear symbol in the lower left corner, you can access all of Positron's settings. These control everything from editor behavior to appearance.
+Select the gear icon in the lower-left corner, then choose **Settings**. These control everything from editor behavior to appearance.
 
 There are way too many settings to cover them all here, but you can search for specific settings using the search bar. Some of the most useful settings include:
 
@@ -70,7 +70,7 @@ There are way too many settings to cover them all here, but you can search for s
 One important fact to keep in mind: You can change settings globally (for all projects) or per project. If you want to change a setting only for the current project, make sure to select the **Workspace** tab at the top of the settings window. If you want to change it globally, select the **User** tab at the top of the settings window.
 
 
-## Themes 
+### Themes
 
 You can change the layout and look of Positron to suit your preferences. The easiest way to do so is to explore pre-made themes. If you want to have even more control, you can customize further. For most users, this is probably not worth it.
 
@@ -79,7 +79,7 @@ You can explore themes by clicking on the gear icon in the lower left corner, th
 Theme selection can help adjust things to make work as ergonomic for you as possible. It's completely your choice how you set up your colors. To be clear, the themes do not change anything about the code; they are just potentially helping you read/write code. 
 
 
-## Key bindings
+### Key bindings
 
 
 Some users prefer different keyboard shortcuts for common commands. Positron allows you to customize these key bindings to match your workflow. 
@@ -89,7 +89,7 @@ You can access key bindings by clicking the gear icon in the lower left corner, 
 <!-- For instance, in Positron, to quickly turn code into comments (by adding a `#` in front of it for R code), the default is to select the code chunk you want to comment out and then press the `Ctrl/Cmd + /` keyboard shortcut. This differs from RStudio, where it is the `Ctrl/Cmd + Shift + C` shortcut. If you prefer the RStudio shortcut, you can change it in Positron.  -->
 
 
-## More customization
+### More customization
 
 
 It should be clear from just this brief discussion that Positron is highly customizable. You can change almost anything, from the layout of the editor to how it behaves when you run code. You want to make sure to explore the settings a bit and find what works best for you, but not waste too much time trying out every possible setting. 
@@ -102,7 +102,7 @@ And again remember, Positron is based on VS Code which has been around for a whi
 <!-- end unit-reading div -->
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 You can customize Positron to fit your workflow and preferences. You can change almost anything. It is useful to slowly explore the settings and find what works best for you.
 
@@ -110,7 +110,7 @@ You can customize Positron to fit your workflow and preferences. You can change 
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 [Fun with Positron](https://www.andrewheiss.com/blog/2024/07/08/fun-with-positron/) - in this blog post, Andrew Heiss discusses some ways he likes to customize Positron.
 
@@ -120,7 +120,7 @@ You can customize Positron to fit your workflow and preferences. You can change 
 <!-- end unit-resources div -->
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r positron-configuration-quiz}
 #| echo: false
@@ -132,7 +132,7 @@ exams2forms::exams2forms(file = quizzes, title = 'positron-configuration-quiz')
 <!-- end unit-quiz div -->
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 
 * Change the font size to 16 px and enable word wrap.
 * Install a new color theme (for instance one of the many *Solarized* themes) and give it a try.

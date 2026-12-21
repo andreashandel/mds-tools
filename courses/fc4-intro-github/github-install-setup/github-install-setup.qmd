@@ -4,7 +4,7 @@ subtitle: ""
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit guides you through installing Git, creating a GitHub account, and installing GitHub Desktop.
 
@@ -12,7 +12,7 @@ This unit guides you through installing Git, creating a GitHub account, and inst
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 * Install Git on your system.
 * Set up a GitHub account.
@@ -23,7 +23,7 @@ This unit guides you through installing Git, creating a GitHub account, and inst
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -35,7 +35,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](github-install-setup-slides.qmd){target="_blank" rel="noopener"}
 
@@ -45,7 +45,7 @@ View the slide deck for this unit: [Slides](github-install-setup-slides.qmd){tar
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](github-install-setup-transcript.md)
 
@@ -53,14 +53,14 @@ Read the text transcript: [Text transcript](github-install-setup-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
-## Install Git
+### Install Git
 
 Install Git on your computer. Go to the [Git website](https://git-scm.com/) and follow the instructions. You can accept the default options during installation. It is likely that you will need administrator rights to be able to install Git. 
 
 
-## Set up GitHub
+### Set up GitHub
 
 Go to [the GitHub website](https://github.com/) and create an account. The email you use should be one you use regularly, ideally one that is your permanent email address. This will be the email address to which GitHub sends notifications. Next, choose a username and password to finish setting up your account.
 
@@ -70,13 +70,13 @@ GitHub is widely used professionally. You might use it for your career and you m
 
 Since you are doing a lot of GitHub work out in the open, it is a good idea to associate a professional image with your profile. This also makes it easier for others to recognize you when they are trying to invite you as a collaborator. You can do so by going to your profile and changing the image. You can also add further information to your profile, such as a short bio, your location, and a link to your website or blog.
 
-## GitHub Student Developer Pack {#github-developer-pack}
+### GitHub Student Developer Pack {#github-developer-pack}
 
 If you are a student, you can get a lot of nice free goodies through the [GitHub Student Developer Pack](https://education.github.com/pack). You will get GitHub Pro for free, which gives you access to the GitHub Copilot AI assistant and private repositories. Many other perks are also included. If you are eligible, I highly recommend signing up for the student developer pack.
 
 
 
-## Install GitHub Desktop
+### Install GitHub Desktop
 
 GitHub Desktop is a free graphical client made by the GitHub folks that makes it fairly easy to use Git/GitHub without the command line. [Download GitHub Desktop](https://github.com/apps/desktop) and install it. After installation, open GitHub Desktop and sign in with your GitHub account.
 
@@ -85,7 +85,7 @@ GitHub Desktop is a free graphical client made by the GitHub folks that makes it
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 You installed Git, created a GitHub account and installed and set up GitHub Desktop. 
 
@@ -94,7 +94,7 @@ You installed Git, created a GitHub account and installed and set up GitHub Desk
 
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 Software Carpentry has [a Git lesson](https://swcarpentry.github.io/git-novice/#creating-a-github-account) which among other things provides some more install/setup instructions.
 
@@ -104,7 +104,7 @@ Software Carpentry has [a Git lesson](https://swcarpentry.github.io/git-novice/#
 
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r github-install-setup-quiz}
 #| echo: false
@@ -118,7 +118,7 @@ exams2forms::exams2forms(file = quizzes, title = 'github-install-setup-quiz')
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 
 Make sure you implemented all the steps described above and have Git, a GitHub account, and GitHub Desktop set up and ready to go.
 

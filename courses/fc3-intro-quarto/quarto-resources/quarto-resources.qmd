@@ -3,7 +3,7 @@ title: Further Quarto resources
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit shows where to find Quarto documentation, examples, and community support.
 :::
@@ -11,7 +11,7 @@ This unit shows where to find Quarto documentation, examples, and community supp
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 - Know where to find detailed Quarto documentation.
 - Access community support and resources for ongoing learning.
@@ -21,7 +21,7 @@ This unit shows where to find Quarto documentation, examples, and community supp
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -33,7 +33,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](quarto-resources-slides.qmd){target="_blank" rel="noopener"}
 
@@ -43,7 +43,7 @@ View the slide deck for this unit: [Slides](quarto-resources-slides.qmd){target=
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](quarto-resources-transcript.md)
 
@@ -51,23 +51,23 @@ Read the text transcript: [Text transcript](quarto-resources-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
-## Official documentation
+### Official documentation
 
 The [Quarto website](https://quarto.org) provides tutorials, examples, and a reference for configuration options.
 
 
-## Quarto Gallery
+### Quarto Gallery
 
 For inspiration, or if you know what you want but don't know the technical term, the [Quarto Gallery](https://quarto.org/docs/gallery/) showcases a variety of documents, presentations, websites, and books created with Quarto. Each example includes source files to help you learn by example.
 
-## Community resources
+### Community resources
 
 The [Awesome Quarto](https://github.com/mcanouil/awesome-quarto) repository on GitHub is a curated list of Quarto-related resources, including tutorials, templates, and tools contributed by the community. It's a great way to discover new ways to use Quarto.
 
 
-## Community support
+### Community support
 
 Since Quarto is widely used, there is a lot of information available from the community. The [Quarto discussion section on GitHub](https://github.com/orgs/quarto-dev/discussions) is useful for all kinds of questions, including more advanced technical ones. The Quarto developers are active there.
 
@@ -75,7 +75,7 @@ Since Quarto is widely used, there is a lot of information available from the co
 <!-- end unit-reading div -->
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 This unit provided some additional pointers towards resources that will be helpful for further learning Quarto. 
 
@@ -83,7 +83,7 @@ This unit provided some additional pointers towards resources that will be helpf
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 See [Official documentation](#official-documentation) and [Community support](#community-support) above.
 
@@ -91,7 +91,7 @@ See [Official documentation](#official-documentation) and [Community support](#c
 <!-- end unit-resources div -->
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r quarto-resources-quiz}
 #| echo: false
@@ -103,7 +103,7 @@ exams2forms::exams2forms(file = quizzes, title = 'quarto-resources-quiz')
 <!-- end unit-quiz div -->
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 
 * Explore the official Quarto documentation and locate the information about customizing output formats. Bookmark or note down key sections.
 * Visit the Quarto Gallery, select a detailed example relevant to your interests, and explore it.

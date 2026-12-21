@@ -3,7 +3,7 @@ title: Quarto basics
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit introduces the parts of a Quarto document and shows how to render it to different formats.
 :::
@@ -11,7 +11,7 @@ This unit introduces the parts of a Quarto document and shows how to render it t
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 - Understand the basic anatomy of a Quarto document.
 - Create and render documents to different output formats.
@@ -22,7 +22,7 @@ This unit introduces the parts of a Quarto document and shows how to render it t
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -34,7 +34,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](quarto-basics-slides.qmd){target="_blank" rel="noopener"}
 
@@ -44,7 +44,7 @@ View the slide deck for this unit: [Slides](quarto-basics-slides.qmd){target="_b
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](quarto-basics-transcript.md)
 
@@ -52,10 +52,10 @@ Read the text transcript: [Text transcript](quarto-basics-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
 
-## Structure of a Quarto document
+### Structure of a Quarto document
 
 A Quarto document (`.qmd`) is a text file that can include the following.
 
@@ -64,7 +64,7 @@ A Quarto document (`.qmd`) is a text file that can include the following.
 - **Executable code chunks** are optional and can run code during rendering.
 
 
-### Example of a minimal Quarto document
+#### Example of a minimal Quarto document
 
 Here is a small Quarto document with text and an R code chunk.
 
@@ -96,7 +96,7 @@ When you render this Quarto document, the R code will be executed, and the resul
 As in the previous unit, start a new Quarto document in Positron and replace the content with the example above. After entering this code into the editor and saving it as `simple.qmd`, you can render it by typing `quarto render simple.qmd` into the terminal prompt or use the **Preview** button. An HTML file displaying your results will be created.
 
 
-## Markdown syntax
+### Markdown syntax
 
 Quarto uses Markdown for formatting text. Markdown is what is called a markup language that allows you to format text using simple symbols. Here are a few common examples.
 
@@ -106,7 +106,7 @@ Quarto uses Markdown for formatting text. Markdown is what is called a markup la
 - Lists using `-` or `*` for unordered lists and numbers for ordered lists
 
 
-## Code chunks
+### Code chunks
 
 You can create Quarto documents that do not contain any code. However, a nice feature of Quarto is that it allows the combination of text and code, with code being executed during rendering and results being inserted into the final document. Start an executable chunk with three backticks and a language identifier such as `{r}`. Close it with three backticks.
 
@@ -133,11 +133,11 @@ plot(x, y, type = "b", main = "Plot of y = x^2", xlab = "x", ylab = "y")
 
 
 
-## YAML front matter
+### YAML front matter
 
 The YAML front matter is a section at the very top of a Quarto document enclosed by `---` lines. It contains metadata about the document and specifies how the document should be rendered. At a minimum, you should specify a title and output format. You can add all kinds of additional information to a YAML. That information controls various aspects of the document rendering and appearance.
 
-### Output formats
+#### Output formats
 
 The starting point or input for Quarto is always one or multiple Quarto documents (`.qmd` files). From these source files, Quarto can generate output in various formats, including HTML, PDF, Word, and more.
 
@@ -151,7 +151,7 @@ Similarly, if you want to create a PDF document, you would change the YAML to `f
 <!-- end unit-reading div -->
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 This unit introduced the basics of Quarto documents, including their structure, Markdown syntax, code chunks, and YAML front matter. You learned how to create and render Quarto documents in different output formats such as HTML, Word, and PDF.
 
@@ -159,7 +159,7 @@ This unit introduced the basics of Quarto documents, including their structure, 
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 * The [Quarto Website](https://quarto.org) provides comprehensive information on Quarto features and usage.
 * The [Get Started section](https://quarto.org/docs/get-started/) of the Quarto website has a bit more information to get started, including some background.
 * For documentation on Markdown syntax, check the [Markdown Basics guide](https://quarto.org/docs/authoring/markdown-basics.html) of the Quarto website, and the references linked there.
@@ -171,7 +171,7 @@ This unit introduced the basics of Quarto documents, including their structure, 
 <!-- end unit-resources div -->
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r quarto-basics-quiz}
 #| echo: false
@@ -183,7 +183,7 @@ exams2forms::exams2forms(file = quizzes, title = 'quarto-basics-quiz')
 <!-- end unit-quiz div -->
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 * Create a Quarto document and try some of the features in the [Markdown Basics guide](https://quarto.org/docs/authoring/markdown-basics.html).
 * Switch between **Source** and **Visual** as you edit, and use **Preview** to check the rendered output.
 

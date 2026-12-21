@@ -1,22 +1,22 @@
 Question
 ========
-You have saved `notes.txt` and want to make a copy called `notes-copy.txt` in the same folder. Which command should you use?
+You saved `notes.txt` and want a copy named `notes-copy.txt` in the same folder. Which command should you use?
 
 Answerlist
 ----------
-* Close Editor
-* Save As
-* Save
-* Find
+* **Save As**
+* **Save**
+* **New File**
+* **Open File**
 
 Solution
 ========
-Use Save As to save the open document under a new name. The original saved file stays in the folder.
+**Save As** saves the open document under a new name. The original saved file stays in the folder.
 
 Answerlist
 ----------
-* False
 * True
+* False
 * False
 * False
 
@@ -24,4 +24,4 @@ Meta-information
 ================
 exname: positron-save-as
 extype: schoice
-exsolution: 0100
+exsolution: 1000

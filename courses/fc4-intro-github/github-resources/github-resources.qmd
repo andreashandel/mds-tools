@@ -4,7 +4,7 @@ subtitle: ""
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit provides a few pointers to resources for learning more about Git and GitHub.
 
@@ -12,7 +12,7 @@ This unit provides a few pointers to resources for learning more about Git and G
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 Know where to find additional Git and GitHub documentation.
 
@@ -21,7 +21,7 @@ Know where to find additional Git and GitHub documentation.
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -33,7 +33,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](github-resources-slides.qmd){target="_blank" rel="noopener"}
 
@@ -43,7 +43,7 @@ View the slide deck for this unit: [Slides](github-resources-slides.qmd){target=
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](github-resources-transcript.md)
 
@@ -51,16 +51,16 @@ Read the text transcript: [Text transcript](github-resources-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
-## Official documentation
+### Official documentation
 
 The official documentation for Git and GitHub is extensive and well maintained. 
 You can find the [GitHub Docs](https://docs.github.com/) on the GitHub website and the [Git learn section](https://git-scm.com/learn) on the Git website.
 
 
 
-## Community resources
+### Community resources
 
 The [GitHub community site](https://github.com/community) is a good place to ask questions and find answers related to GitHub.
 
@@ -72,7 +72,7 @@ There is even a game, called [Oh My Git!](https://ohmygit.org/) that is meant to
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 This unit listed a few additional resources. These days, AI tools are also often very helpful in answering questions about Git and GitHub. 
 
@@ -81,7 +81,7 @@ This unit listed a few additional resources. These days, AI tools are also often
 
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 See [Official documentation](#official-documentation) and [Community resources](#community-resources).
 
@@ -91,7 +91,7 @@ See [Official documentation](#official-documentation) and [Community resources](
 
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r github-resources-quiz}
 #| echo: false
@@ -105,7 +105,7 @@ exams2forms::exams2forms(file = quizzes, title = 'github-resources-quiz')
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 * Ask your favorite AI tool to explain some Git/GitHub concept that you find confusing. As you learn about it, ask for examples, further explanations, etc. You can also ask it to give you pointers to additional resources for that specific topic.
 * Repeat for a different topic and/or a different AI tool.
 

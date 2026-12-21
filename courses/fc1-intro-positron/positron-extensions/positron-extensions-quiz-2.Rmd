@@ -1,17 +1,17 @@
 Question
 ========
-How can you adjust settings for a specific extension, such as changing Quarto’s preview type?
+Where can you find an installed extension’s settings, such as Quarto’s preview type?
 
 Answerlist
 ----------
-* Reinstall Positron with different defaults
-* Modify the extension’s source code manually
-* Extension settings cannot be changed once installed
-* Open the extension, click the gear icon, and choose Settings
+* Open the **Viewer** and change the layout preset
+* Open **Keyboard Shortcuts** and search for Quarto
+* Open **Explorer** and change the file’s language mode
+* Open the extension in **Extensions**, choose its gear icon, and select **Settings**
 
 Solution
 ========
-Select the extension, use the gear menu, and open Settings to configure its options (e.g., Quarto preview type).
+The gear menu for the extension provides access to its settings.
 
 Answerlist
 ----------

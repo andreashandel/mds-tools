@@ -1,17 +1,17 @@
 Question
 ========
-What is a recommended way to start a new Positron project that will use Git/GitHub?
+You have already created a repository on GitHub and want a local copy that stays connected to it. Which option should you use?
 
 Answerlist
 ----------
-* Create the repo on GitHub, then use `New Folder from Git` in Positron to clone it
-* Write code directly in the Downloads folder with no version control
-* Only use the Julia REPL without saving any files
-* Copy random files into a temporary folder every time you work
+* **New Folder from Git**
+* **File → Open Folder** on an empty local folder
+* **New Folder from Template**
+* **File → Open File** on a downloaded source file
 
 Solution
 ========
-Cloning a freshly created GitHub repo into Positron sets up a clean project folder that is ready for version control.
+**New Folder from Git** clones the existing remote repository and opens the local copy. **Open Folder** opens a folder that is already on your computer.
 
 Answerlist
 ----------

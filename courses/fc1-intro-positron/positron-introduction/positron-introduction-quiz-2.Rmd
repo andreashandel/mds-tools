@@ -1,27 +1,27 @@
 Question
 ========
-Why do we currently recommend Positron as an IDE?
+Why is Positron a good fit for the workflow used in this course?
 
 Answerlist
 ----------
-* It integrates well with tools such as R, Quarto and Git/GitHub
-* It is the only IDE that exists
-* It requires no installation
-* It doesn't require you to write R code
+* It serves as the remote host for Git repositories
+* It combines spreadsheets and presentations in the same document editor
+* It replaces the separate R interpreter used to run scripts
+* It integrates well with tools such as R, Quarto, and Git
 
 Solution
 ========
-Positron provides strong support for other useful tools.
+Positron integrates with the tools you’ll use for writing, running, documenting, and tracking your work.
 
 Answerlist
 ----------
+* False
+* False
+* False
 * True
-* False
-* False
-* False
 
 Meta-information
 ================
 exname: Why Positron
 extype: schoice
-exsolution: 1000
+exsolution: 0001

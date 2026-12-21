@@ -1,17 +1,17 @@
 Question
 ========
-What is the quickest built-in way to browse and switch Positron color themes?
+Which menu path lets you browse and switch Positron color themes?
 
 Answerlist
 ----------
-* Click the gear icon, then **Themes → Color Theme**
-* Install a third-party theme manager extension
-* Edit the settings JSON file by hand
-* Themes cannot be changed in Positron
+* Gear icon → **Themes → Color Theme**
+* Gear icon → **Themes → File Icon Theme**
+* Gear icon → **Keyboard Shortcuts**
+* **View → Appearance**
 
 Solution
 ========
-Themes are available directly from the gear menu via **Themes → Color Theme**.
+**Color Theme** changes the colors of the editor and workbench. A file icon theme changes the icons used for files.
 
 Answerlist
 ----------

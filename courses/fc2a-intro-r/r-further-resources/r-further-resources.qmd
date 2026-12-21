@@ -3,7 +3,7 @@ title: Further R resources
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit points you to resources for learning and practicing R.
 
@@ -11,7 +11,7 @@ This unit points you to resources for learning and practicing R.
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 Find resources for learning and practicing R independently.
 
@@ -20,7 +20,7 @@ Find resources for learning and practicing R independently.
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -32,7 +32,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](r-further-resources-slides.qmd){target="_blank" rel="noopener"}
 
@@ -42,7 +42,7 @@ View the slide deck for this unit: [Slides](r-further-resources-slides.qmd){targ
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](r-further-resources-transcript.md)
 
@@ -50,17 +50,17 @@ Read the text transcript: [Text transcript](r-further-resources-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
 
-## AI help
+### AI help
 
 One of the tasks at which AI has become very good is writing code. While this can be a danger if you allow it to write code for you that you don't understand, it can also be a great tool to learn coding. For instance you can ask AI tools to help you write code snippets for specific tasks, and request that they thoroughly document and explain the code they write. You can also give it code that doesn't work or that you don't understand and ask it to explain it to you. 
 
 The most challenging part about using AI tools for coding is learning how to ask the right question, and being able to assess what the AI returns. To be able to do those tasks well, you still need to understand certain coding concepts and be able to read and evaluate code, even if you are likely going to use AI to help you with a lot of the coding tasks.
 
 
-## Selected learning resources
+### Selected learning resources
 
 
 -   The [Posit Recipes](https://posit.cloud/learn/recipes) collection of tutorials covers many coding topics that are relevant for modeling and data science tasks.
@@ -94,7 +94,7 @@ The most challenging part about using AI tools for coding is learning how to ask
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 This unit provided a few pointers to resources that can help you learn R further. Tons of other good material exists. Look around, explore and stick with the ones you like best.
 
@@ -102,7 +102,7 @@ This unit provided a few pointers to resources that can help you learn R further
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 See [Selected learning resources](#selected-learning-resources) for tutorials, books, and quick references.
 
@@ -110,7 +110,7 @@ See [Selected learning resources](#selected-learning-resources) for tutorials, b
 <!-- end unit-resources div -->
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r r-further-resources-quiz}
 #| echo: false
@@ -123,7 +123,7 @@ exams2forms::exams2forms(file = quizzes, title = 'r-further-resources-quiz')
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 * Spend at least 30 minutes exploring some of the resources mentioned in this unit.
 * Go online and find another R resource that looks interesting to you, then explore it.
 * Ask an AI tool to write and/or explain a piece of R code to you.

@@ -3,7 +3,7 @@ title: Positron extensions
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit explains what Positron extensions are and how to install and use them.
 
@@ -11,7 +11,7 @@ This unit explains what Positron extensions are and how to install and use them.
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 * Be familiar with Positron extensions.
 * Know how to install and use extensions.
 :::
@@ -20,7 +20,7 @@ This unit explains what Positron extensions are and how to install and use them.
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -32,7 +32,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](positron-extensions-slides.qmd){target="_blank" rel="noopener"}
 
@@ -42,7 +42,7 @@ View the slide deck for this unit: [Slides](positron-extensions-slides.qmd){targ
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](positron-extensions-transcript.md)
 
@@ -50,18 +50,18 @@ Read the text transcript: [Text transcript](positron-extensions-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
-## Introduction
+### Introduction
 
 
 In many programming languages, a lot of extra functionality comes from libraries or packages. In editors like Positron (and VS Code and others), the equivalent of packages are _extensions_ (another term sometimes used is _plugins_). 
 
 
-## Managing extensions
+### Managing extensions
 
 
-Positron comes with a number of extensions already installed. To see and manage them, open the Extensions view by clicking the **Extensions** icon on the left sidebar in Positron (it looks like 4 squares, with the top right being tilted). You'll then see a list of extensions.
+Positron comes with a number of extensions already installed. Choose **Extensions** in the **Activity Bar** you used in *Basic Positron features*. Its icon looks like four squares, with the upper-right square tilted. The **Extensions** view lists the installed extensions.
 
 By default, you see a list of installed extensions. If you just installed Positron, some extensions might need updating. Go ahead and update them. Some might need a restart of the extension (occasionally, you might have to fully restart Positron).
 
@@ -72,28 +72,28 @@ Enabling or disabling extensions can be helpful for specific situations. For ins
 Finally, if you decide you don't like an extension at all, just click on it to completely uninstall it.
 
 
-## Getting extensions
+### Getting extensions
 
 
 You can install more extensions to get extra functionality. Getting extensions is easy. Let's practice and install an additional extension. First, choose **File → Open File** and open a CSV file on your computer. If you don't have one readily available, ask your favorite AI to make you one, e.g. with a prompt like _"Generate a small, realistic dataset with 10 variables and 20 observations. Return the result as a downloadable CSV file."_
 
 The file should open in the main window, and you should see a nicely formatted data frame. This formatting is courtesy of Positron, one of the many nice features of this IDE. But let's say we don't want to have it pre-formatted by Positron. Select **Open as Plain Text File** in the action bar. This opens the CSV file as plain text. You’ll see entries separated by commas. That's ok, but a bit hard to read. So let's improve this with an extension.
 
-Open the Extensions view, search for **Rainbow CSV**, and click **Install** (trust the publisher). Now go back to your open CSV file. You should now see each column in a different color, courtesy of this new extension. This makes CSV files easier to read.
+Open the **Extensions** view, search for **Rainbow CSV**, and click **Install** (trust the publisher). Now go back to your open CSV file. You should now see each column in a different color, courtesy of this new extension. This makes CSV files easier to read.
 
 This was a very basic extension. Given that Positron already nicely formats CSV files, you might not need the extension. But there are several you might want in the future, based on your specific needs. 
 
 Recall that Positron is based on VS Code. To learn a bit more about Positron extensions, and how they do and don't differ from VS Code extensions, check out the [Positron extensions page](https://positron.posit.co/extensions.html) on the Positron documentation website.
 
 
-## Configuring extensions
+### Configuring extensions
 
 
 Many extensions have their own settings that allow you to adjust their behavior. Simply click on the extension you want to customize, then in the title area of the extension, next to **Auto Update**, click on the gear icon and go to **Settings**. For instance if you do that for the Quarto extension that comes pre-installed with Positron, you see a long list of settings you can change. There is for instance **Quarto → Render → Preview Type**. It is set to **Internal** by default, meaning Quarto documents are shown inside Positron. If you want to show them in the browser (we personally prefer that), you can change the setting to **External**. *A brief introduction to Quarto* explains rendering and previewing in more detail.
 
 
 
-## Using extensions
+### Using extensions
 
 
 Like packages/libraries in R or Python or Julia, extensions can be of varying quality. In general, any additional extension makes Positron load slower and break more easily. We therefore recommend that you choose extensions cautiously. Start with those that are widely used and well supported. Add additional ones only if you really need them. You can always install them, try them, and then if they are not useful, uninstall them again.
@@ -103,13 +103,13 @@ Like packages/libraries in R or Python or Julia, extensions can be of varying qu
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 Extensions are a way to add extra functionality to Positron. They are easy to install, use and configure. Find the extensions that support your workflow.
 :::
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 [Positron extension development guide](https://positron.posit.co/extension-development.html) - this is advanced and it's likely you'll never need or want to develop your own extension, but it's good to know that you could.
 
@@ -117,7 +117,7 @@ Extensions are a way to add extra functionality to Positron. They are easy to in
 <!-- end unit-resources div -->
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r positron-extensions-quiz}
 #| echo: false
@@ -130,9 +130,9 @@ exams2forms::exams2forms(file = quizzes, title = 'positron-extensions-quiz')
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 
-Find another extension you are interested in, either by searching online or inside the extension manager. Install it and try it out. If you don't like it, uninstall it again.
+Find another extension you are interested in, either by searching online or in the **Extensions** view. Install it and try it out. If you don't like it, uninstall it again.
 
 :::
 <!-- end unit-exercise div -->

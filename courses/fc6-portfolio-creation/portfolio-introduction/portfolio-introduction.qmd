@@ -3,14 +3,14 @@ title: Introduction to online portfolios
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 In this unit, we discuss what an online portfolio is and why having one is a good idea.
 
 :::
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 * Know what an online portfolio is.
 * Know why it's good to have an online portfolio.
 
@@ -19,7 +19,7 @@ In this unit, we discuss what an online portfolio is and why having one is a goo
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -31,7 +31,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](portfolio-introduction-slides.qmd){target="_blank" rel="noopener"}
 
@@ -41,7 +41,7 @@ View the slide deck for this unit: [Slides](portfolio-introduction-slides.qmd){t
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](portfolio-introduction-transcript.md)
 
@@ -49,15 +49,15 @@ Read the text transcript: [Text transcript](portfolio-introduction-transcript.md
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
-## Introduction
+### Introduction
 
 In our context, a portfolio is an organized collection of work that showcases skills and experience. Since the work is generally code, text and other digital content, you can easily place your portfolio online.
 
 
 
-## Why have a portfolio
+### Why have a portfolio
 
 It is useful to showcase your skills for several reasons.
 
@@ -68,7 +68,7 @@ Even if you are not looking for a new job, having your work and skills out there
 A more altruistic reason is that if you have knowledge in a certain area, sharing it publicly can potentially help others learn from you. Just think of the many times you looked for and found some useful information online. You can be the provider of such information too!
 
 
-## How to make a portfolio
+### How to make a portfolio
 
 An online portfolio is basically a website. This could be a stand-alone page, or it could be part of your main site (if you have a personal website). Any tool that allows you to make online content and place it on a server can work. There are many free tools. WordPress is a very common platform. 
 
@@ -79,14 +79,14 @@ We like using Quarto and Git/GitHub. In the following unit, we will show you how
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 In this unit, we covered the basics of a portfolio, what it is and why you should have one.
 ::: 
 <!-- end unit-summary div -->
 
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 * [The Tufts University Career Center on Portfolios](https://careers.tufts.edu/resources/what-is-an-online-portfolio/) has a few more thoughts on why having a portfolio is a good idea and some tips to consider.
 
@@ -98,7 +98,7 @@ In this unit, we covered the basics of a portfolio, what it is and why you shoul
 
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r portfolio-introduction-quiz}
 #| echo: false
@@ -112,7 +112,7 @@ exams2forms::exams2forms(file = quizzes, title = 'portfolio-introduction-quiz')
 
 ::: {.unit-exercise}
 
-# Practice
+## Practice
 * Look around online to find a few personal webpages that showcase products a person created.
 * For a very nice example - just don't get intimidated by it 😁 - check out [Andrew Heiss](https://www.andrewheiss.com/).
 

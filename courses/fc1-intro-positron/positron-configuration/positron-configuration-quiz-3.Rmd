@@ -1,27 +1,27 @@
 Question
 ========
-If you want the RStudio-style shortcut for toggling comments, how can you change it in Positron?
+You want to change the shortcut for toggling a line comment. Where can you edit the binding?
 
 Answerlist
 ----------
-* Open Keyboard Shortcuts from the gear menu and edit the binding for the toggle comment command
-* Change your system keyboard layout
-* Modify the R script manually before running it
-* Install RStudio alongside Positron
+* In **Settings**, change **Editor Word Wrap**
+* In **Themes**, choose a different **Color Theme**
+* In **Extensions**, open an extension’s settings
+* In **Keyboard Shortcuts**, search for **Toggle Line Comment** and edit its binding
 
 Solution
 ========
-Use the Keyboard Shortcuts panel (gear icon) to edit the toggle comment shortcut to your preferred keys.
+**Keyboard Shortcuts** lets you find a command and change the keys assigned to it.
 
 Answerlist
 ----------
+* False
+* False
+* False
 * True
-* False
-* False
-* False
 
 Meta-information
 ================
 exname: positron-keybindings
 extype: schoice
-exsolution: 1000
+exsolution: 0001

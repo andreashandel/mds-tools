@@ -3,7 +3,7 @@ title: More Quarto
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit introduces presentations, websites, and other projects you can create with Quarto.
 :::
@@ -11,7 +11,7 @@ This unit introduces presentations, websites, and other projects you can create 
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 - Be familiar with Quarto use for presentations.
 - Be aware that one can create websites with Quarto.
@@ -21,7 +21,7 @@ This unit introduces presentations, websites, and other projects you can create 
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -33,7 +33,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](quarto-beyond-basics-slides.qmd){target="_blank" rel="noopener"}
 
@@ -43,7 +43,7 @@ View the slide deck for this unit: [Slides](quarto-beyond-basics-slides.qmd){tar
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](quarto-beyond-basics-transcript.md)
 
@@ -51,10 +51,10 @@ Read the text transcript: [Text transcript](quarto-beyond-basics-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
 
-## Quarto for presentations
+### Quarto for presentations
 
 Quarto can also be used to create presentations. Quarto supports multiple presentation formats, including HTML-based presentations using frameworks like Reveal.js, PowerPoint output, and Beamer for PDF presentations. In general, unless you need a specific format, we recommend using `revealjs`.
 
@@ -74,14 +74,14 @@ You can then add content to the slides in basically the same way as you do for o
 
 
 
-## Quarto for websites
+### Quarto for websites
 
 Quarto can also be used to create entire websites (such as the one you are currently on). A Quarto website is a collection of Quarto documents organized into a coherent structure, with navigation and theming options.
 
 To create a Quarto website, you typically start by creating a new Quarto project and specifying the website format in the project configuration file (`_quarto.yml`). You can then add individual Quarto documents for each page of your website.
 
 
-## Other Quarto products
+### Other Quarto products
 
 In addition to documents, presentations, and websites, Quarto also supports other products such as dashboards, books, and manuscripts. These products are built on the same principles as documents and websites but come with additional features tailored to their specific use cases.
 
@@ -92,7 +92,7 @@ In addition to documents, presentations, and websites, Quarto also supports othe
 <!-- end unit-reading div -->
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 In this unit, you learned about some additional features and use cases of Quarto, including creating presentations and websites. Quarto's versatility makes it a powerful tool for various types of scientific and technical communication.
 
@@ -100,7 +100,7 @@ In this unit, you learned about some additional features and use cases of Quarto
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 * [Quarto presentations](https://quarto.org/docs/presentations/)
 * [Quarto websites](https://quarto.org/docs/websites/)
 * [Quarto Guide](https://quarto.org/docs/guide/)
@@ -111,7 +111,7 @@ In this unit, you learned about some additional features and use cases of Quarto
 <!-- end unit-resources div -->
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r quarto-beyond-basics-quiz}
 #| echo: false
@@ -123,7 +123,7 @@ exams2forms::exams2forms(file = quizzes, title = 'quarto-beyond-basics-quiz')
 <!-- end unit-quiz div -->
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 * Create a simple presentation using Quarto. Experiment with different slide layouts, themes, and transitions. For instructions, see the [presentation section on the Quarto website](https://quarto.org/docs/presentations/).
 * Follow [these instructions on the Quarto website](https://quarto.org/docs/books/) to create a simple book project using Quarto. Add multiple chapters and customize the book's appearance.
 

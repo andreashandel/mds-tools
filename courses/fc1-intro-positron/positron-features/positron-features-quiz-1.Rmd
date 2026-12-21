@@ -4,24 +4,24 @@ You create a plot with R, want to browse a data frame, and preview a Quarto HTML
 
 Answerlist
 ----------
-* Session → Plots, Data Explorer, Viewer
-* Viewer, Data Explorer, Session → Plots
-* Session → Plots, Viewer, Data Explorer
-* Data Explorer, Session → Plots, Viewer
+* **Viewer**, **Data Explorer**, **Session → Plots**
+* **Session → Plots**, **Viewer**, **Data Explorer**
+* **Data Explorer**, **Session → Plots**, **Viewer**
+* **Session → Plots**, **Data Explorer**, **Viewer**
 
 Solution
 ========
-Session → Plots shows the plot from your R session. Data Explorer lets you browse the data frame. Viewer displays the internal Quarto HTML preview.
+**Session → Plots** shows plots from your R session. **Data Explorer** displays the data frame. The **Viewer** displays the internal Quarto HTML preview.
 
 Answerlist
 ----------
+* False
+* False
+* False
 * True
-* False
-* False
-* False
 
 Meta-information
 ================
 exname: positron-viewer-pane
 extype: schoice
-exsolution: 1000
+exsolution: 0001

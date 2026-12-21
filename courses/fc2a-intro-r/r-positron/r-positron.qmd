@@ -3,7 +3,7 @@ title: Using R through Positron
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit shows how to write, run, and debug R code in Positron.
 
@@ -11,7 +11,7 @@ This unit shows how to write, run, and debug R code in Positron.
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 * Know how to run R code from within Positron.
 * Be familiar with Positron features that help with R coding.
 
@@ -20,7 +20,7 @@ This unit shows how to write, run, and debug R code in Positron.
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -32,7 +32,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](r-positron-slides.qmd){target="_blank" rel="noopener"}
 
@@ -42,7 +42,7 @@ View the slide deck for this unit: [Slides](r-positron-slides.qmd){target="_blan
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](r-positron-transcript.md)
 
@@ -50,14 +50,14 @@ Read the text transcript: [Text transcript](r-positron-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
-## Positron and projects
+### Positron and projects
 
 Open your project folder as a workspace in Positron. For a refresher, see the Positron projects unit in *A brief introduction to Positron*.
 
 
-## Writing R code in Positron
+### Writing R code in Positron
 
 Positron is meant for working with code. It is especially designed to work well with R and Python, but other languages are also supported, many through extensions. Let's explore a small example with R. 
 
@@ -77,7 +77,7 @@ plot(x, y)      # Plot y versus x
 Note that you should always add a lot of explanation as comments (any text after a `#` sign in R) to your code. R skips comments when it runs the code. Comments help readers, including your future self, understand what the code does.
 
 
-## Running R code in Positron
+### Running R code in Positron
 
 R gives you two main options for running code. One is interactively, line by line. That is useful for quick testing and exploring. The other option is to fully run scripts. This is the preferred way for any real project and coding work. It is good to get used to this way of executing code right away. The next step before running the small R script you just created is to save it. Choose **File → Save As** and save it in your workspace with a `.R` extension, for example `test-script.R`.
 
@@ -94,7 +94,7 @@ It is generally not advised to run code manually/interactively, or save plots th
 That said, for exploring and testing, these iterative and manual steps are often needed and useful, and having all these features in one location makes some of these coding, modeling and data science tasks much more efficient.
 
 
-## Debugging R code in Positron
+### Debugging R code in Positron
 
 As you just saw, if something went wrong running the script, you would see an error message in that console. Positron is trying to help you avoid bugs. Let's look at a few features. Replace one of the round parentheses `(` with a square bracket `[`. As you do so, you should see the **Problems** tab go from _No problems detected_ to a statement about what is wrong. Sometimes these statements are more informative, sometimes less. But it does tell you where in your code something looks off, so you can inspect and fix. You will also notice that the syntax highlighting of the code changed to show where the mistake is.
 
@@ -103,12 +103,12 @@ Let's for now ignore the warning. Save the file again and try to run it. You can
 If you haven't done so yet, fix the error and run the script again to make sure it works.
 
 
-## Code formatting
+### Code formatting
 
 Positron gives you syntax highlighting, which is very useful for reading and writing code. For instance it makes it much easier to ensure that for every open `(` or `{` you have a matching `)` or `}`. Another nice feature of Positron is that it comes pre-configured with the Air formatter which automatically formats code in a way that makes it easier to read. In general, whenever you save your file, it will reformat whatever you wrote to make it follow a certain structure. If you are an advanced coder and/or have your own style, maybe you don't want this extra help. But it's very useful for novice coders, it really makes code easier to read.
 
 
-## More features
+### More features
 
 There are a lot more features built into Positron that make working with R easier. If you are an RStudio user, you might likely find most - but not all - of the features you are used to. Positron is still fairly new, so not all features are there yet. 
 
@@ -122,7 +122,7 @@ There are a lot more features built into Positron that make working with R easie
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 We discussed how to use R from within Positron. We will pretty much always use R that way.
 
@@ -130,7 +130,7 @@ We discussed how to use R from within Positron. We will pretty much always use R
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 The Positron website has a brief [R in Positron Tutorial](https://positron.posit.co/guide-r.html).
 
@@ -139,7 +139,7 @@ The Positron website has a brief [R in Positron Tutorial](https://positron.posit
 <!-- end unit-resources div -->
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r r-positron-quiz}
 #| echo: false
@@ -152,7 +152,7 @@ exams2forms::exams2forms(file = quizzes, title = 'r-positron-quiz')
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 * Create a short script in Positron, save it, and run it with **Source R File**, then rerun it from the Console with `source("your-script.R")` to compare.
 * Intentionally introduce an error in your script, watch how the **Problems** tab and syntax highlighting change, then fix it.
 

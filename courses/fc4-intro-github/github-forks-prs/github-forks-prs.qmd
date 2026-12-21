@@ -4,7 +4,7 @@ subtitle: ""
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 The workflow we covered so far generally suffices for basic solo work. But if you want to collaborate with others, or want to do more complex projects, GitHub offers additional features. Three important ones are branches, forks, and pull requests.
 
@@ -13,7 +13,7 @@ The workflow we covered so far generally suffices for basic solo work. But if yo
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 * Know ways to collaborate with others on GitHub.
 * Know what branches are and when to use them.
@@ -25,7 +25,7 @@ The workflow we covered so far generally suffices for basic solo work. But if yo
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -37,7 +37,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](github-forks-prs-slides.qmd){target="_blank" rel="noopener"}
 
@@ -47,7 +47,7 @@ View the slide deck for this unit: [Slides](github-forks-prs-slides.qmd){target=
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](github-forks-prs-transcript.md)
 
@@ -55,9 +55,9 @@ Read the text transcript: [Text transcript](github-forks-prs-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
-## Collaborators
+### Collaborators
 
 GitHub is great for collaboration. There are two main ways to collaborate on GitHub: as *collaborators* on the same repository, or via *forks* and *pull requests*. 
 
@@ -66,7 +66,7 @@ To add collaborators to your repository, go to the repository on GitHub, click o
 A potential problem with this approach is that multiple people might work on the same files at the same time, leading to *merge conflicts* when changes are pushed. To avoid this, collaborators often create separate *branches* for their work.
 
 
-## Branches
+### Branches
 
 Each repository can have multiple branches (think of it as alternative versions of all files, allowing different people to work on different aspects of a project with minimal interference). 
 
@@ -77,12 +77,12 @@ As you work on your repository, make commits and push/pull, you are creating a l
 Branches are useful for projects with collaborators. Different individuals can work on different parts, and once things work, they can contribute their changes back to the main branch. 
 
 
-## Forks
+### Forks
 
 To be able to use branches, you need to be an owner or member of a repository. In contrast, you can fork any public repository. A fork is a personal copy of someone else's repository. While you can only contribute directly to a repository to which you have been added as a collaborator, you can fork any public repository and make changes to your copy of the repository (your fork) without needing permission from the original owner and without affecting the original repository. Forks are commonly used when you want to contribute to a project that you do not have write access to.
 
 
-## Making a fork 
+### Making a fork
 
 Go to the GitHub page of the repository you want to fork, and click on the **Fork** button at the top right. This creates a copy of the repository under your GitHub account. This is now your repository _forever_. You can clone it to your computer, make changes, and push them to your fork without affecting the original repository.
 
@@ -90,7 +90,7 @@ If you plan on working on the fork and later contributing to the original reposi
 
 
 
-## Open a pull request (PR)
+### Open a pull request (PR)
 
 Assume that you forked a repository because you wanted to contribute some improvements. You cloned your fork to your computer, made some changes, committed them, and pushed to your fork on GitHub.
 
@@ -105,7 +105,7 @@ Hopefully, you'll see a green check-mark that says *able to merge*. If the owner
 In either case (merge conflict or not), you can click the green button and **Create a pull request**. This should send a notification to the owner of the repository that a pull request was created.
 
 
-## Merge a pull request
+### Merge a pull request
 
 Once you receive the pull request notification, go to the GitHub site for your repository. Click on *Pull requests*, then click on the request. Take a look. On the first page, it shows you their message and if there are conflicts with your version of the repository. Hopefully, you didn't change things around while they did, so there shouldn't be any conflicts. Click on the *Files changed* button, which will show you an overview of the code they changed. Removals are red, and additions are green.
 
@@ -119,7 +119,7 @@ Once you finished the merging of their updates into your repository online, make
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 We discussed branches, forks, and pull requests. As you continue your GitHub journey, you will likely start using all of them occasionally.
 
@@ -128,7 +128,7 @@ We discussed branches, forks, and pull requests. As you continue your GitHub jou
 
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 * [The Repositories section of the GitHub Docs](https://docs.github.com/en/repositories) provides more information on branches.
 * [The Pull Request section of the GitHub Docs](https://docs.github.com/en/pull-requests) provides more information on forks and pull requests.
@@ -140,7 +140,7 @@ We discussed branches, forks, and pull requests. As you continue your GitHub jou
 
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r github-forks-prs-quiz}
 #| echo: false
@@ -154,7 +154,7 @@ exams2forms::exams2forms(file = quizzes, title = 'github-forks-prs-quiz')
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 
 Fork the [repository of the website you are currently on](https://github.com/andreashandel/mds-tools). Clone it and make a change, for instance fix a typo or make any other improvement you can think of. Push the change and initiate a pull request.
 

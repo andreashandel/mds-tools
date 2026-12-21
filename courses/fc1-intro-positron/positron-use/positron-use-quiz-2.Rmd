@@ -1,27 +1,27 @@
 Question
 ========
-You edit a line and see a dot on the editor tab. What does the dot indicate?
+You edit a saved file and see a dot on its **Editor** tab. What does the dot indicate?
 
 Answerlist
 ----------
-* The file contains a search match
-* The file has been renamed
-* The file has been saved to disk
+* The file contains a match from **Find**
 * The open file has unsaved edits
+* The file is open in another editor tab
+* The file has a different language mode from the other open files
 
 Solution
 ========
-The dot indicates that the open file has changes that have yet to be saved to disk.
+The dot marks changes that have yet to be saved. If **Auto Save** is enabled, the dot may only appear briefly.
 
 Answerlist
 ----------
 * False
-* False
-* False
 * True
+* False
+* False
 
 Meta-information
 ================
 exname: positron-unsaved-edit
 extype: schoice
-exsolution: 0001
+exsolution: 0100

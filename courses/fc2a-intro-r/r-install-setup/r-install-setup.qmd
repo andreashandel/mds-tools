@@ -3,7 +3,7 @@ title: R installation and setup
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit covers the installation and setup of R.
 
@@ -11,7 +11,7 @@ This unit covers the installation and setup of R.
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 * Download and install the appropriate R version for your platform.
 * Get R running on your machine.
 
@@ -20,7 +20,7 @@ This unit covers the installation and setup of R.
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -32,7 +32,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](r-install-setup-slides.qmd){target="_blank" rel="noopener"}
 
@@ -42,7 +42,7 @@ View the slide deck for this unit: [Slides](r-install-setup-slides.qmd){target="
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](r-install-setup-transcript.md)
 
@@ -50,9 +50,9 @@ Read the text transcript: [Text transcript](r-install-setup-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
-## Installation
+### Installation
 
 Download R for free from the [R website](https://www.r-project.org/). Choose the installer that matches your operating system and processor. It should be possible for you to install it without having admin rights. However, your mileage might vary and it is possible that you might need administrator rights after all to install it.
 
@@ -63,11 +63,11 @@ While Positron comes with R included, it's still a good idea to install a separa
 :::
 
 
-## Setup
+### Setup
 
 Once R is installed, you can open it. The graphical interface you see will look pretty outdated. That's fine. In this course, you'll use R through an IDE such as Positron.
 
-## Quick spin
+### Quick spin
 
 To check that R is running, type `2 + 2` at the `>` prompt in the Console and press Enter. You should see `[1] 4`.
 
@@ -76,14 +76,14 @@ Most of the power of R comes from add-ons called packages, which we'll cover sho
 R should be working and ready to use. You can close it.
 
 
-## Updating R
+### Updating R
 
 R is pretty stable and not much changes between versions. As long as you have one of the more recent versions installed, you should be good. If you want to upgrade, just install the new version. It will not override the old one, so if you want to get rid of that one, you need to uninstall it yourself. 
 
 Note that when you update to a new version of R, you might also need to reinstall R packages (discussed in the R Packages unit).
 
 
-## Installing Rtools {#rtools-install}
+### Installing Rtools {#rtools-install}
 
 If you just plan to use R and R packages as they are, you are all set and don't need Rtools. However, if you
 plan on compiling packages from source on Windows, you will [need to install Rtools](https://cran.r-project.org/bin/windows/Rtools/). Follow the instructions for the version that matches your R installation.
@@ -93,7 +93,7 @@ plan on compiling packages from source on Windows, you will [need to install Rto
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 We discussed how to install R and how to keep it updated. You should now be ready to use it.
 
@@ -101,7 +101,7 @@ We discussed how to install R and how to keep it updated. You should now be read
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 See the [Further Resources section of Introduction to R](../r-introduction/r-introduction.qmd#further-resources).
 There is lots of information available online, including install/setup. If you have any issues, just ask Google or your favorite AI for help.
@@ -111,7 +111,7 @@ There is lots of information available online, including install/setup. If you h
 <!-- end unit-resources div -->
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r r-install-quiz}
 #| echo: false
@@ -124,7 +124,7 @@ exams2forms::exams2forms(file = quizzes, title = 'r-install-setup-quiz')
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 
 * Open R and run `sessionInfo()` to check your installation details.
 * Install a small package, load it, and run an example from its help page. For instance, you can use `palmerpenguins`.

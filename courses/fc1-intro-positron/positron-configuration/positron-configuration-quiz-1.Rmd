@@ -1,17 +1,17 @@
 Question
 ========
-How do you set a Positron setting so it applies only to the current project instead of globally?
+You want word wrap in one project only. Where should you change the setting?
 
 Answerlist
 ----------
-* Edit the setting only after restarting Positron
-* Install an extension to override global defaults
-* Open Settings and use the Workspace tab before changing the option
-* Use the User tab to make it project specific
+* On the **User** tab in **Settings**
+* In **Keyboard Shortcuts**
+* On the **Workspace** tab in **Settings**
+* In the **Themes** menu
 
 Solution
 ========
-Select the Workspace tab at the top of the Settings panel; changes there apply only to the current project.
+The **Workspace** tab applies settings to the open workspace. The **User** tab changes your defaults across workspaces.
 
 Answerlist
 ----------

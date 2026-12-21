@@ -1,17 +1,17 @@
 Question
 ========
-How does Positron typically handle updates after it has been installed?
+How does Positron normally let you know about new releases?
 
 Answerlist
 ----------
-* You must manually download and reinstall Positron for every update
-* It automatically checks for updates on startup and offers to install them
-* Updates can only be installed through your operating system’s app store
-* Positron cannot be updated; you must wait for the next major release
+* It checks only after you update an extension
+* It checks for updates automatically by default
+* It checks only when you open the download page
+* It relies on the current R or Python interpreter to check for updates
 
 Solution
 ========
-Positron checks for updates each time it starts and prompts you to update if a new version is available.
+Automatic checking is enabled by default. The update process can vary by platform and how you installed Positron.
 
 Answerlist
 ----------

@@ -3,7 +3,7 @@ title: Quarto overview
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 Quarto is an open-source publishing system for creating reproducible documents, presentations, and websites.
 
@@ -12,7 +12,7 @@ Quarto is an open-source publishing system for creating reproducible documents, 
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 - Understand what Quarto is and why it is useful.
 - Recognize the basic structure of a Quarto document.
@@ -23,7 +23,7 @@ Quarto is an open-source publishing system for creating reproducible documents, 
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -35,7 +35,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](quarto-introduction-slides.qmd){target="_blank" rel="noopener"}
 
@@ -45,7 +45,7 @@ View the slide deck for this unit: [Slides](quarto-introduction-slides.qmd){targ
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](quarto-introduction-transcript.md)
 
@@ -53,23 +53,23 @@ Read the text transcript: [Text transcript](quarto-introduction-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
-## What is Quarto?
+### What is Quarto?
 
 Quarto is defined as "an open-source scientific and technical publishing system". In simple terms, Quarto is a piece of (powerful) software that can take various input sources (text, code, etc.) and process them to produce well-formatted output documents that are a seamless combination of text, figures, tables and other elements. Various output formats are available, including HTML, PDF, Word documents, presentations, and websites.
 
 Quarto is the successor to the R Markdown framework, which has been widely used for reproducible research and dynamic reporting in the R community. Building upon R Markdown’s strengths, Quarto extends this capability to other languages like Python, Julia, and others.
 
 
-## Why Quarto?
+### Why Quarto?
 
 Traditional methods of authoring scientific and technical documents often involve separate tools for analysis and presentation. For instance, code is written in some language such as R or Julia, then executed. The code produces output such as figures or tables, which might be copied into a Word document, or pasted into a PowerPoint presentation or onto a website. This separation of analysis and presentation is not efficient and creates challenges for reproducibility.
 
 The idea for Quarto is that one can use one unified system that combines input, such as narrative text and executable code, with results such as figures and tables, and easily and automatically generates well-formatted output documents in the form of HTML, PDF, Word, and more. This can lead to a workflow that is much more automated, efficient and reproducible. 
 
 
-## Applications of Quarto
+### Applications of Quarto
 
 Quarto is widely applicable in various scenarios:
 
@@ -80,14 +80,14 @@ Quarto is widely applicable in various scenarios:
 - Websites (such as this one)
 
 
-## Quarto and R Markdown {#quarto-vs-r-markdown}
+### Quarto and R Markdown {#quarto-vs-r-markdown}
 
 Quarto is the more powerful successor to R Markdown. R Markdown is still around and functional. However, most effort is going into implementing new features for Quarto, and it has many more features compared to R Markdown.
 
 Occasionally, you might still need to use R Markdown, and you will find a lot of online information for R Markdown. Since Quarto is an evolution of R Markdown and shares many similarities, often what works in R Markdown will also work in Quarto.
 
 
-## Basics of Quarto
+### Basics of Quarto
 
 The Quarto software uses Quarto documents/files as input/source. These are **text files** with the file extension `.qmd`. A Quarto document can include these components.
 
@@ -132,7 +132,7 @@ Note that what you are seeing here are actually nested Quarto documents. This wh
 <!-- end unit-reading div -->
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 Quarto is a powerful, flexible framework that allows you to perform modeling and data science projects, and many more activities, in a very automated, reproducible setup.
 
@@ -140,7 +140,7 @@ Quarto is a powerful, flexible framework that allows you to perform modeling and
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 - [Official Quarto Documentation](https://quarto.org/docs/guide/)
 - [Getting Started with Quarto](https://quarto.org/docs/get-started/)
@@ -149,7 +149,7 @@ Quarto is a powerful, flexible framework that allows you to perform modeling and
 
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r quarto-introduction-quiz}
 #| echo: false
@@ -163,7 +163,7 @@ exams2forms::exams2forms(file = quizzes, title = 'quarto-introduction-quiz')
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 
 * Browse through some of the examples in the [Quarto Gallery](https://quarto.org/docs/gallery/) to see the variety of documents you can create.
 

@@ -52,8 +52,8 @@ No specific prior knowledge is required. We assume you have basic computing skil
 
 - Introduction to IDEs and Positron
 - Positron installation and setup
-- Positron extensions
 - Basic Positron features
+- Positron extensions
 - Configuring Positron
 - Basic Positron use
 - Positron projects

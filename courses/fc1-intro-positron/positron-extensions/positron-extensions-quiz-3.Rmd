@@ -1,17 +1,17 @@
 Question
 ========
-What is the recommended approach to adding extensions to Positron?
+Two extensions appear to solve the same problem. What is a good first step?
 
 Answerlist
 ----------
-* Install selectively, favoring well-supported extensions to avoid slowing or breaking Positron
-* Install every available extension to cover all use cases
-* Avoid updates because extensions never need them
-* Disable pre-installed extensions before adding any new ones
+* Choose one well-supported extension that fits the task, then try it before adding another
+* Install both and leave both enabled so you can switch between them
+* Choose whichever has the most features, even if you need only one
+* Choose based on the name alone because similar names imply similar behavior
 
 Solution
 ========
-Add extensions cautiously—start with well-supported ones and avoid unnecessary installs to keep Positron stable and fast.
+Starting with one well-supported extension makes it easier to see whether it solves the problem and avoids unnecessary installs.
 
 Answerlist
 ----------

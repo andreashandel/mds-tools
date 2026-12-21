@@ -4,7 +4,7 @@ subtitle: ""
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit provides a brief introduction to version control, Git, and GitHub, and explains when and why they are useful for data projects.
 
@@ -12,7 +12,7 @@ This unit provides a brief introduction to version control, Git, and GitHub, and
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 * Understand the difference between Git and GitHub.
 * Know when Git/GitHub is a good fit (and when it is not).
@@ -22,7 +22,7 @@ This unit provides a brief introduction to version control, Git, and GitHub, and
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -34,7 +34,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](github-introduction-slides.qmd){target="_blank" rel="noopener"}
 
@@ -44,7 +44,7 @@ View the slide deck for this unit: [Slides](github-introduction-slides.qmd){targ
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](github-introduction-transcript.md)
 
@@ -52,14 +52,14 @@ Read the text transcript: [Text transcript](github-introduction-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
-## What is Git?
+### What is Git?
 
 [**Git**](https://git-scm.com/) is software that implements a *version control system*. The main idea is that as you (and your collaborators) work on a project, the software tracks and records any changes made by anyone. **Git** tracks every change to your files. In Git/GitHub terminology, the project is called a *repository* (or *repo* for short). This consists of a main folder, usually with subfolders, and files. Anything inside this folder/repository is tracked as a project by Git. You can have as many projects/repositories as you want, each is tracked independently.
 
 
-## What is GitHub?
+### What is GitHub?
 
 [**GitHub**](https://github.com/) is distinct from Git. **GitHub** is an online platform that hosts changes you make and track with Git in the cloud. This makes collaboration and sharing easy.
 
@@ -67,7 +67,7 @@ You can use Git without using GitHub. Other interfaces/platforms for Git exist, 
 
 In fact, since we will only be using Git with GitHub, we often tend to be sloppy with our language and not distinguish between the two. We might call it Git or GitHub, and possibly mean the other or both. Apologies in advance 😁. Mostly, we will refer to all of it as just GitHub.
 
-## Why use Git and GitHub? {#why-use-gitgithub}
+### Why use Git and GitHub? {#why-use-gitgithub}
 
 You want to use GitHub to avoid this:
 
@@ -78,7 +78,7 @@ Git/GitHub gives you an organized way to track your projects. It is well suited 
 While there are other similar tools that can do the same job as Git/GitHub, we'll focus on those two because they are the most widely used tools for version control and thus a good default choice.
 
 
-## When to use Git and GitHub {#what-to-not-use-gitgithub-for}
+### When to use Git and GitHub {#what-to-not-use-gitgithub-for}
 
 GitHub is ideal if you have a project with many smallish files, most of which are text files (code, Quarto/Markdown files, LaTeX, etc.) and different people work on different parts of the project.
 
@@ -89,7 +89,7 @@ GitHub also has a problem with large files. Anything larger than around 20MB wil
 Finally, if you have data, you need to be careful since by default, GitHub repositories (the GitHub name for your projects) are **public** and everyone can see them. You can set them private, but you need to be careful that you don't accidentally expose confidential data to the public. We'll discuss this a bit more in a future unit.
 
 
-## How to use Git and GitHub {#how-to-use-gitgithub}
+### How to use Git and GitHub {#how-to-use-gitgithub}
 
 The most powerful and flexible way of using Git/GitHub is to open a command-line terminal and type commands. Since this can be intimidating, we will discuss a more user-friendly approach using the GitHub Desktop graphical interface.
 
@@ -98,7 +98,7 @@ If you are already an experienced GitHub user and have your own preferred setup 
 
 
 
-## Git/GitHub and other cloud-based sync options
+### Git/GitHub and other cloud-based sync options
 
 You can think of GitHub as a more controlled and more complex alternative to services such as Dropbox, OneDrive, and Google Drive. With the GitHub workflow, you can work locally on different machines, and everything is backed up in the cloud (on GitHub). Unlike Dropbox or OneDrive, GitHub does not automatically sync with your local computer. So do not forget to pull before you start work on a repository and push once you are done. (We'll cover GitHub terminology and the meaning of `push` and `pull` shortly.)
 
@@ -118,7 +118,7 @@ Similarly, do not store a GitHub repository inside another repository. While thi
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 Git is version control software, and GitHub is a hosting service. Together, they let you track changes and sync them to the cloud. They also provide a structured way to collaborate, back up projects, and maintain a history of your work.
 
@@ -127,7 +127,7 @@ Git is version control software, and GitHub is a hosting service. Together, they
 
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 * The [GitHub documentation](https://docs.github.com/en) contains a lot of good resources and tutorials. 
 * If you want to learn a bit more about Git/GitHub and why it is a great tool for data analysis, check out this [article by Jenny Bryan](https://peerj.com/preprints/3159/).
@@ -140,7 +140,7 @@ Git is version control software, and GitHub is a hosting service. Together, they
 
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r github-introduction-quiz}
 #| echo: false
@@ -154,7 +154,7 @@ exams2forms::exams2forms(file = quizzes, title = 'github-introduction-quiz')
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 
 Nothing to practice for now.
 

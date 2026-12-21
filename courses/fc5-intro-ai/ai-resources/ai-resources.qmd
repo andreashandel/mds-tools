@@ -3,7 +3,7 @@ title: Further AI resources
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 This unit consists of a collection of links to AI resources that might be useful. The focus is on generative AI tools.
 
@@ -11,7 +11,7 @@ This unit consists of a collection of links to AI resources that might be useful
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 Be aware of a few resources where you can learn more about AI.
 
@@ -20,7 +20,7 @@ Be aware of a few resources where you can learn more about AI.
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -32,7 +32,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](ai-resources-slides.qmd){target="_blank" rel="noopener"}
 
@@ -42,7 +42,7 @@ View the slide deck for this unit: [Slides](ai-resources-slides.qmd){target="_bl
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](ai-resources-transcript.md)
 
@@ -50,13 +50,13 @@ Read the text transcript: [Text transcript](ai-resources-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
-## Introduction
+### Introduction
 
 Below is a curated list of resources grouped by theme. Use them to go deeper on specific topics, or to find a few reliable sources to follow over time.
 
-## AI in general
+### AI in general
 
 * [One Useful Thing](https://www.oneusefulthing.org/) is a Substack blog by Ethan Mollick where he discusses ideas around (generative) AI from a very applied user perspective. It is not modeling and data science focused, but still very useful general information and commentary, and very non-technical.
 
@@ -67,13 +67,13 @@ Below is a curated list of resources grouped by theme. Use them to go deeper on 
 * This [Coursera course](https://www.coursera.org/learn/generative-ai-for-everyone) gives a brief, non-technical introduction to current AI tools (such as GPT).
 
 
-## Technical aspects of AI
+### Technical aspects of AI
 
 * The [deep learning chapter of *Hands-On Machine Learning with R*](https://bradleyboehmke.github.io/HOML/deep-learning.html) provides a nice basic introduction.
 
 * The [StatQuest YouTube channel](https://www.youtube.com/@statquest) has multiple videos with nice explanations on various AI-related topics, at times going fairly deep into the technical details, while still being rather easy to understand.
 
-## AI skills
+### AI skills
 
 Skills are basically instructions that allow AI to be better at specific tasks. By now, many collections of skills are available online. Sometimes, they improve the AI performance, at other times they don't have much of an impact. It can be worth playing around with them. Here are a few that might be relevant for MDS projects.
 
@@ -82,7 +82,7 @@ Skills are basically instructions that allow AI to be better at specific tasks. 
 [Learning Opportunities](https://github.com/DrCatHicks/learning-opportunities) and [Learning Goal](https://github.com/DrCatHicks/learning-goal) by Cat Hicks are meant to use AI as a tool to learn material you are working on. Worth trying out if you are both working on and trying to learn material.
 
 
-## R-based AI tools
+### R-based AI tools
 
 R has several packages that allow you to interact with AI tools from within R. The most comprehensive and best supported one is probably the [`ellmer` R package](https://ellmer.tidyverse.org/) developed by Posit. It provides a unified interface to several AI tools. The `ellmer` website has good tutorials and documentation to get you started.
 
@@ -97,7 +97,7 @@ The [`vitals` R package](https://vitals.tidyverse.org/) is another interesting p
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 This page provided a few additional resources for learning and staying up-to-date on AI topics. 
 
@@ -106,7 +106,7 @@ This page provided a few additional resources for learning and staying up-to-dat
 
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 They are listed above.
 
@@ -116,7 +116,7 @@ They are listed above.
 
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r ai-resources-quiz}
 #| echo: false
@@ -130,7 +130,7 @@ exams2forms::exams2forms(file = quizzes, title = 'ai-resources-quiz')
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 
 * Read one of Ethan Mollick's recent [One Useful Thing](https://www.oneusefulthing.org/) posts.
 * Pick one other resource from each section and check it out.

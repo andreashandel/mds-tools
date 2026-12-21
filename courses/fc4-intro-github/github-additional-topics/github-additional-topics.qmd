@@ -4,7 +4,7 @@ subtitle: ""
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 In this unit, we discuss a few additional topics related to Git/GitHub that come up in modeling and data science projects.
 
@@ -12,7 +12,7 @@ In this unit, we discuss a few additional topics related to Git/GitHub that come
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
+## Goals
 
 * Be aware of the concept of merge conflicts and how to handle them.
 * Know how to deal with potential confidentiality issues when using Git/GitHub.
@@ -23,7 +23,7 @@ In this unit, we discuss a few additional topics related to Git/GitHub that come
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -35,7 +35,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](github-additional-topics-slides.qmd){target="_blank" rel="noopener"}
 
@@ -45,7 +45,7 @@ View the slide deck for this unit: [Slides](github-additional-topics-slides.qmd)
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](github-additional-topics-transcript.md)
 
@@ -53,12 +53,12 @@ Read the text transcript: [Text transcript](github-additional-topics-transcript.
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
 The sections below cover a few additional topics that are relevant when working with Git and GitHub in the context of modeling and data science work.
 
 
-## Merge conflicts
+### Merge conflicts
 
 Sooner or later, as you work with GitHub, you will encounter a dreaded merge conflict. This happens if the same file has been changed by multiple individuals - or yourself on multiple computers if you forgot to properly do your push/pull before and after each work session. A merge conflict happens when Git cannot automatically figure out how to combine the changes made in the different versions of a file. When this happens, Git will mark the file as having a conflict and will not allow you to push/pull/merge your changes until the conflict is resolved.
 
@@ -70,19 +70,19 @@ If you do end up with merge conflicts -- we have all been there -- here are a fe
 
 
 
-### Force push
+#### Force push
 
 If you are sure your local version is the correct one, you can perform a **force push**. A force push overwrites the remote repository with the local version. This means that the remote will be updated with any changes that exist on your local computer. If any changes have been made to the code since you began editing (i.e. someone else has made a commit to the repo while you were working on it) they will be **destroyed** by the force push since they are not on your local repo. Use with care.
 
 
-### Discard changes
+#### Discard changes
 
 If you decide that the remote version is more up-to-date and what you did locally can be discarded, you can simply discard your local changes and pull the remote version again. This will overwrite your local files with the remote version, effectively discarding any local changes you made. 
 
 One option is to copy the parts you changed to a safe location outside the repository, then discard your local changes, pull the remote, and then re-apply your changes manually. This way, you don't lose your work, but you can still get the remote version and resolve the merge conflict without much hassle.
 
 
-### Manually resolving the conflict
+#### Manually resolving the conflict
 
 If you want to keep updates from both your local and the remote repository, you have to resolve the merge conflict. 
 
@@ -90,23 +90,23 @@ GitHub Desktop and Positron provide tools to help you resolve conflicts, they ba
 
 
 
-## Confidentiality
+### Confidentiality
 
 The main principle when working with GitHub is that by default **everything you put in a Git repository is public and permanent**. This can cause a problem for confidential or sensitive data. The next sections discuss best practices for dealing with confidential information while using GitHub.
 
-### Anonymizing data
+#### Anonymizing data
 
 Often, the parts of the data you need for modeling and analysis don't need to contain confidential or identifying information, like names or dates of birth. It is often a good idea to process your raw data to remove or anonymize such information before putting it into a Git repository. Once you have done that, you can put the anonymized data into a repository. If you want to be extra safe, you might want to opt for a private repository (see next section). If you put it in a public repository, be **very careful** that you only make things public that are ok to be made public.
 
 
-### Using a private repo
+#### Using a private repo
 
 As mentioned, the default for GitHub is to have repositories that are publicly viewable by anyone. However, it is easy to set up a private repository. Private repositories are only viewable by you and people you explicitly give access to. This is a good option if you need to work with sensitive data that cannot be anonymized. Note that private repositories are not free unless you have a GitHub Pro account (which is free for students via the GitHub Student Developer Pack). If you are working in an organization (e.g., your university or company), they might have a GitHub Enterprise account that allows for private repositories.
 
 You can switch repositories from public to private and vice versa in the repository settings on GitHub. However, be careful when switching from private to public. Make sure that no sensitive data is in the repository before making it public.
 
 
-### Keeping sensitive files local {#keeping-files-local}
+#### Keeping sensitive files local {#keeping-files-local}
 
 It might be that you do need to work with data that cannot be anonymized and that you cannot or don't want to put into a private repository. In that case, you should keep such data files outside of your Git repository. You can still use GitHub for your code and non-sensitive files, but keep the sensitive files on your local machine only. You can then load the sensitive data from your local machine when running your code. This way, the sensitive data never enters the Git repository.
 
@@ -126,37 +126,37 @@ Remember that Git tracks the full project history. So if at any time you added a
 
 
 
-## Large files
+### Large files
 
 GitHub is not suited for tracking large files. If you try to push/pull files larger than say 50MB, things might not work right, and will definitely fail at files >100MB. Therefore, **don't try to track large files with GitHub!** Large files are a major reason newbies have problems with their GitHub repository!
 
 If you need to work with large files, there are a few options. 
 
-### Git LFS
+#### Git LFS
 
 One option is to use **Git LFS (Large File Storage)**. Git LFS is an extension to Git that allows you to track large files without bloating your repository. Instead of storing the actual file in the repository, Git LFS stores a pointer file that references the large file stored elsewhere. When you clone the repository, Git LFS automatically downloads the large files for you.
 
 Git LFS requires some effort at setting it up. It is only worth it if you know you'll be regularly dealing with large files.
 
 
-### Reduce files
+#### Reduce files
 
 If you have large raw data files but won't need all of the content for your project, try to reduce their size before putting them into the GitHub repository. You basically perform some cleaning and processing outside the repo, with the aim of getting the data you need for your project into a smaller size. Then copy that reduced dataset into your repo and use it as a starting point. You might also want to change the format of the data to something that is compressed/optimized. For instance if you have raw data in `CSV` format, you can remove parts you don't need for your project and save the rest as an `.rds` file or other compressed format. That file might be small enough to be tracked by GitHub.
 
 
-### Prevent large intermediate files
+#### Prevent large intermediate files
 
 Some modeling workflows create large intermediate files (e.g., model output files). If these files are not needed for further analysis, make sure to keep them out of the Git repository by adding them to the `.gitignore` file. The only drawback is that if you need these files later, you'll have to re-generate them from scratch, which could involve running the model again. Based on model complexity, this could be time-consuming.
 
 
-### Keeping large files local {#keeping-files-local-1}
+#### Keeping large files local {#keeping-files-local-1}
 
 You can also follow the steps in [Confidentiality](#confidentiality) to keep some files out of the GitHub workflow.
 
 For instance, you can place large files into a special folder in your GitHub repository (e.g. one called `largefiles`) and then add an entry to the `.gitignore` file to tell GitHub to ignore this folder. The problem is of course the same as mentioned above: if someone else wants to work on your project, they won't automatically have those large files. If the files are generated by your code (e.g., they are the result of running a simulation), they can just re-run your code and get themselves a local copy of these files. If that's not possible, either because the files are input (such as data) or it takes too long to re-run the code, you will have to manually share these files/folder with them.
 
 
-## Starting over
+### Starting over
 
 Sometimes, you might have gotten yourself into a deep GitHub mess. For instance you just can't properly resolve your merge conflicts. Or you tried to track large files, even though you were told not to do so. Or you accidentally placed a confidential file into a public repo and pushed it online.
 
@@ -179,7 +179,7 @@ If everything works, you can now delete the old copies you saved on your compute
 
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 Using GitHub requires paying attention to common pitfalls like merge conflicts and confidentiality issues. As long as you have a plan for those, you can usually work around those issues and still use GitHub for your work.
 
@@ -189,7 +189,7 @@ Using GitHub requires paying attention to common pitfalls like merge conflicts a
 
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 [Git LFS documentation](https://git-lfs.com/) provides more information on setting up and using Git LFS.
 
@@ -199,7 +199,7 @@ Using GitHub requires paying attention to common pitfalls like merge conflicts a
 
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r github-additional-topics-quiz}
 #| echo: false
@@ -213,7 +213,7 @@ exams2forms::exams2forms(file = quizzes, title = 'github-additional-topics-quiz'
 
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 
 * Create a `.gitignore` file for one of your repositories. Add entries to exclude files or folders that should not be tracked (e.g., large data files, temporary files, or sensitive information).
 * Intentionally create a merge conflict by editing the same file in two different locations (e.g., on GitHub and on your local machine). Then practice resolving the conflict.

@@ -1,27 +1,27 @@
 Question
 ========
-Why is it important to keep all files for a project inside the project/workspace folder?
+Why organize the files for a project under a common folder and use relative paths?
 
 Answerlist
 ----------
-* It keeps paths consistent and makes the work reproducible for others
-* It stops Positron from running code
-* It prevents Git from tracking changes
-* It makes it impossible to share the project
+* Positron automatically converts all absolute paths into relative paths
+* Anyone can run the project without receiving its input files
+* The paths can still work if someone copies the entire project to a different location
+* Moving just the script to a different folder preserves all of its relative paths
 
 Solution
 ========
-Keeping everything inside the project folder means paths stay relative and the whole setup can be shared or reproduced easily.
+Relative paths depend on the project’s internal folder structure. Keeping that structure together helps others run the project in a different location.
 
 Answerlist
 ----------
+* False
+* False
 * True
-* False
-* False
 * False
 
 Meta-information
 ================
 exname: positron-project-organization
 extype: schoice
-exsolution: 1000
+exsolution: 0010

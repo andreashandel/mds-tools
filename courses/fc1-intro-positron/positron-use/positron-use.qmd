@@ -3,7 +3,7 @@ title: Basic Positron use
 ---
 
 ::: {.unit-overview}
-# Overview
+## Overview
 
 Practice creating, editing, and finding text files in Positron.
 
@@ -11,8 +11,8 @@ Practice creating, editing, and finding text files in Positron.
 <!-- end unit-overview div -->
 
 ::: {.unit-goals}
-# Goals
-* Create a text file, save it, and reopen it from Explorer.
+## Goals
+* Create a text file, save it, and reopen it from **Explorer**.
 * Recognize an unsaved edit and undo a change.
 * Find text in the current file and search across a folder.
 
@@ -21,7 +21,7 @@ Practice creating, editing, and finding text files in Positron.
 
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -33,7 +33,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](positron-use-slides.qmd){target="_blank" rel="noopener"}
 
@@ -43,7 +43,7 @@ View the slide deck for this unit: [Slides](positron-use-slides.qmd){target="_bl
 
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](positron-use-transcript.md)
 
@@ -51,31 +51,31 @@ Read the text transcript: [Text transcript](positron-use-transcript.md)
 -->
 <!-- end unit-transcript div -->
 ::: {.unit-reading}
-# Reading
+## Reading
 
-## Introduction
+### Introduction
 
 
 At the heart of every IDE, such as Positron, is the editor. Positron allows you to edit files efficiently, and if it is code, you can also run it. We'll explore some basic examples in this short unit.
 
-## Create and save a text file
+### Create and save a text file
 
 Choose **File → Open Folder** and open a folder where you can save practice files. **Explorer**, on the left, shows the files in that folder. Create a new text file. 
 
-After you create a new file, type a few lines in the Editor. Use the word `meeting` in one line so you have something to search for later. Choose **File → Save** to write your changes to disk. Close the editor tab and reopen the file from **Explorer** to check that your text was saved.
+After you create a new file, type a few lines in the **Editor**. Use the word `meeting` in one line so you have something to search for later. Choose **File → Save** to write your changes to disk. Close the editor tab and reopen the file from **Explorer** to check that your text was saved.
 
-## Edit, undo, and save
+### Edit, undo, and save
 
 Change one line in the file. A dot on the editor tab indicates an unsaved change. If **Auto Save** is enabled, the dot may disappear as soon as Positron saves the file. Choose **Edit → Undo** to reverse the edit. Then make a change you want to keep and save the file.
 
-## Find text in one file or across a folder
+### Find text in one file or across a folder
 
-With your file open and the cursor in the Editor, press **Ctrl+F** on Windows or Linux or **Cmd+F** on macOS. Search for `meeting`. **Find** highlights matches in the file you have open.
+With your file open and the cursor in the **Editor**, press **Ctrl+F** on Windows or Linux or **Cmd+F** on macOS. Search for `meeting`. **Find** highlights matches in the file you have open.
 
 Choose **File → Save As** to save a copy under a new name. Your original file stays in **Explorer**. Select the magnifying glass in the **Activity Bar** to open the **Search** view. Search for `meeting` again. The results are grouped by file. Click a match to open the file at that line.
 
 
-## Beyond basic text files
+### Beyond basic text files
 
 IDEs like Positron are mainly meant for working with code. We'll explore how to run R code in Positron later, in *A brief introduction to R*. Positron is also good for working with files that contain text but are not code, such as Markdown files, Quarto files, and LaTeX files. These are all text files with some formatting.
 
@@ -87,7 +87,7 @@ Depending on the type of file you are editing, Positron will try to provide some
 <!-- end unit-reading div -->
 
 ::: {.unit-summary}
-# Summary
+## Summary
 
 The main use of Positron is to edit files. But it also allows you to execute files, search for content in your project, and has many more powerful features.
 
@@ -95,7 +95,7 @@ The main use of Positron is to edit files. But it also allows you to execute fil
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further resources
+## Further resources
 
 * [Positron keyboard shortcuts](https://positron.posit.co/keyboard-shortcuts.html)
 * [VS Code guide to basic editing](https://code.visualstudio.com/docs/editing/codebasics), which also covers the editor features used here.
@@ -104,7 +104,7 @@ The main use of Positron is to edit files. But it also allows you to execute fil
 <!-- end unit-resources div -->
 
 ::: {.unit-quiz}
-# Test yourself
+## Test yourself
 
 ```{r positron-use-quiz}
 #| echo: false
@@ -116,7 +116,7 @@ exams2forms::exams2forms(file = quizzes, title = 'positron-use-quiz')
 <!-- end unit-quiz div -->
 
 ::: {.unit-exercise}
-# Practice
+## Practice
 
 Find some text file on your computer, load it in Positron. Make a copy of the file, then make some edits to the copy. Undo one of the edits, then save the file. Use **Find** to locate a word in the file, then use **Search** to locate it across the folder.
 

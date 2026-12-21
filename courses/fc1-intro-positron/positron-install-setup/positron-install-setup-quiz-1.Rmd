@@ -1,17 +1,17 @@
 Question
 ========
-Where should you download the Positron installer to ensure you get the correct and most up‑to‑date version?
+Where should you look for the Positron installer for your operating system and processor?
 
 Answerlist
 ----------
-* From Positron’s official website
-* From an arbitrary third‑party download mirror
-* From the CRAN repository used for R packages
-* It is pre‑installed on all modern operating systems
+* Positron’s official download page
+* The GitHub Desktop download page
+* The download section of the R Project website
+* The VS Code download page
 
 Solution
 ========
-Always use the official Positron website to obtain the installer. Third‑party sites may host outdated or modified versions.
+Positron’s download page lists builds and prerequisites for each supported platform.
 
 Answerlist
 ----------

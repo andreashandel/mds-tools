@@ -1,22 +1,22 @@
 Question
 ========
-If you can’t find Positron-specific instructions for something, what is the recommended next step?
+You cannot find Positron-specific instructions for a general editor task. What is a reasonable next step?
 
 Answerlist
 ----------
-* Try the same solution you’d use in VS Code, since most tips work in Positron too
-* Assume the feature isn’t possible in Positron yet
-* Reinstall Positron before trying anything else
-* Avoid searching for VS Code guidance because it won’t apply
+* Follow the VS Code steps without checking that the commands match
+* Consult the VS Code instructions, then check that the command or setting exists in Positron
+* Consult only the R documentation, even for a general editor task
+* Assume the feature is unavailable because Positron does not document it
 
 Solution
 ========
-Positron is built on the VS Code codebase, so many VS Code tips and solutions work in Positron and are worth trying first.
+VS Code instructions can help with shared editor features. Check the steps in Positron before relying on them.
 
 Answerlist
 ----------
-* True
 * False
+* True
 * False
 * False
 
@@ -24,4 +24,4 @@ Meta-information
 ================
 exname: positron-vscode-help
 extype: schoice
-exsolution: 1000
+exsolution: 0100

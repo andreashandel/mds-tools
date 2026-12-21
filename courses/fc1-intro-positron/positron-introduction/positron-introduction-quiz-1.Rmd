@@ -1,27 +1,27 @@
 Question
 ========
-Which of the following best describes an Integrated Development Environment (IDE)?
+Which task best illustrates what an integrated development environment (IDE) brings together?
 
 Answerlist
 ----------
-* A simple text editor with no additional tooling
-* A hardware device used for data storage
-* A platform that integrates code editing, execution, debugging and project management in one place
-* A web browser extension for note taking
+* Editing a script in a plain text editor and running it from a separate terminal application
+* Editing a script, running it, and inspecting the results in the same application
+* Storing scripts in a cloud folder to share with collaborators
+* Viewing the tables and plots in a finished report
 
 Solution
 ========
-An IDE combines multiple tools—editor, console, debugger, version‑control, etc.—into one cohesive application, streamlining development.
+An IDE combines code editing, execution, and tools for inspecting results in one application.
 
 Answerlist
 ----------
 * False
-* False
 * True
+* False
 * False
 
 Meta-information
 ================
 exname: IDE definition
 extype: schoice
-exsolution: 0010
+exsolution: 0100
