@@ -8,7 +8,7 @@
 
 <meta name="description" content="Short introductory courses that cover some modeling and data science tools.">
 
-<title>Introduction to Git/GitHub – Modeling and Data Science Tools</title>
+<title>Introduction to Git/GitHub – Modeling and Data Science (MDS) Tools</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -47,9 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-ece7acc73b4709bdef635789fc0be26f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-ad6b7f926867330c24d70cc4c20dcef2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script src="../../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
@@ -99,7 +99,7 @@ ul.task-list li input[type="checkbox"] {
     <img src="../../../assets/images/mds-tools-logo-small.png" alt="MDS Tools logo" class="navbar-logo dark-content">
     </a>
     <a class="navbar-brand" href="../../../index.html">
-    <span class="navbar-title">Modeling and Data Science Tools</span>
+    <span class="navbar-title">Modeling and Data Science (MDS) Tools</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -144,7 +144,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc4-intro-github/intro-github-toc.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">TOC: A brief introduction to Git/GitHub</span></a>
+ <span class="menu-text">Course content</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -156,13 +156,13 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc4-intro-github/github-install-setup/github-install-setup.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Installation and Setup</span></a>
+ <span class="menu-text">Git and GitHub installation and setup</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc4-intro-github/github-basic-use/github-basic-use.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Basic Use</span></a>
+ <span class="menu-text">Basic Git and GitHub use</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -174,19 +174,19 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc4-intro-github/github-forks-prs/github-forks-prs.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Branches, Forks, and Pull Requests</span></a>
+ <span class="menu-text">Branches, forks, and pull requests</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc4-intro-github/github-additional-topics/github-additional-topics.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Additional Topics</span></a>
+ <span class="menu-text">Additional Git and GitHub topics</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc4-intro-github/github-resources/github-resources.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Further Resources</span></a>
+ <span class="menu-text">Further Git and GitHub resources</span></a>
   </div>
 </li>
     </ul>
@@ -211,7 +211,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#gitgithub-and-other-cloud-based-sync-options" id="toc-gitgithub-and-other-cloud-based-sync-options" class="nav-link" data-scroll-target="#gitgithub-and-other-cloud-based-sync-options">Git/GitHub and other cloud-based sync options</a></li>
   </ul></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a></li>
-  <li><a href="#further-resources" id="toc-further-resources" class="nav-link" data-scroll-target="#further-resources">Further Resources</a></li>
+  <li><a href="#further-resources" id="toc-further-resources" class="nav-link" data-scroll-target="#further-resources">Further resources</a></li>
   <li><a href="#test-yourself" id="toc-test-yourself" class="nav-link" data-scroll-target="#test-yourself">Test yourself</a></li>
   <li><a href="#practice" id="toc-practice" class="nav-link" data-scroll-target="#practice">Practice</a></li>
   </ul>
@@ -274,7 +274,7 @@ View the slide deck for this unit: [Slides](github-introduction-slides.qmd){targ
 <!-- end unit-slides div -->
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](github-introduction-transcript.md)
 
@@ -319,8 +319,8 @@ Read the text transcript: [Text transcript](github-introduction-transcript.md)
 </section>
 <section id="gitgithub-and-other-cloud-based-sync-options" class="level2">
 <h2 class="anchored" data-anchor-id="gitgithub-and-other-cloud-based-sync-options">Git/GitHub and other cloud-based sync options</h2>
-<p>In some way, you can think of GitHub as a more controlled (and more complex) alternative to systems such as Dropbox, OneDrive, Google Drive, etc. With the GitHub workflow, you can work locally on different machines, and everything is backed up in the cloud (on github.com). The difference to Dropbox &amp; Co is that syncing between your local computer and github.com is not automatic. So do not forget to pull before you start work on a repository and push once you are done. (We’ll cover GitHub terminology and the meaning of <code>push</code> and <code>pull</code> shortly.)</p>
-<p>Because GitHub works similar to other sync services, it is generally a bad idea to locally store your GitHub repositories in a folder that is synced by another service. If you do, sync processes might conflict, potentially leading to a syncing mess. <strong>For any GitHub repository, store it locally in a folder that is not synced across your computers by another software (such as Dropbox, OneDrive, Box, etc.)</strong></p>
+<p>You can think of GitHub as a more controlled and more complex alternative to services such as Dropbox, OneDrive, and Google Drive. With the GitHub workflow, you can work locally on different machines, and everything is backed up in the cloud (on GitHub). Unlike Dropbox or OneDrive, GitHub does not automatically sync with your local computer. So do not forget to pull before you start work on a repository and push once you are done. (We’ll cover GitHub terminology and the meaning of <code>push</code> and <code>pull</code> shortly.)</p>
+<p>Because GitHub works similarly to other sync services, it is generally a bad idea to locally store your GitHub repositories in a folder that is synced by another service. If you do, sync processes might conflict, potentially leading to a syncing mess. <strong>For any GitHub repository, store it locally in a folder that is not synced across your computers by another software (such as Dropbox, OneDrive, Box, etc.)</strong></p>
 <p>Similarly, do not store a GitHub repository inside another repository. While this is technically allowed, it can easily lead to a mess. Each repository should be separate and not connected to any other syncing service.</p>
 <div class="warning">
 <p><strong>Frustration note:</strong> Git/GitHub can be finicky, even for seasoned users. If that happens, do not panic. There’s pretty much always a way to fix things, even if worst case it means ‘starting over’ with a clean repository.</p>
@@ -330,11 +330,11 @@ Read the text transcript: [Text transcript](github-introduction-transcript.md)
 <!-- end unit-reading div -->
 <section id="summary" class="level1 unit-summary">
 <h1>Summary</h1>
-<p>Git/GitHub are a software and service that allow you to keep track of your changes and sync them to the cloud. Together they provide a structured way to collaborate, back up projects, and maintain a history of your work.</p>
+<p>Git is version control software, and GitHub is a hosting service. Together, they let you track changes and sync them to the cloud. They also provide a structured way to collaborate, back up projects, and maintain a history of your work.</p>
 </section>
 <!-- end unit-summary div -->
 <section id="further-resources" class="level1 unit-resources">
-<h1>Further Resources</h1>
+<h1>Further resources</h1>
 <ul>
 <li>The <a href="https://docs.github.com/en">GitHub documentation</a> contains a lot of good resources and tutorials.</li>
 <li>If you want to learn a bit more about Git/GitHub and why it is a great tool for data analysis, check out this <a href="https://peerj.com/preprints/3159/">article by Jenny Bryan</a>.</li>
@@ -347,8 +347,8 @@ Read the text transcript: [Text transcript](github-introduction-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What is the difference between Git and GitHub?</p>
-<div id="webex-03bb6351f5337803b00e395b943fbc1a" class="webex-radiogroup" data-answer="awNOUxoDGQE7">
-<label><input type="radio" autocomplete="off" name="03bb6351f5337803b00e395b943fbc1a"><span>Git is an online hosting service, and GitHub is a local version control tool</span></label><label><input type="radio" autocomplete="off" name="03bb6351f5337803b00e395b943fbc1a"><span>Git is a version control system, and GitHub is an online hosting platform for Git repositories</span></label><label><input type="radio" autocomplete="off" name="03bb6351f5337803b00e395b943fbc1a"><span>Git is a text editor, and GitHub is a file syncing app</span></label><label><input type="radio" autocomplete="off" name="03bb6351f5337803b00e395b943fbc1a"><span>Git is for website publishing only, and GitHub is for data storage only</span></label>
+<div id="webex-ac166b5b1341dc69ca9f238325198bd9" class="webex-radiogroup" data-answer="OlMdBxpSGVJs">
+<label><input type="radio" autocomplete="off" name="ac166b5b1341dc69ca9f238325198bd9"><span>Git is an online hosting service, and GitHub is a local version control tool</span></label><label><input type="radio" autocomplete="off" name="ac166b5b1341dc69ca9f238325198bd9"><span>Git is a version control system, and GitHub is an online hosting platform for Git repositories</span></label><label><input type="radio" autocomplete="off" name="ac166b5b1341dc69ca9f238325198bd9"><span>Git is a text editor, and GitHub is a file syncing app</span></label><label><input type="radio" autocomplete="off" name="ac166b5b1341dc69ca9f238325198bd9"><span>Git is for website publishing only, and GitHub is for data storage only</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -364,8 +364,8 @@ Read the text transcript: [Text transcript](github-introduction-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Which project is the best fit for using GitHub?</p>
-<div id="webex-a672b00dda539fb36d2ebb6e88917170" class="webex-radiogroup" data-answer="OgYbAk4BHFQ5">
-<label><input type="radio" autocomplete="off" name="a672b00dda539fb36d2ebb6e88917170"><span>A single large video file edited by one person</span></label><label><input type="radio" autocomplete="off" name="a672b00dda539fb36d2ebb6e88917170"><span>A shared Word document edited at the same time by many people</span></label><label><input type="radio" autocomplete="off" name="a672b00dda539fb36d2ebb6e88917170"><span>A project with many small text files where collaborators work on different parts</span></label><label><input type="radio" autocomplete="off" name="a672b00dda539fb36d2ebb6e88917170"><span>A folder of scanned PDFs that need to be edited in place</span></label>
+<div id="webex-26c7008a4349c41048a047f800172f74" class="webex-radiogroup" data-answer="aQZPBxwBFFFp">
+<label><input type="radio" autocomplete="off" name="26c7008a4349c41048a047f800172f74"><span>A single large video file edited by one person</span></label><label><input type="radio" autocomplete="off" name="26c7008a4349c41048a047f800172f74"><span>A shared Word document edited at the same time by many people</span></label><label><input type="radio" autocomplete="off" name="26c7008a4349c41048a047f800172f74"><span>A project with many small text files where collaborators work on different parts</span></label><label><input type="radio" autocomplete="off" name="26c7008a4349c41048a047f800172f74"><span>A folder of scanned PDFs that need to be edited in place</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -381,8 +381,8 @@ Read the text transcript: [Text transcript](github-introduction-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What is the recommended approach for large files in GitHub repositories?</p>
-<div id="webex-95705c9a1c5e51b20fbc5738dafada7b" class="webex-radiogroup" data-answer="YgUbABlTFVBs">
-<label><input type="radio" autocomplete="off" name="95705c9a1c5e51b20fbc5738dafada7b"><span>Keep all large files in the repository so the full history is preserved</span></label><label><input type="radio" autocomplete="off" name="95705c9a1c5e51b20fbc5738dafada7b"><span>Zip large files and commit them regularly</span></label><label><input type="radio" autocomplete="off" name="95705c9a1c5e51b20fbc5738dafada7b"><span>Push files larger than 100 MB and let GitHub handle them</span></label><label><input type="radio" autocomplete="off" name="95705c9a1c5e51b20fbc5738dafada7b"><span>Keep large files out of the repository and store them elsewhere</span></label>
+<div id="webex-f62b454e6b47bd01123d4ed1ca284e2f" class="webex-radiogroup" data-answer="PQYeUhgFGFRr">
+<label><input type="radio" autocomplete="off" name="f62b454e6b47bd01123d4ed1ca284e2f"><span>Keep all large files in the repository so the full history is preserved</span></label><label><input type="radio" autocomplete="off" name="f62b454e6b47bd01123d4ed1ca284e2f"><span>Zip large files and commit them regularly</span></label><label><input type="radio" autocomplete="off" name="f62b454e6b47bd01123d4ed1ca284e2f"><span>Push files larger than 100 MB and let GitHub handle them</span></label><label><input type="radio" autocomplete="off" name="f62b454e6b47bd01123d4ed1ca284e2f"><span>Keep large files out of the repository and store them elsewhere</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -399,9 +399,7 @@ Read the text transcript: [Text transcript](github-introduction-transcript.md)
 <!-- end unit-quiz div -->
 <section id="practice" class="level1 unit-exercise">
 <h1>Practice</h1>
-<ul>
-<li>Nothing to practice for now.</li>
-</ul>
+<p>Nothing to practice for now.</p>
 </section>
 <!-- end unit-exercise div -->
 
@@ -1985,13 +1983,13 @@ window.onload = function() {
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../../../courses/fc4-intro-github/intro-github-toc.html" class="pagination-link" aria-label="TOC: A brief introduction to Git/GitHub">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">TOC: A brief introduction to Git/GitHub</span>
+      <a href="../../../courses/fc4-intro-github/intro-github-toc.html" class="pagination-link" aria-label="Course content">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Course content</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../../../courses/fc4-intro-github/github-install-setup/github-install-setup.html" class="pagination-link" aria-label="Installation and Setup">
-        <span class="nav-page-text">Installation and Setup</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../../../courses/fc4-intro-github/github-install-setup/github-install-setup.html" class="pagination-link" aria-label="Git and GitHub installation and setup">
+        <span class="nav-page-text">Git and GitHub installation and setup</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

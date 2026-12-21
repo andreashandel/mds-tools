@@ -8,7 +8,7 @@
 
 <meta name="description" content="Short introductory courses that cover some modeling and data science tools.">
 
-<title>Portfolio Creation – Modeling and Data Science Tools</title>
+<title>Building a portfolio website – Modeling and Data Science (MDS) Tools</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -47,9 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-ece7acc73b4709bdef635789fc0be26f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-ad6b7f926867330c24d70cc4c20dcef2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -96,7 +96,7 @@ ul.task-list li input[type="checkbox"] {
     <img src="../../../assets/images/mds-tools-logo-small.png" alt="MDS Tools logo" class="navbar-logo dark-content">
     </a>
     <a class="navbar-brand" href="../../../index.html">
-    <span class="navbar-title">Modeling and Data Science Tools</span>
+    <span class="navbar-title">Modeling and Data Science (MDS) Tools</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -120,7 +120,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../../courses/fc6-portfolio-creation/portfolio-creation/portfolio-creation.html">Portfolio Creation</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../../courses/fc6-portfolio-creation/portfolio-creation/portfolio-creation.html">Building a portfolio website</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -141,25 +141,25 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc6-portfolio-creation/portfolio-creation-toc.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">TOC: Online Portfolio Creation</span></a>
+ <span class="menu-text">Course content</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc6-portfolio-creation/portfolio-introduction/portfolio-introduction.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Online portfolio introduction</span></a>
+ <span class="menu-text">Introduction to online portfolios</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc6-portfolio-creation/portfolio-creation/portfolio-creation.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Portfolio Creation</span></a>
+ <span class="menu-text">Building a portfolio website</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc6-portfolio-creation/portfolio-resources/portfolio-resources.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Further Resources</span></a>
+ <span class="menu-text">Further portfolio resources</span></a>
   </div>
 </li>
     </ul>
@@ -182,10 +182,10 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#website-configuration" id="toc-website-configuration" class="nav-link" data-scroll-target="#website-configuration">Website configuration</a></li>
   <li><a href="#sending-updates-to-github" id="toc-sending-updates-to-github" class="nav-link" data-scroll-target="#sending-updates-to-github">Sending updates to GitHub</a></li>
   <li><a href="#making-the-website-public" id="toc-making-the-website-public" class="nav-link" data-scroll-target="#making-the-website-public">Making the website public</a></li>
-  <li><a href="#update-your-repository-readme-file" id="toc-update-your-repository-readme-file" class="nav-link" data-scroll-target="#update-your-repository-readme-file">Update your repository README file</a></li>
+  <li><a href="#update-your-repository-readme-file" id="toc-update-your-repository-readme-file" class="nav-link" data-scroll-target="#update-your-repository-readme-file">Update your repository’s <code>README.md</code> file</a></li>
   </ul></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a></li>
-  <li><a href="#further-resources" id="toc-further-resources" class="nav-link" data-scroll-target="#further-resources">Further Resources</a></li>
+  <li><a href="#further-resources" id="toc-further-resources" class="nav-link" data-scroll-target="#further-resources">Further resources</a></li>
   <li><a href="#test-yourself" id="toc-test-yourself" class="nav-link" data-scroll-target="#test-yourself">Test yourself</a></li>
   <li><a href="#practice" id="toc-practice" class="nav-link" data-scroll-target="#practice">Practice</a></li>
   </ul>
@@ -196,7 +196,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Portfolio Creation</h1>
+<h1 class="title">Building a portfolio website</h1>
 </div>
 
 
@@ -250,7 +250,7 @@ View the slide deck for this unit: [Slides](portfolio-creation-slides.qmd){targe
 <!-- end unit-slides div -->
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](portfolio-creation-transcript.md)
 
@@ -269,17 +269,17 @@ Read the text transcript: [Text transcript](portfolio-creation-transcript.md)
 </section>
 <section id="quick-initial-check" class="level2">
 <h2 class="anchored" data-anchor-id="quick-initial-check">Quick initial check</h2>
-<p>Open the repository folder on your computer as a project/workspace in Positron. Then open the main <code>index.qmd</code> file in the editor. You should see the <code>Preview</code> button in the upper left corner of the editor. Click it to render <strong>the website</strong>. Alternatively, you can type <code>quarto render</code> into the terminal.</p>
+<p>Open the repository folder on your computer as a project/workspace in Positron. Then open the main <code>index.qmd</code> file in the editor. You should see the <strong>Preview</strong> button in the upper left corner of the editor. Click it to render <strong>the website</strong>. Alternatively, you can type <code>quarto render</code> into the terminal.</p>
 <p>You should see in the terminal window what Quarto is doing. It is not only rendering the current open <code>.qmd</code> file, but instead all files that are part of this project - which is a Quarto website.</p>
 <p>You will likely get an error message during rendering, telling you about missing R packages. Install those packages as needed. Once rendering works without errors and is complete, you should see the website preview in the Viewer pane, or your browser (depending on your settings). If it is in the Viewer pane and you want to see it in your browser, click the <strong>Open in Browser</strong> button (the box with an arrow pointing out of it, in the upper right of the Viewer pane).</p>
 </section>
 <section id="quarto-content-creation" class="level2">
 <h2 class="anchored" data-anchor-id="quarto-content-creation">Quarto content creation</h2>
 <p>The <code>index.qmd</code> file is the main landing page for your website. Change the text however you want to. What you are writing here is Markdown, so now would be a good time to check out some of the Markdown resources and play with them. The <a href="https://quarto.org/docs/authoring/markdown-basics.html">Markdown basics</a> section of the Quarto guide might be helpful - or any of the other many Markdown resources available online.</p>
-<p>Also recall that you can switch between <code>Source</code> and <code>Visual</code> view in the editor by clicking on those buttons at the top of the editor window. It’s a good idea to switch back and forth to learn how certain graphical elements look like in plain text formatting. You’ll likely be using a mix of visual and source view a lot.</p>
+<p>Also recall that you can switch between <strong>Source</strong> and <strong>Visual</strong> view in the editor by clicking on those buttons at the top of the editor window. It’s a good idea to switch back and forth to learn how certain graphical elements look in plain text formatting. You’ll likely be using a mix of visual and source view a lot.</p>
 <p>Next, open <code>aboutme.qmd</code> and write some text introducing yourself, as follows:</p>
 <ul>
-<li>Talk a bit about yourself, your background, training, research interests. Let us know what kind of statistics, modeling, programming, data analysis experience you already have. I’d also be curious to know what you most hope to learn in this course. And then tell us some quirky/interesting/curious thing about you.</li>
+<li>Talk a bit about yourself, your background, training, research interests. What kind of statistics, modeling, programming, data analysis experience do you have? And what is a quirky/interesting/curious thing about you?</li>
 <li>Include a picture of yourself. To do so, place the picture in the repository and link it from the Quarto file.</li>
 <li>Include a link to a picture/video/website/etc. The linked material should be somehow related to data analysis. Find something that you think is really cool/interesting/weird/etc. Provide a few explanatory sentences.</li>
 <li>If you want, feel free to get creative and include other things, e.g., you can try to include a table or a video or any other elements you want to explore.</li>
@@ -301,28 +301,28 @@ Read the text transcript: [Text transcript](portfolio-creation-transcript.md)
 <li><p>It is possible to change the look of your website. Full styling requires some knowledge of CSS/HTML. We won’t get into this. But we’ll explore a quick way to change the look. Replace <code>theme</code> with a different one. <a href="https://quarto.org/docs/output-formats/html-themes.html">Many themes are available</a>. Try some, see how things change. You can also change the highlight scheme. For further styling, you can put custom CSS code into the <code>styles.css</code> file. We won’t do this here, but feel free to explore on your own. There are lots of examples available online that you can use as a starting point.</p></li>
 </ul>
 <div class="warning">
-<p>YAML (which is the format of <code>_quarto.yml</code>) is VERY finicky when it comes to formatting. You need to have exactly the right number of empty spaces. If you ever change a YAML file and you get a weird error message when trying to rebuild your website, it’s likely because some minor formatting is wrong, e.g.&nbsp;an empty space is missing or there is one too many of them. Just keep that in mind. Positron usually gives you a warning in the <code>Problems</code> tab.</p>
+<p>YAML (which is the format of <code>_quarto.yml</code>) is VERY finicky when it comes to formatting. You need to have the correct indentation. If you ever change a YAML file and you get a weird error message when trying to rebuild your website, it’s likely because some minor formatting is wrong, e.g.&nbsp;a line is indented by too few or too many spaces. Just keep that in mind. Positron usually gives you a warning in the <strong>Problems</strong> tab.</p>
 </div>
 </section>
 <section id="sending-updates-to-github" class="level2">
 <h2 class="anchored" data-anchor-id="sending-updates-to-github">Sending updates to GitHub</h2>
-<p>Once you are happy with your updates, or if you want to take a break, make sure to commit and push your updates to your remote repository on GitHub.com.</p>
+<p>Once you are happy with your updates, or if you want to take a break, make sure to commit and push your updates to your remote repository on GitHub.</p>
 </section>
 <section id="making-the-website-public" class="level2">
 <h2 class="anchored" data-anchor-id="making-the-website-public">Making the website public</h2>
-<p>So far, we just have a GitHub repository on your computer and on GitHub.com that contains the files for your website. When you render the website locally, it is created by Quarto and placed into the <code>docs</code> folder. This is what you see when you do the preview in the Viewer window or the browser.</p>
-<p>But the website itself is not yet publicly hosted. This is where GitHub has a very convenient feature that makes this very easy. It allows you to turn your repository into a public website with its <strong>GitHub Pages</strong> feature. To turn on GitHub Pages, go to your repository on github.com. At the top of the website for your repository, you should see a <code>Settings</code> button. Click on it and then on the left menu, find the <code>Pages</code> section. In the <code>Branch</code> section, switch <code>none</code> to <code>main</code> and folder as <code>/docs</code>. Click <code>Save</code>.</p>
+<p>So far, we just have a GitHub repository on your computer and on GitHub that contains the files for your website. When you render the website locally, it is created by Quarto and placed into the <code>docs</code> folder. This is what you see when you do the preview in the Viewer window or the browser.</p>
+<p>But the website itself is not yet publicly hosted. This is where GitHub has a very convenient feature that makes this very easy. It allows you to turn your repository into a public website with its <strong>GitHub Pages</strong> feature. To turn on GitHub Pages, go to your repository on GitHub. At the top of the website for your repository, you should see <strong>Settings</strong>. Choose <strong>Settings → Pages</strong>. Under <strong>Branch</strong>, select <code>main</code> and <code>/docs</code>, then click <strong>Save</strong>.</p>
 <p>This should now have turned on your website. GitHub is now taking everything inside the <code>docs</code> folder, which was created by Quarto when you rendered the website, and is now hosting it as a public website.</p>
-<p>To see your public website, go to its URL, which has the form <code>https://username.github.io/FirstnameLastname-portfolio/</code>. It might take several seconds before the page is available, if you get a ‘not found’ error, wait a bit and try again. If everything works, your website is now public!</p>
-<p>You might have noticed that all the files that contain the content of your new website live on the domain <code>github.com</code>, while your shiny new website lives at the domain <code>github.io</code>. This is how GitHub Pages work. It takes files from your repository and turns them into a website with a distinct URL. Those files can either be in the main repository folder or in a subfolder (<code>/docs</code> for our setup). Your website URL and your repository URL are distinct. All GitHub actions, like pushing, pulling, cloning, etc. are done with <strong>the repository</strong> on the <code>github.com</code> domain. The <code>github.io</code> domain is only there to display websites.</p>
+<p>To see your public website, go to its URL, which has the form <code>https://username.github.io/FirstnameLastname-portfolio/</code>. It might take several seconds before the page is available. If you see a “not found” error, wait a bit and try again. If everything works, your website is now public!</p>
+<p>You might have noticed that all the files that contain the content of your new website live on the domain <code>github.com</code>, while your shiny new website lives at the domain <code>github.io</code>. This is how GitHub Pages works. It takes files from your repository and turns them into a website with a distinct URL. Those files can either be in the main repository folder or in a subfolder (<code>/docs</code> for our setup). Your website URL and your repository URL are distinct. All GitHub actions, like pushing, pulling, cloning, etc. are done with <strong>the repository</strong> on the <code>github.com</code> domain. The <code>github.io</code> domain is only there to display websites.</p>
 </section>
 <section id="update-your-repository-readme-file" class="level2">
-<h2 class="anchored" data-anchor-id="update-your-repository-readme-file">Update your repository README file</h2>
-<p>To allow quick switching between your repository and the website created from that repository, we’ll add that information to the repository README file. Open the README.md file. This file does not show on your website, but it is what people see if they land at your GitHub repository (i.e.&nbsp;if they visit <code>https://github.com/githubusername/FirstnameLastname-portfolio</code>). Add text and a link to the README that points users to the URL for your new website. Something like this:</p>
+<h2 class="anchored" data-anchor-id="update-your-repository-readme-file">Update your repository’s <code>README.md</code> file</h2>
+<p>To allow quick switching between your repository and the website created from that repository, we’ll add that information to the repository’s <code>README.md</code> file. Open the <code>README.md</code> file. This file does not show on your website, but it is what people see if they land at your GitHub repository (i.e.&nbsp;if they visit <code>https://github.com/githubusername/FirstnameLastname-portfolio</code>). Add a link to <code>README.md</code> that points to your new website. Replace <code>username</code> and <code>FirstnameLastname-portfolio</code> in this example with your own GitHub username and repository name.</p>
 <pre class="verbatim"><code>[Here is the link to the website for this repository](https://username.github.io/FirstnameLastname-portfolio/)</code></pre>
 <p>You’ve done the reverse above in your Quarto YAML file. This now allows users to quickly go from your GitHub repository to your website and the reverse.</p>
-<p>Make any other edits to the README you like. Once done with edits, remember to commit and push.</p>
-<p>Visit your GitHub repository page to see your updated README file and test that the link works. Also check that the link in the top right corner of your website (the GitHub icon) takes you back to your repository.</p>
+<p>Make any other edits to <code>README.md</code> you like. Once done with edits, remember to commit and push.</p>
+<p>Visit your GitHub repository page to see your updated <code>README.md</code> file and test that the link works. Also check that the link in the top right corner of your website (the GitHub icon) takes you back to your repository.</p>
 <p>If you find anything not yet working, make edits, re-render the website with Quarto, then commit and push everything.</p>
 </section>
 </section>
@@ -333,14 +333,63 @@ Read the text transcript: [Text transcript](portfolio-creation-transcript.md)
 </section>
 <!-- end unit-summary div -->
 <section id="further-resources" class="level1 unit-resources">
-<h1>Further Resources</h1>
-<ul>
-<li><a href="https://jadeyryan.com/blog/2024-02-19_beginner-quarto-netlify/">A beginner’s guide to building a simple website with Quarto &amp; Netlify</a> by Jadey Ryan is a potentially good resource. Her instructions are very detailed. She uses RStudio instead of Positron, and doesn’t use GitHub but instead uses Netlify for hosting. Still, a lot of the information is relevant and possibly useful.</li>
-</ul>
+<h1>Further resources</h1>
+<p><a href="https://jadeyryan.com/blog/2024-02-19_beginner-quarto-netlify/">A beginner’s guide to building a simple website with Quarto &amp; Netlify</a> by Jadey Ryan is a potentially good resource. Her instructions are very detailed. She uses RStudio instead of Positron, and doesn’t use GitHub but instead uses Netlify for hosting. Still, a lot of the information is relevant and possibly useful.</p>
 </section>
 <!-- end unit-resources div -->
 <section id="test-yourself" class="level1 unit-quiz">
 <h1>Test yourself</h1>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Which repository template is used to start the portfolio project?</p>
+<div id="webex-3bb0830eadece26b848a881530f12ead" class="webex-radiogroup" data-answer="aFJOABQCHFU8">
+<label><input type="radio" autocomplete="off" name="3bb0830eadece26b848a881530f12ead"><span>A random empty repository</span></label><label><input type="radio" autocomplete="off" name="3bb0830eadece26b848a881530f12ead"><span>The Quarto source code repository</span></label><label><input type="radio" autocomplete="off" name="3bb0830eadece26b848a881530f12ead"><span>The <code>online-portfolio-template</code> on GitHub</span></label><label><input type="radio" autocomplete="off" name="3bb0830eadece26b848a881530f12ead"><span>A private template created on your local machine</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>The unit uses the <code>online-portfolio-template</code> repository on GitHub.</p>
+<ul>
+<li>False</li>
+<li>False</li>
+<li>True</li>
+<li>False</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>How do you publish the Quarto site with GitHub Pages in this setup?</p>
+<div id="webex-5aebf9b9c05650762e93cd6555f80959" class="webex-radiogroup" data-answer="blFJU0oJTgk+">
+<label><input type="radio" autocomplete="off" name="5aebf9b9c05650762e93cd6555f80959"><span>Enable Pages from the <code>gh-pages</code> branch only</span></label><label><input type="radio" autocomplete="off" name="5aebf9b9c05650762e93cd6555f80959"><span>Set Pages to serve from the <code>main</code> branch and <code>/docs</code> folder</span></label><label><input type="radio" autocomplete="off" name="5aebf9b9c05650762e93cd6555f80959"><span>Upload the site manually to github.io</span></label><label><input type="radio" autocomplete="off" name="5aebf9b9c05650762e93cd6555f80959"><span>Add a Netlify config file only</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>The site is published by serving the <code>/docs</code> folder from the main branch in GitHub Pages.</p>
+<ul>
+<li>False</li>
+<li>True</li>
+<li>False</li>
+<li>False</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>Where do you update the website title and repository URL for a Quarto site?</p>
+<div id="webex-a7e90cf14e12f286a6a911fa5fea1439" class="webex-radiogroup" data-answer="OgdJCRxTSgBp">
+<label><input type="radio" autocomplete="off" name="a7e90cf14e12f286a6a911fa5fea1439"><span>In the <code>README.md</code> file only</span></label><label><input type="radio" autocomplete="off" name="a7e90cf14e12f286a6a911fa5fea1439"><span>In a file named <code>aboutme.qmd</code></span></label><label><input type="radio" autocomplete="off" name="a7e90cf14e12f286a6a911fa5fea1439"><span>In <code>styles.css</code></span></label><label><input type="radio" autocomplete="off" name="a7e90cf14e12f286a6a911fa5fea1439"><span>In the <code>_quarto.yml</code> configuration file</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>The site title and repository URL are configured in _quarto.yml.</p>
+<ul>
+<li>False</li>
+<li>False</li>
+<li>False</li>
+<li>True</li>
+</ul>
+</div>
+</div>
 </section>
 <!-- end unit-quiz div -->
 <section id="practice" class="level1 unit-exercise">
@@ -1929,13 +1978,13 @@ window.onload = function() {
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../../../courses/fc6-portfolio-creation/portfolio-introduction/portfolio-introduction.html" class="pagination-link" aria-label="Online portfolio introduction">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Online portfolio introduction</span>
+      <a href="../../../courses/fc6-portfolio-creation/portfolio-introduction/portfolio-introduction.html" class="pagination-link" aria-label="Introduction to online portfolios">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Introduction to online portfolios</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../../../courses/fc6-portfolio-creation/portfolio-resources/portfolio-resources.html" class="pagination-link" aria-label="Further Resources">
-        <span class="nav-page-text">Further Resources</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../../../courses/fc6-portfolio-creation/portfolio-resources/portfolio-resources.html" class="pagination-link" aria-label="Further portfolio resources">
+        <span class="nav-page-text">Further portfolio resources</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

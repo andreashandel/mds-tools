@@ -8,7 +8,7 @@
 
 <meta name="description" content="Short introductory courses that cover some modeling and data science tools.">
 
-<title>R tidyverse, tidymodels and more – Modeling and Data Science Tools</title>
+<title>R tidyverse, tidymodels, and more – Modeling and Data Science (MDS) Tools</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -82,9 +82,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-ece7acc73b4709bdef635789fc0be26f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-ad6b7f926867330c24d70cc4c20dcef2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -131,7 +131,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <img src="../../../assets/images/mds-tools-logo-small.png" alt="MDS Tools logo" class="navbar-logo dark-content">
     </a>
     <a class="navbar-brand" href="../../../index.html">
-    <span class="navbar-title">Modeling and Data Science Tools</span>
+    <span class="navbar-title">Modeling and Data Science (MDS) Tools</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -155,7 +155,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../../courses/fc2a-intro-r/r-tidyverse/r-tidyverse.html">R tidyverse, tidymodels and more</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../../courses/fc2a-intro-r/r-tidyverse/r-tidyverse.html">R tidyverse, tidymodels, and more</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -176,7 +176,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc2a-intro-r/intro-r-toc.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">TOC: A brief introduction to R</span></a>
+ <span class="menu-text">Course content</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -188,7 +188,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc2a-intro-r/r-install-setup/r-install-setup.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">R Installation and Setup</span></a>
+ <span class="menu-text">R installation and setup</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -200,31 +200,31 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc2a-intro-r/r-coding-basics/r-coding-basics.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Basics of Coding in R</span></a>
+ <span class="menu-text">Basics of coding in R</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc2a-intro-r/r-packages/r-packages.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">R Packages</span></a>
+ <span class="menu-text">R packages</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc2a-intro-r/r-tidyverse/r-tidyverse.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">R tidyverse, tidymodels and more</span></a>
+ <span class="menu-text">R tidyverse, tidymodels, and more</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc2a-intro-r/r-coding-tips/r-coding-tips.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">R Coding Tips</span></a>
+ <span class="menu-text">R coding tips</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc2a-intro-r/r-further-resources/r-further-resources.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Further R Resources</span></a>
+ <span class="menu-text">Further R resources</span></a>
   </div>
 </li>
     </ul>
@@ -248,7 +248,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#coding-style-comment" id="toc-coding-style-comment" class="nav-link" data-scroll-target="#coding-style-comment">Coding style comment</a></li>
   </ul></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a></li>
-  <li><a href="#further-resources" id="toc-further-resources" class="nav-link" data-scroll-target="#further-resources">Further Resources</a></li>
+  <li><a href="#further-resources" id="toc-further-resources" class="nav-link" data-scroll-target="#further-resources">Further resources</a></li>
   <li><a href="#test-yourself" id="toc-test-yourself" class="nav-link" data-scroll-target="#test-yourself">Test yourself</a></li>
   <li><a href="#practice" id="toc-practice" class="nav-link" data-scroll-target="#practice">Practice</a></li>
   </ul>
@@ -259,7 +259,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">R tidyverse, tidymodels and more</h1>
+<h1 class="title">R tidyverse, tidymodels, and more</h1>
 </div>
 
 
@@ -312,7 +312,7 @@ View the slide deck for this unit: [Slides](r-tidyverse-slides.qmd){target="_bla
 <!-- end unit-slides div -->
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 
@@ -321,7 +321,7 @@ Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 <!-- end unit-transcript div -->
 <section id="reading" class="level1 unit-reading">
 <h1>Reading</h1>
-<p>In the prior unit, we discussed R packages, what they are and how to install them. This unit focuses on a few R collections of packages that are widely used for modeling and data science work.</p>
+<p>In the prior unit, we discussed R packages, what they are and how to install them. This unit focuses on a few collections of R packages that are widely used for modeling and data science work.</p>
 <section id="tidyverse-r-packages" class="level2">
 <h2 class="anchored" data-anchor-id="tidyverse-r-packages">tidyverse R packages</h2>
 <p>Maybe the most widely used collection of R packages is the <a href="https://tidyverse.org/"><code>tidyverse</code></a>. The tidyverse is a collection of R packages that share common design philosophies and are designed to work together seamlessly. If you want to learn more about the principles of those packages, you can read this <a href="https://tidyverse.tidyverse.org/articles/manifesto.html">short manifesto</a> written by Hadley Wickham. Some of what he writes might not be fully understandable to you (e.g., functional programming or pipes), but you should get the overall idea. For our purpose, the important aspects to remember are that the tidyverse is a collection of R packages that are all structured similarly (from a user perspective). They work together to help you turn messy data into data that is ready for analysis. In general, packages inside the tidyverse focus on data cleaning, processing, and visualization.</p>
@@ -336,7 +336,7 @@ Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>         <span class="fu">fct_lump</span>() <span class="sc">%&gt;%</span></span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>         <span class="fu">mutate</span>() <span class="sc">%&gt;%</span> ...</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>The idea is that you pipe the results from one operation into the next, and thus potentially build a long chain of commands. That style of coding makes it often quite easy to understand what the code is doing. For instance in the example code above, you first filter the data based on some row values, then select some columns, then combine some factor variable, then mutate a variable into a new one, and so on.</p>
-<p>The problem, especially when you start out, is that things can (and will) go wrong at some of those steps, and it’s difficult to figure out where the problem is. At least when starting out, it is in my opinion often better to save the result of some cleaning operation as a new intermediate variable. That lets you more easily check for bugs, and to see how the data changed from step to step and if it does what you think it should. So instead of using a long chain of pipes, you can write the code like so:</p>
+<p>The problem, especially when you start out, is that things can (and will) go wrong at some of those steps, and it’s difficult to figure out where the problem is. At least when starting out, it is in my opinion often better to save the result of some cleaning operation as a new intermediate variable. That makes it easier to check for bugs and see how the data changed from step to step and whether each step did what you expected. So instead of using a long chain of pipes, you can write the code like so:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>dat_small1 <span class="ot">&lt;-</span> data <span class="sc">%&gt;%</span> <span class="fu">filter</span>()</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>dat_small2 <span class="ot">&lt;-</span> dat_small1 <span class="sc">%&gt;%</span> <span class="fu">select</span>()</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>dat_small3 <span class="ot">&lt;-</span> dat_small2 <span class="sc">%&gt;%</span> <span class="fu">fct_lump</span>()</span>
@@ -372,7 +372,7 @@ Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 </section>
 <!-- end unit-summary div -->
 <section id="further-resources" class="level1 unit-resources">
-<h1>Further Resources</h1>
+<h1>Further resources</h1>
 <ul>
 <li>The book <a href="https://r4ds.had.co.nz/">R for Data Science</a> by Hadley Wickham and Garrett Grolemund provides a comprehensive introduction to the tidyverse and its applications in data science.</li>
 <li>The <a href="https://www.tidyverse.org/learn/">learn section of the tidyverse website</a> lists further useful resources.</li>
@@ -385,8 +385,8 @@ Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Why might you install only the specific tidyverse packages you need instead of the full bundle?</p>
-<div id="webex-8d2626a9e6f83954b3a64b793f5ff683" class="webex-radiogroup" data-answer="Y1QeBx4GTQk4">
-<label><input type="radio" autocomplete="off" name="8d2626a9e6f83954b3a64b793f5ff683"><span>Installing the full tidyverse prevents you from using base R</span></label><label><input type="radio" autocomplete="off" name="8d2626a9e6f83954b3a64b793f5ff683"><span>Smaller installs can be faster and avoid pulling in packages you won’t use</span></label><label><input type="radio" autocomplete="off" name="8d2626a9e6f83954b3a64b793f5ff683"><span>The full tidyverse does not work on Windows</span></label><label><input type="radio" autocomplete="off" name="8d2626a9e6f83954b3a64b793f5ff683"><span>Installing individual packages disables the pipe</span></label>
+<div id="webex-d47d95e13bf38abd8f4de2467f9c37a9" class="webex-radiogroup" data-answer="PwQbVRUFSQFu">
+<label><input type="radio" autocomplete="off" name="d47d95e13bf38abd8f4de2467f9c37a9"><span>Installing the full tidyverse prevents you from using base R</span></label><label><input type="radio" autocomplete="off" name="d47d95e13bf38abd8f4de2467f9c37a9"><span>Smaller installs can be faster and avoid pulling in packages you won’t use</span></label><label><input type="radio" autocomplete="off" name="d47d95e13bf38abd8f4de2467f9c37a9"><span>The full tidyverse does not work on Windows</span></label><label><input type="radio" autocomplete="off" name="d47d95e13bf38abd8f4de2467f9c37a9"><span>Installing individual packages disables the pipe</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -402,8 +402,8 @@ Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>How does the base pipe <code>|&gt;</code> relate to the magrittr pipe <code>%&gt;%</code>?</p>
-<div id="webex-e0c62c67b38106a23f64d0adcf248fb9" class="webex-radiogroup" data-answer="PgBPBh5SGgc/">
-<label><input type="radio" autocomplete="off" name="e0c62c67b38106a23f64d0adcf248fb9"><span>They are unrelated and can’t be used for the same tasks</span></label><label><input type="radio" autocomplete="off" name="e0c62c67b38106a23f64d0adcf248fb9"><span><code>%&gt;%</code> works only in Python, while <code>|&gt;</code> is for R</span></label><label><input type="radio" autocomplete="off" name="e0c62c67b38106a23f64d0adcf248fb9"><span>Both pipes pass the left-hand value forward; <code>|&gt;</code> is built into base R</span></label><label><input type="radio" autocomplete="off" name="e0c62c67b38106a23f64d0adcf248fb9"><span><code>|&gt;</code> automatically loads all tidyverse packages</span></label>
+<div id="webex-4a6abd848d2e5cf53521d72e56467aba" class="webex-radiogroup" data-answer="b1EaUU5VFARl">
+<label><input type="radio" autocomplete="off" name="4a6abd848d2e5cf53521d72e56467aba"><span>They are unrelated and can’t be used for the same tasks</span></label><label><input type="radio" autocomplete="off" name="4a6abd848d2e5cf53521d72e56467aba"><span><code>%&gt;%</code> works only in Python, while <code>|&gt;</code> is for R</span></label><label><input type="radio" autocomplete="off" name="4a6abd848d2e5cf53521d72e56467aba"><span>Both pipes pass the left-hand value forward; <code>|&gt;</code> is built into base R</span></label><label><input type="radio" autocomplete="off" name="4a6abd848d2e5cf53521d72e56467aba"><span><code>|&gt;</code> automatically loads all tidyverse packages</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -419,8 +419,8 @@ Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What is the focus of the tidymodels collection?</p>
-<div id="webex-b716558175ba755288005a509c2ab8c9" class="webex-radiogroup" data-answer="OQcdBhkEFAFq">
-<label><input type="radio" autocomplete="off" name="b716558175ba755288005a509c2ab8c9"><span>Building interactive web apps</span></label><label><input type="radio" autocomplete="off" name="b716558175ba755288005a509c2ab8c9"><span>Writing low-level C extensions</span></label><label><input type="radio" autocomplete="off" name="b716558175ba755288005a509c2ab8c9"><span>Modeling and machine learning workflows that fit well with tidyverse style</span></label><label><input type="radio" autocomplete="off" name="b716558175ba755288005a509c2ab8c9"><span>Replacing base R plotting functions</span></label>
+<div id="webex-b852c1ac0152f343bd6a0a0774a143c5" class="webex-radiogroup" data-answer="OQgZAk8ATVNt">
+<label><input type="radio" autocomplete="off" name="b852c1ac0152f343bd6a0a0774a143c5"><span>Building interactive web apps</span></label><label><input type="radio" autocomplete="off" name="b852c1ac0152f343bd6a0a0774a143c5"><span>Writing low-level C extensions</span></label><label><input type="radio" autocomplete="off" name="b852c1ac0152f343bd6a0a0774a143c5"><span>Modeling and machine learning workflows that fit well with tidyverse style</span></label><label><input type="radio" autocomplete="off" name="b852c1ac0152f343bd6a0a0774a143c5"><span>Replacing base R plotting functions</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -2026,13 +2026,13 @@ window.onload = function() {
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../../../courses/fc2a-intro-r/r-packages/r-packages.html" class="pagination-link" aria-label="R Packages">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">R Packages</span>
+      <a href="../../../courses/fc2a-intro-r/r-packages/r-packages.html" class="pagination-link" aria-label="R packages">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">R packages</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../../../courses/fc2a-intro-r/r-coding-tips/r-coding-tips.html" class="pagination-link" aria-label="R Coding Tips">
-        <span class="nav-page-text">R Coding Tips</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../../../courses/fc2a-intro-r/r-coding-tips/r-coding-tips.html" class="pagination-link" aria-label="R coding tips">
+        <span class="nav-page-text">R coding tips</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

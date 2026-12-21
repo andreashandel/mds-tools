@@ -8,7 +8,7 @@
 
 <meta name="description" content="Short introductory courses that cover some modeling and data science tools.">
 
-<title>Using R through Positron – Modeling and Data Science Tools</title>
+<title>Using R through Positron – Modeling and Data Science (MDS) Tools</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -82,9 +82,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-ece7acc73b4709bdef635789fc0be26f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-58536860fec2211dfe9f2d1254851e10.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-ad6b7f926867330c24d70cc4c20dcef2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -131,7 +131,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <img src="../../../assets/images/mds-tools-logo-small.png" alt="MDS Tools logo" class="navbar-logo dark-content">
     </a>
     <a class="navbar-brand" href="../../../index.html">
-    <span class="navbar-title">Modeling and Data Science Tools</span>
+    <span class="navbar-title">Modeling and Data Science (MDS) Tools</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -176,7 +176,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc2a-intro-r/intro-r-toc.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">TOC: A brief introduction to R</span></a>
+ <span class="menu-text">Course content</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -188,7 +188,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc2a-intro-r/r-install-setup/r-install-setup.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">R Installation and Setup</span></a>
+ <span class="menu-text">R installation and setup</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -200,31 +200,31 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc2a-intro-r/r-coding-basics/r-coding-basics.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Basics of Coding in R</span></a>
+ <span class="menu-text">Basics of coding in R</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc2a-intro-r/r-packages/r-packages.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">R Packages</span></a>
+ <span class="menu-text">R packages</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc2a-intro-r/r-tidyverse/r-tidyverse.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">R tidyverse, tidymodels and more</span></a>
+ <span class="menu-text">R tidyverse, tidymodels, and more</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc2a-intro-r/r-coding-tips/r-coding-tips.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">R Coding Tips</span></a>
+ <span class="menu-text">R coding tips</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../../courses/fc2a-intro-r/r-further-resources/r-further-resources.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Further R Resources</span></a>
+ <span class="menu-text">Further R resources</span></a>
   </div>
 </li>
     </ul>
@@ -249,7 +249,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#more-features" id="toc-more-features" class="nav-link" data-scroll-target="#more-features">More features</a></li>
   </ul></li>
   <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a></li>
-  <li><a href="#further-resources" id="toc-further-resources" class="nav-link" data-scroll-target="#further-resources">Further Resources</a></li>
+  <li><a href="#further-resources" id="toc-further-resources" class="nav-link" data-scroll-target="#further-resources">Further resources</a></li>
   <li><a href="#test-yourself" id="toc-test-yourself" class="nav-link" data-scroll-target="#test-yourself">Test yourself</a></li>
   <li><a href="#practice" id="toc-practice" class="nav-link" data-scroll-target="#practice">Practice</a></li>
   </ul>
@@ -312,7 +312,7 @@ View the slide deck for this unit: [Slides](r-positron-slides.qmd){target="_blan
 <!-- end unit-slides div -->
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](r-positron-transcript.md)
 
@@ -323,7 +323,7 @@ Read the text transcript: [Text transcript](r-positron-transcript.md)
 <h1>Reading</h1>
 <section id="positron-and-projects" class="level2">
 <h2 class="anchored" data-anchor-id="positron-and-projects">Positron and projects</h2>
-<p>Open your project folder as a workspace in Positron. For a refresher, see the <a href="../../../courses/fc1-intro-positron/positron-projects/positron-projects.html">Positron Projects unit</a>.</p>
+<p>Open your project folder as a workspace in Positron. For a refresher, see the Positron projects unit in <em>A brief introduction to Positron</em>.</p>
 </section>
 <section id="writing-r-code-in-positron" class="level2">
 <h2 class="anchored" data-anchor-id="writing-r-code-in-positron">Writing R code in Positron</h2>
@@ -342,20 +342,20 @@ Read the text transcript: [Text transcript](r-positron-transcript.md)
 <p>R gives you two main options for running code. One is interactively, line by line. That is useful for quick testing and exploring. The other option is to fully run scripts. This is the preferred way for any real project and coding work. It is good to get used to this way of executing code right away. The next step before running the small R script you just created is to save it. Choose <strong>File → Save As</strong> and save it in your workspace with a <code>.R</code> extension, for example <code>test-script.R</code>.</p>
 <p>If Positron was ‘just an editor’, we would now have to switch over to R and run the code there. But with an IDE, we can do it all in one place. You should see a small triangle symbol in the top right corner of the editor. Press it to run the code. This will open the R console in the bottom window, execute the ‘source’ command to run the code, and show the resulting plot in the bottom right window. In the top right window, you can also see the variables that were generated. Look in the <strong>Console</strong> below the Editor for the command Positron ran, such as <code>source("path/to/your/test-script.R")</code>. As a general rule, anything you can do by pressing buttons inside Positron is also possible by typing commands into the R session console or the terminal.</p>
 <p>Let’s say you want to have a line instead of circles for the plot but don’t remember the command. In the R console, you can type <code>?plot</code> to call the help file for the <code>plot</code> function, which will show in a separate pane.</p>
-<p>Once you have found what you need, change your code so it says <code>plot(x,y,type='l')</code> and run again. This time, instead of pressing the ‘run’ button, try to execute the code one line at a time. You can do that by starting in the first line and pressing <code>Ctrl/Cmd + Enter</code>. You should see the code execute in the R Console below the Editor. Try that with each of the lines of code in your script. Note that you usually need to execute code in order. Try that. Go to the R console and hit that circle icon that says “Restart R”. This clears out the previously created <code>x</code> and <code>y</code> objects. Now go into the second line of your code <code>y &lt;- x^2</code> and try to run it with <code>Ctrl/Cmd + Enter</code>. You should see an error message in the R console, because <code>x</code> does not exist yet. Go back to the first line and run it, then go back to the second line and run it again. This time it should work.</p>
+<p>Once you have found what you need, change your code so it says <code>plot(x,y,type='l')</code> and run again. This time, instead of pressing the ‘run’ button, try to execute the code one line at a time. You can do that by starting in the first line and pressing <strong>Ctrl+Enter</strong> on Windows or Linux or <strong>Cmd+Enter</strong> on macOS. You should see the code execute in the R Console below the Editor. Try that with each of the lines of code in your script. Note that you usually need to execute code in order. Try that. Go to the R console and hit that circle icon that says <strong>Restart R</strong>. This clears out the previously created <code>x</code> and <code>y</code> objects. Now go into the second line of your code <code>y &lt;- x^2</code> and try to run it with <strong>Ctrl+Enter</strong> or <strong>Cmd+Enter</strong>. You should see an error message in the R console, because <code>x</code> does not exist yet. Go back to the first line and run it, then go back to the second line and run it again. This time it should work.</p>
 <p>Once you ran your new code, you will see the new plot show up. You should also see that the old plot is still there, you can go back to it with the arrows above the plot. The menu above the plot also allows you to save any of them, and do other things.</p>
 <p>It is generally not advised to run code manually/interactively, or save plots through the GUI. For any real project work, you should always run full scripts. That way, you ensure that everything is executed in the right order and that all dependencies are met. This also makes your project reproducible. You should get used to the approach of running your code with the <code>source()</code> command.</p>
 <p>That said, for exploring and testing, these iterative and manual steps are often needed and useful, and having all these features in one location makes some of these coding, modeling and data science tasks much more efficient.</p>
 </section>
 <section id="debugging-r-code-in-positron" class="level2">
 <h2 class="anchored" data-anchor-id="debugging-r-code-in-positron">Debugging R code in Positron</h2>
-<p>As you just saw, if something went wrong running the script, you would see an error message in that console. Positron is trying to help you avoid bugs. Let’s look at a few features. Replace one of the round parentheses <code>(</code> with a square bracket <code>[</code>. As you do so, you should see the <code>Problems</code> tab go from <em>No problems detected</em> to a statement about what is wrong. Sometimes these statements are more informative, sometimes less. But it does tell you where in your code something looks off, so you can inspect and fix. You will also notice that the syntax highlighting of the code changed to show where the mistake is.</p>
+<p>As you just saw, if something went wrong running the script, you would see an error message in that console. Positron is trying to help you avoid bugs. Let’s look at a few features. Replace one of the round parentheses <code>(</code> with a square bracket <code>[</code>. As you do so, you should see the <strong>Problems</strong> tab go from <em>No problems detected</em> to a statement about what is wrong. Sometimes these statements are more informative, sometimes less. But it does tell you where in your code something looks off, so you can inspect and fix. You will also notice that the syntax highlighting of the code changed to show where the mistake is.</p>
 <p>Let’s for now ignore the warning. Save the file again and try to run it. You can run it again as before by clicking the triangle button. Or you can go into the R console, use the arrow up button to pull up the last command, which should be the <code>source...</code> statement, and hit enter to re-execute. You should see an error message appear in the console. You will also see a <code>Show Traceback</code> option. Click on it, and something maybe not too informative will show. What traceback means is it tries to figure out where exactly the error happened. For a simple script like the one we are running, this doesn’t provide more information than the error message itself. But once you start writing more complex code, it is quite often the case that your script calls some function which calls another function,… And then it’s often tricky to figure out where the error occurred and how it got triggered. The <code>Traceback</code> information is often helpful.</p>
 <p>If you haven’t done so yet, fix the error and run the script again to make sure it works.</p>
 </section>
 <section id="code-formatting" class="level2">
 <h2 class="anchored" data-anchor-id="code-formatting">Code formatting</h2>
-<p>Positron gives you syntax highlighting, which is very useful for reading and writing code. For instance it makes it much easier to ensure that for every open <code>(</code> or <code>{</code> you have a matching <code>)</code> or <code>}</code>. Another nice feature of Positron is that it comes pre-configured with the <code>air</code> formatter which automatically formats code in a way that makes it easier to read. In general, whenever you save your file, it will reformat whatever you wrote to make it follow a certain structure. If you are an advanced coder and/or have your own style, maybe you don’t want this extra help. But it’s very useful for novice coders, it really makes code easier to read.</p>
+<p>Positron gives you syntax highlighting, which is very useful for reading and writing code. For instance it makes it much easier to ensure that for every open <code>(</code> or <code>{</code> you have a matching <code>)</code> or <code>}</code>. Another nice feature of Positron is that it comes pre-configured with the Air formatter which automatically formats code in a way that makes it easier to read. In general, whenever you save your file, it will reformat whatever you wrote to make it follow a certain structure. If you are an advanced coder and/or have your own style, maybe you don’t want this extra help. But it’s very useful for novice coders, it really makes code easier to read.</p>
 </section>
 <section id="more-features" class="level2">
 <h2 class="anchored" data-anchor-id="more-features">More features</h2>
@@ -369,10 +369,8 @@ Read the text transcript: [Text transcript](r-positron-transcript.md)
 </section>
 <!-- end unit-summary div -->
 <section id="further-resources" class="level1 unit-resources">
-<h1>Further Resources</h1>
-<ul>
-<li>The Positron website has a brief <a href="https://positron.posit.co/guide-r.html">R in Positron Tutorial</a>.</li>
-</ul>
+<h1>Further resources</h1>
+<p>The Positron website has a brief <a href="https://positron.posit.co/guide-r.html">R in Positron Tutorial</a>.</p>
 </section>
 <!-- end unit-resources div -->
 <section id="test-yourself" class="level1 unit-quiz">
@@ -380,8 +378,8 @@ Read the text transcript: [Text transcript](r-positron-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What is the recommended way to execute R code for a real project in Positron?</p>
-<div id="webex-64ed7cf68f5ef42eabbe97ebd4bcfd36" class="webex-radiogroup" data-answer="bQRJVBtSSgZl">
-<label><input type="radio" autocomplete="off" name="64ed7cf68f5ef42eabbe97ebd4bcfd36"><span>Run individual lines in random order from the console</span></label><label><input type="radio" autocomplete="off" name="64ed7cf68f5ef42eabbe97ebd4bcfd36"><span>Keep code in the console history without saving it</span></label><label><input type="radio" autocomplete="off" name="64ed7cf68f5ef42eabbe97ebd4bcfd36"><span>Save the script and run the whole file via <code>Source R File</code> (or <code>source()</code>)</span></label><label><input type="radio" autocomplete="off" name="64ed7cf68f5ef42eabbe97ebd4bcfd36"><span>Only rerun the few lines you most recently edited</span></label>
+<div id="webex-d742ac8b889c8d4ff77b73f44e6f62b5" class="webex-radiogroup" data-answer="PwcYAk1SFFJl">
+<label><input type="radio" autocomplete="off" name="d742ac8b889c8d4ff77b73f44e6f62b5"><span>Run individual lines in random order from the console</span></label><label><input type="radio" autocomplete="off" name="d742ac8b889c8d4ff77b73f44e6f62b5"><span>Keep code in the console history without saving it</span></label><label><input type="radio" autocomplete="off" name="d742ac8b889c8d4ff77b73f44e6f62b5"><span>Save the script and run the whole file via <code>Source R File</code> (or <code>source()</code>)</span></label><label><input type="radio" autocomplete="off" name="d742ac8b889c8d4ff77b73f44e6f62b5"><span>Only rerun the few lines you most recently edited</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -397,8 +395,8 @@ Read the text transcript: [Text transcript](r-positron-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>When a mismatched bracket triggers a message in the <code>Problems</code> tab and changes the syntax highlighting, what should you do?</p>
-<div id="webex-58eeecb084a830ff979deb34f315c292" class="webex-radiogroup" data-answer="bghJVElTTgBl">
-<label><input type="radio" autocomplete="off" name="58eeecb084a830ff979deb34f315c292"><span>Ignore the warning and continue running the script</span></label><label><input type="radio" autocomplete="off" name="58eeecb084a830ff979deb34f315c292"><span>Check the highlighted location and fix the syntax before re-running</span></label><label><input type="radio" autocomplete="off" name="58eeecb084a830ff979deb34f315c292"><span>Reinstall R because the editor is corrupted</span></label><label><input type="radio" autocomplete="off" name="58eeecb084a830ff979deb34f315c292"><span>Close Positron and hope the message disappears on restart</span></label>
+<div id="webex-39976cb8a44a90a76e44d56ce45d3506" class="webex-radiogroup" data-answer="aAkVBhpTTgg8">
+<label><input type="radio" autocomplete="off" name="39976cb8a44a90a76e44d56ce45d3506"><span>Ignore the warning and continue running the script</span></label><label><input type="radio" autocomplete="off" name="39976cb8a44a90a76e44d56ce45d3506"><span>Check the highlighted location and fix the syntax before re-running</span></label><label><input type="radio" autocomplete="off" name="39976cb8a44a90a76e44d56ce45d3506"><span>Reinstall R because the editor is corrupted</span></label><label><input type="radio" autocomplete="off" name="39976cb8a44a90a76e44d56ce45d3506"><span>Close Positron and hope the message disappears on restart</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -414,8 +412,8 @@ Read the text transcript: [Text transcript](r-positron-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>After restarting R, you run <code>y &lt;- x^2</code> before defining <code>x</code> and get an error. What does this tell you about running code?</p>
-<div id="webex-ef7ee316a974b430c15b0c734013d538" class="webex-radiogroup" data-answer="PlYbVUkDHQc8">
-<label><input type="radio" autocomplete="off" name="ef7ee316a974b430c15b0c734013d538"><span>It will still work because R fills in missing objects automatically</span></label><label><input type="radio" autocomplete="off" name="ef7ee316a974b430c15b0c734013d538"><span>It only fails when you use <code>Source R File</code> instead of the console</span></label><label><input type="radio" autocomplete="off" name="ef7ee316a974b430c15b0c734013d538"><span>It means the workspace keeps old objects even after a restart</span></label><label><input type="radio" autocomplete="off" name="ef7ee316a974b430c15b0c734013d538"><span>You need to run code in order; define <code>x</code> before using it in <code>y &lt;- x^2</code></span></label>
+<div id="webex-21c77e39dc840882177f6e5c810fe3b2" class="webex-radiogroup" data-answer="aQFPBxtVHwg5">
+<label><input type="radio" autocomplete="off" name="21c77e39dc840882177f6e5c810fe3b2"><span>It will still work because R fills in missing objects automatically</span></label><label><input type="radio" autocomplete="off" name="21c77e39dc840882177f6e5c810fe3b2"><span>It only fails when you use <code>Source R File</code> instead of the console</span></label><label><input type="radio" autocomplete="off" name="21c77e39dc840882177f6e5c810fe3b2"><span>It means the workspace keeps old objects even after a restart</span></label><label><input type="radio" autocomplete="off" name="21c77e39dc840882177f6e5c810fe3b2"><span>You need to run code in order; define <code>x</code> before using it in <code>y &lt;- x^2</code></span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -433,8 +431,8 @@ Read the text transcript: [Text transcript](r-positron-transcript.md)
 <section id="practice" class="level1 unit-exercise">
 <h1>Practice</h1>
 <ul>
-<li>Create a short script in Positron, save it, and run it with <code>Source R File</code>, then rerun it from the Console with <code>source("your-script.R")</code> to compare.</li>
-<li>Intentionally introduce an error in your script, watch how the <code>Problems</code> tab and syntax highlighting change, then fix it.</li>
+<li>Create a short script in Positron, save it, and run it with <strong>Source R File</strong>, then rerun it from the Console with <code>source("your-script.R")</code> to compare.</li>
+<li>Intentionally introduce an error in your script, watch how the <strong>Problems</strong> tab and syntax highlighting change, then fix it.</li>
 </ul>
 </section>
 <!-- end unit-exercise div -->
@@ -2019,13 +2017,13 @@ window.onload = function() {
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../../../courses/fc2a-intro-r/r-install-setup/r-install-setup.html" class="pagination-link" aria-label="R Installation and Setup">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">R Installation and Setup</span>
+      <a href="../../../courses/fc2a-intro-r/r-install-setup/r-install-setup.html" class="pagination-link" aria-label="R installation and setup">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">R installation and setup</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../../../courses/fc2a-intro-r/r-coding-basics/r-coding-basics.html" class="pagination-link" aria-label="Basics of Coding in R">
-        <span class="nav-page-text">Basics of Coding in R</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../../../courses/fc2a-intro-r/r-coding-basics/r-coding-basics.html" class="pagination-link" aria-label="Basics of coding in R">
+        <span class="nav-page-text">Basics of coding in R</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
