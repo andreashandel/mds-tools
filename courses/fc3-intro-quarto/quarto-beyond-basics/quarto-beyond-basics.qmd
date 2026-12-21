@@ -43,7 +43,7 @@ View the slide deck for this unit: [Slides](quarto-beyond-basics-slides.qmd){tar
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](quarto-beyond-basics-transcript.md)
 
@@ -100,7 +100,7 @@ In this unit, you learned about some additional features and use cases of Quarto
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 * [Quarto presentations](https://quarto.org/docs/presentations/)
 * [Quarto websites](https://quarto.org/docs/websites/)
 * [Quarto Guide](https://quarto.org/docs/guide/)

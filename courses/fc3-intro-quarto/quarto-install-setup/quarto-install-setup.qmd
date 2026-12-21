@@ -1,5 +1,5 @@
 ---
-title: Quarto Installation and Setup
+title: Quarto installation and setup
 ---
 
 ::: {.unit-overview}
@@ -42,7 +42,7 @@ View the slide deck for this unit: [Slides](quarto-install-setup-slides.qmd){tar
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](quarto-install-setup-transcript.md)
 
@@ -81,7 +81,7 @@ To list the available commands, enter the following.
 quarto --help
 ```
 
-Though to be honest, what you get is not that informative. It's just a quick way to look up syntax if you forgot it. To learn in detail what each of these commands do, refer to the Quarto website and its documentation.
+Though to be honest, what you get is not that informative. It's just a quick way to look up syntax if you forgot it. To learn in detail what each command does, refer to the Quarto website and its documentation.
 
 
 ## Quarto configuration
@@ -114,7 +114,7 @@ In this unit, you learned how to install Quarto and perform initial setup tasks.
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 - The [Official Quarto website](https://quarto.org) has extensive documentation and tutorials.
 

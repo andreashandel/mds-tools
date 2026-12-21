@@ -1,12 +1,12 @@
 ---
-title: Basic Use
+title: Basic Git and GitHub use
 subtitle: ""
 ---
 
 ::: {.unit-overview}
 # Overview
 
-This unit covers the essential steps to using GitHub, and how to implement a simple GitHub based workflow. We'll cover topics such as clone, edit, stage, commit, pull, and push. 
+This unit covers the essential steps to using GitHub, and how to implement a simple GitHub-based workflow. We'll cover topics such as clone, edit, stage, commit, pull, and push.
 
 :::
 <!-- end unit-overview div -->
@@ -46,7 +46,7 @@ View the slide deck for this unit: [Slides](github-basic-use-slides.qmd){target=
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](github-basic-use-transcript.md)
 
@@ -58,7 +58,7 @@ Read the text transcript: [Text transcript](github-basic-use-transcript.md)
 
 ## Git/GitHub terminology
 
-Git/GitHub has a lot of specialized terminology that takes getting used to. The GitHub folks posted a [handy page with short descriptions of terms](https://docs.github.com/en/get-started/learning-about-github/github-glossary) - including many that are not important for us. Some of the terms you will encounter often are *Repository* (also often called *repo*), *User*, *Branch*, *Fork*, *Push*, *Pull*, *Commit*, *Stage* and more. It can be a bit confusing at first, but you'll get the hang of it quickly.
+Git/GitHub has a lot of specialized terminology that takes getting used to. The GitHub folks posted a [handy page with short descriptions of terms](https://docs.github.com/en/get-started/learning-about-github/github-glossary) - including many that are not important for us. Some of the terms you will encounter often are *Repository* (also often called *repo*), **User**, **Branch**, *Fork*, **Push**, *Pull*, **Commit**, *Stage* and more. It can be a bit confusing at first, but you'll get the hang of it quickly.
 
 
 ## GitHub repositories
@@ -115,7 +115,7 @@ Once you are done with your edits, either because you finished a task or because
 
 ### Committing and pushing changes
 
-Now go back to GitHub Desktop. You should see that it detected the change you made to the `README.md` file. You can now **stage and commit** that change. In GitHub Desktop, enter a short commit message, e.g., "Updated README", and click **Commit to main**. You can leave the 'Description' field empty. Once you committed, you are ready to **push** your changes to GitHub.com. The online location is referred to as `origin`. Click the **Push origin** button to push your changes. To verify that the changes are online, go back to GitHub.com and refresh the page for your repository. You should see that the `README.md` file has been updated and there should be your commit with its title.
+Now go back to GitHub Desktop. You should see that it detected the change you made to the `README.md` file. You can now **stage and commit** that change. In GitHub Desktop, enter a short commit message, e.g., "Updated README", and click **Commit to main**. You can leave the **Description** field empty. Once you committed, you are ready to **push** your changes to GitHub.com. The online location is referred to as `origin`. Click the **Push origin** button to push your changes. To verify that the changes are online, go back to GitHub.com and refresh the page for your repository. You should see that the `README.md` file has been updated and there should be your commit with its title.
 
 As you keep working on the project, you can repeat this process of editing files, committing changes, and pushing them to GitHub.com. If others make changes, or you work on multiple computers, you will need to make sure before you start working that you pull any changes from GitHub.com to your local machine. This is especially important if you work on more than one computer, or if you collaborate with others on the same repository.
 
@@ -162,7 +162,7 @@ The core workflow is: clone (once). Then pull/push. In between, edit. Whenever y
 
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 The [GitHub Desktop documentation](https://docs.github.com/en/desktop) contains a lot of useful information about using GitHub Desktop. Check there if you run into any issues with the workflow described above.
 

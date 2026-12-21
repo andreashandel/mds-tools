@@ -6,7 +6,7 @@ title: Using AI for MDS projects
 ::: {.unit-overview}
 # Overview
 
-In this unit, we discuss how to use LLM AI tools to help with MDS projects.
+In this unit, we discuss how to use AI tools to help with MDS projects.
 
 :::
 <!-- end unit-overview div -->
@@ -14,7 +14,7 @@ In this unit, we discuss how to use LLM AI tools to help with MDS projects.
 ::: {.unit-goals}
 # Goals
 
-* Know how and why to use current LLM AI tools.
+* Know how and why to use current AI tools.
 * Be familiar with AI-assisted coding.
 * Understand how to use AI for data analysis.
 
@@ -45,7 +45,7 @@ View the slide deck for this unit: [Slides](ai-coding-slides.qmd){target="_blank
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](ai-coding-transcript.md)
 
@@ -112,7 +112,7 @@ It can be useful to write down AI prompts so you remember what you asked for. Th
 
 You also notice that for the second prompt, I had to know more about the programming language, for instance I had to know that there is a package called `ggplot2` and one called `patchwork`.
 
-The importance of prompts applies generally, e.g. when you are trying to fix some code. The more detailed you can tell the AI what went wrong, for instance giving it the exact error message, the more likely it is that you get a useful response.
+The importance of prompts applies generally, e.g. when you are trying to fix some code. The more detail you give the AI about what went wrong, for instance giving it the exact error message, the more likely it is that you get a useful response.
 
 You will find that the more you broadly know about a topic, the more useful those AI tools become. This means that you still have to learn some coding (or whatever the topic is) and understand it enough on a big picture level to be able to be useful. But you don't necessarily need to be an expert.
 
@@ -157,7 +157,7 @@ While the AI tools are getting increasingly better at doing big projects one at 
 
 If you write code, there are (at least) two major parts to the effort. First, you have to figure out what exactly you want to accomplish with your code. Second, you need to write a bunch of commands in the programming language of your choice to get what you are hoping to accomplish.
 
-The first part is generally the intellectually more challenging one, and a step which AI can help somewhat, but this is largely still driven by the expert modeler/analyst (that would be you). The second part is generally less hard, but it can be very tedious and time-consuming, especially if you are new to coding or if you need to write a lot of code. AI tools are getting very good at assisting with the actual writing of code.
+The first part is generally the intellectually more challenging one, and a step AI can help with, but this is largely still driven by the expert modeler/analyst (that would be you). The second part is generally less hard, but it can be very tedious and time-consuming, especially if you are new to coding or if you need to write a lot of code. AI tools are getting very good at assisting with the actual writing of code.
 
 We are already in a scenario where most coders have AI tools running that help with writing code. Sometimes this is just the coding of small parts of a project, but increasingly AI tools can write complex bits of software rather well. This can lead to much more efficient, and potentially also better code. However, it is still important that a human understands, directs and evaluates what the AI produces.
 
@@ -197,7 +197,7 @@ Since synthetic (artificial/fake/simulated) data is very useful for many parts o
 ::: {.unit-summary}
 # Summary
 
-LLM AI tools are very helpful for all aspects of MDS projects. You need to learn how to use those tools efficiently, responsibly and effectively. Some of the tips provided here will help you do that.
+AI tools are very helpful for all aspects of MDS projects. You need to learn how to use those tools efficiently, responsibly and effectively. Some of the tips provided here will help you do that.
 
 Don't forget that in the end, you are in charge and have final responsibility. You need to understand what the AI does and why, and you need to evaluate if it makes sense.
 :::
@@ -205,7 +205,7 @@ Don't forget that in the end, you are in charge and have final responsibility. Y
 
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 * [Posit Assistant’s permissions and workspace trust guide](https://assistant.posit.co/docs/features/permissions/) explains how to review requests to edit files or run commands.
 * The [exploratory data analysis chapter in *R for Data Science*](https://r4ds.hadley.nz/EDA) shows how to explore data and check its quality in R.

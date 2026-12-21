@@ -4,10 +4,10 @@ Which command checks the installed Quarto version?
 
 Answerlist
 ----------
-* quarto check
-* quarto --help
-* quarto render
-* quarto --version
+* `quarto check`
+* `quarto --help`
+* `quarto render`
+* `quarto --version`
 
 Solution
 ========

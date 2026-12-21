@@ -1,5 +1,5 @@
 ---
-title: Online portfolio introduction
+title: Introduction to online portfolios
 ---
 
 ::: {.unit-overview}
@@ -41,7 +41,7 @@ View the slide deck for this unit: [Slides](portfolio-introduction-slides.qmd){t
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](portfolio-introduction-transcript.md)
 
@@ -61,7 +61,7 @@ In our context, a portfolio is an organized collection of work that showcases sk
 
 It is useful to showcase your skills for several reasons.
 
-If you are looking for a new job, the application materials you submit, such as cover letter and CV or resume, generally need to be fairly short. You can mention specific skills in those documents, but you can't really demonstrate them. But you can add a link to your application materials to point interested readers to a website that showcases your skills in more detail.
+If you are looking for a new job, the application materials you submit, such as a cover letter and a CV or résumé, generally need to be fairly short. You can mention specific skills in those documents, but you can't really demonstrate them. But you can add a link to your application materials to point interested readers to a website that showcases your skills in more detail.
 
 Even if you are not looking for a new job, having your work and skills out there is a good way of having potential opportunities come your way. Say someone is looking for a speaker/presenter for an event who could talk about a particular topic. They might ask colleagues for recommendations, or search online. If you have work online that shows that you are proficient in that topic, you might be contacted.
 
@@ -86,7 +86,7 @@ In this unit, we covered the basics of a portfolio, what it is and why you shoul
 
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 * [The Tufts University Career Center on Portfolios](https://careers.tufts.edu/resources/what-is-an-online-portfolio/) has a few more thoughts on why having a portfolio is a good idea and some tips to consider.
 
@@ -103,8 +103,8 @@ In this unit, we covered the basics of a portfolio, what it is and why you shoul
 ```{r portfolio-introduction-quiz}
 #| echo: false
 #| results: "asis"
-# quizzes <- list("portfolio-introduction-quiz-1.Rmd", "portfolio-introduction-quiz-2.Rmd", "portfolio-introduction-quiz-3.Rmd")
-# exams2forms::exams2forms(file = quizzes, title = 'portfolio-introduction-quiz')
+quizzes <- list("portfolio-introduction-quiz-1.Rmd", "portfolio-introduction-quiz-2.Rmd", "portfolio-introduction-quiz-3.Rmd")
+exams2forms::exams2forms(file = quizzes, title = 'portfolio-introduction-quiz')
 ```
 :::
 <!-- end unit-quiz div -->

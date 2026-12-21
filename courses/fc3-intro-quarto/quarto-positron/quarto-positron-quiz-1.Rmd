@@ -4,10 +4,10 @@ Which file extension indicates a Quarto document?
 
 Answerlist
 ----------
-* .Rmd
-* .qmd
-* .md
-* .docx
+* `.Rmd`
+* `.qmd`
+* `.md`
+* `.docx`
 
 Solution
 ========

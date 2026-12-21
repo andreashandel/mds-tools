@@ -71,12 +71,13 @@ website:
       #   file: pages/about.qmd
   sidebar:
     - id: fc1              # sidebar shown on all files it lists
-      title: "Introduction to Positron"
+      title: "A brief introduction to Positron"
       style: floating 
       alignment: center
       collapse-level: 2
       contents: 
-        - courses/fc1-intro-positron/intro-positron-toc.qmd
+        - text: "Course content"
+          file: courses/fc1-intro-positron/intro-positron-toc.qmd
         - courses/fc1-intro-positron/positron-introduction/positron-introduction.qmd
         - courses/fc1-intro-positron/positron-install-setup/positron-install-setup.qmd
         - courses/fc1-intro-positron/positron-extensions/positron-extensions.qmd
@@ -86,12 +87,13 @@ website:
         - courses/fc1-intro-positron/positron-projects/positron-projects.qmd
         - courses/fc1-intro-positron/positron-resources/positron-resources.qmd
     - id: fc2a             # sidebar shown on all files it lists
-      title: "Introduction to R"
+      title: "A brief introduction to R"
       style: floating 
       alignment: center
       collapse-level: 2
       contents: 
-        - courses/fc2a-intro-r/intro-r-toc.qmd
+        - text: "Course content"
+          file: courses/fc2a-intro-r/intro-r-toc.qmd
         - courses/fc2a-intro-r/r-introduction/r-introduction.qmd
         - courses/fc2a-intro-r/r-install-setup/r-install-setup.qmd
         - courses/fc2a-intro-r/r-positron/r-positron.qmd
@@ -101,12 +103,13 @@ website:
         - courses/fc2a-intro-r/r-coding-tips/r-coding-tips.qmd
         - courses/fc2a-intro-r/r-further-resources/r-further-resources.qmd
     - id: fc3              # sidebar shown on all files it lists
-      title: "Introduction to Quarto"
+      title: "A brief introduction to Quarto"
       style: floating
       alignment: center
       collapse-level: 2
       contents: 
-        - courses/fc3-intro-quarto/intro-quarto-toc.qmd
+        - text: "Course content"
+          file: courses/fc3-intro-quarto/intro-quarto-toc.qmd
         - courses/fc3-intro-quarto/quarto-introduction/quarto-introduction.qmd
         - courses/fc3-intro-quarto/quarto-install-setup/quarto-install-setup.qmd
         - courses/fc3-intro-quarto/quarto-positron/quarto-positron.qmd
@@ -114,12 +117,13 @@ website:
         - courses/fc3-intro-quarto/quarto-beyond-basics/quarto-beyond-basics.qmd
         - courses/fc3-intro-quarto/quarto-resources/quarto-resources.qmd
     - id: fc4              # sidebar shown on all files it lists
-      title: "Introduction to Git/GitHub"
+      title: "A brief introduction to Git/GitHub"
       style: floating
       alignment: center
       collapse-level: 2
       contents: 
-        - courses/fc4-intro-github/intro-github-toc.qmd
+        - text: "Course content"
+          file: courses/fc4-intro-github/intro-github-toc.qmd
         - courses/fc4-intro-github/github-introduction/github-introduction.qmd
         - courses/fc4-intro-github/github-install-setup/github-install-setup.qmd
         - courses/fc4-intro-github/github-basic-use/github-basic-use.qmd
@@ -133,18 +137,20 @@ website:
       alignment: center
       collapse-level: 2
       contents: 
-        - courses/fc5-intro-ai/intro-ai-toc.qmd
+        - text: "Course content"
+          file: courses/fc5-intro-ai/intro-ai-toc.qmd
         - courses/fc5-intro-ai/ai-llm-introduction/ai-llm-introduction.qmd
         - courses/fc5-intro-ai/ai-tools-setup/ai-tools-setup.qmd
         - courses/fc5-intro-ai/ai-use/ai-use.qmd
         - courses/fc5-intro-ai/ai-resources/ai-resources.qmd
     - id: fc6              # sidebar shown on all files it lists
-      title: "Portfolio Creation"
+      title: "Creating an online portfolio"
       style: floating
       alignment: center
       collapse-level: 2
       contents: 
-        - courses/fc6-portfolio-creation/portfolio-creation-toc.qmd
+        - text: "Course content"
+          file: courses/fc6-portfolio-creation/portfolio-creation-toc.qmd
         - courses/fc6-portfolio-creation/portfolio-introduction/portfolio-introduction.qmd
         - courses/fc6-portfolio-creation/portfolio-creation/portfolio-creation.qmd
         - courses/fc6-portfolio-creation/portfolio-resources/portfolio-resources.qmd

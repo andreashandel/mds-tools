@@ -1,5 +1,5 @@
 ---
-title: R Installation and Setup
+title: R installation and setup
 ---
 
 ::: {.unit-overview}
@@ -42,7 +42,7 @@ View the slide deck for this unit: [Slides](r-install-setup-slides.qmd){target="
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](r-install-setup-transcript.md)
 
@@ -101,7 +101,7 @@ We discussed how to install R and how to keep it updated. You should now be read
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 See the [Further Resources section of Introduction to R](../r-introduction/r-introduction.qmd#further-resources).
 There is lots of information available online, including install/setup. If you have any issues, just ask Google or your favorite AI for help.

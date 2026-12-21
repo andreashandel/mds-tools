@@ -4,7 +4,7 @@ subtitle: ""
 ---
 
 ::: {.course-overview}
-# Course Overview
+# Course overview
 
 This short course provides a basic introduction to Quarto. The goal is to get up and running, so that you can create simple Quarto documents. More on-the-fly learning will be needed as you start using Quarto more intensively.
 
@@ -13,7 +13,7 @@ This short course provides a basic introduction to Quarto. The goal is to get up
 
 
 ::: {.course-goals}
-# Course Goals
+# Course goals
 
 * Understand what Quarto is.
 * Be able to create basic documents using Quarto.
@@ -27,7 +27,7 @@ This short course provides a basic introduction to Quarto. The goal is to get up
 
 <!--
 ::: {.course-stats}
-# Course Stats
+# Course stats
 
 - N videos (X minutes)
 - N modules, M units
@@ -39,24 +39,25 @@ This short course provides a basic introduction to Quarto. The goal is to get up
 
 
 ::: {.course-prerequisites}
-# Course Prerequisites
+# Course prerequisites
 
-* We assume you have Positron up and running and can use it at the level covered in our [**Brief Introduction to Positron** course](fc1-intro-positron.qmd).
-* We further assume that you have R installed and can use it at the level covered in our [Brief Introduction to R course](fc2a-intro-r.qmd).
-<!-- * We further assume that you have R and/or Julia installed and can use it at the level covered in our [Brief Introduction to R course](fc4-intro-r.qmd). -->
+* We assume you have Positron up and running and can use it at the level covered in *A brief introduction to Positron*.
+* We further assume that you have R installed and can use it at the level covered in *A brief introduction to R*.
+<!-- * We further assume that you have R and/or Julia installed and can use it at the level covered in *A brief introduction to R*. -->
 
 :::
 
 
 ::: {.course-content}
-# Course Content
+# Course content
 
-- Quarto Overview
-- Quarto Installation and Setup
+- Quarto overview
+- Quarto installation and setup
 - Quarto and Positron
-- Quarto Basics
+- Quarto basics
 - More Quarto
-- Further Resources
+- Further Quarto resources
+
 
 :::
 

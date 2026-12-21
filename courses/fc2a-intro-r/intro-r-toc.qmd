@@ -1,19 +1,19 @@
 ---
-title: "TOC: A brief introduction to R"
+title: A brief introduction to R
 ---
 
 
 ::: {.course-content}
-# Course Content
+# Course content
 
 - [Introduction to R](r-introduction/r-introduction.qmd)
-- [R Installation and Setup](r-install-setup/r-install-setup.qmd)
+- [R installation and setup](r-install-setup/r-install-setup.qmd)
 - [Using R through Positron](r-positron/r-positron.qmd)
-- [Basics of Coding in R](r-coding-basics/r-coding-basics.qmd)
-- [R Packages](r-packages/r-packages.qmd)
-- [R tidyverse, tidymodels and more](r-tidyverse/r-tidyverse.qmd)
-- [R Coding Tips](r-coding-tips/r-coding-tips.qmd)
-- [Further R Resources](r-further-resources/r-further-resources.qmd)
+- [Basics of coding in R](r-coding-basics/r-coding-basics.qmd)
+- [R packages](r-packages/r-packages.qmd)
+- [R tidyverse, tidymodels, and more](r-tidyverse/r-tidyverse.qmd)
+- [R coding tips](r-coding-tips/r-coding-tips.qmd)
+- [Further R resources](r-further-resources/r-further-resources.qmd)
 
 :::
 

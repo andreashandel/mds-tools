@@ -1,5 +1,5 @@
 ---
-title: Basic Positron Features 
+title: Basic Positron features
 ---
 
 ::: {.unit-overview}
@@ -43,7 +43,7 @@ View the slide deck for this unit: [Slides](positron-features-slides.qmd){target
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](positron-features-transcript.md)
 
@@ -85,7 +85,7 @@ Use the **Data Explorer** to inspect data in a table, sort or filter rows, and v
 
 The **Viewer** is another tab in the Secondary Side Bar. It displays HTML content such as interactive widgets and Quarto HTML previews when you preview them inside Positron.
 
-## The command palette
+## The Command Palette
 
 Use the **Command Palette** to find commands by name. Click the search box in the Top Bar, choose **Show and Run Commands**, and start typing. Try searching for **Plots** or **layout**.
 
@@ -101,7 +101,7 @@ Write code in the Editor and check the active interpreter before entering it in 
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 * [Positron layout and presets](https://positron.posit.co/layout.html)
 * [Managing interpreters and console sessions](https://positron.posit.co/managing-interpreters.html)
@@ -126,7 +126,7 @@ exams2forms::exams2forms(file = quizzes, title = 'positron-features-quiz')
 ::: {.unit-exercise}
 # Practice
 
-* Open the Command Palette and search for **layout**. Try another preset, then return to **Stacked**. Find the Editor, Console, and Session pane.
+* Open the **Command Palette** and search for **layout**. Try another preset, then return to **Stacked**. Find the Editor, Console, and Session pane.
 
 :::
 <!-- end unit-exercise div -->

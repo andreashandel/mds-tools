@@ -6,12 +6,12 @@ Answerlist
 ----------
 * A random empty repository
 * The Quarto source code repository
-* The online-portfolio-template on GitHub
+* The `online-portfolio-template` on GitHub
 * A private template created on your local machine
 
 Solution
 ========
-The unit uses the online-portfolio-template repository on GitHub.
+The unit uses the `online-portfolio-template` repository on GitHub.
 
 Answerlist
 ----------

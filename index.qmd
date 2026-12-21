@@ -2,7 +2,7 @@
 title: "Modeling and Data Science (MDS) Tools"
 ---
 
-![](/assets/images/mds-tools-logo.png){width="150px" style="float:right" fig-alt="MADA logo"}
+![](/assets/images/mds-tools-logo.png){.home-logo fig-alt="MDS Tools logo"}
 
 
 

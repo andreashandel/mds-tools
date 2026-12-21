@@ -1,5 +1,5 @@
 ---
-title: Further Resources
+title: Further portfolio resources
 subtitle: ""
 ---
 
@@ -45,7 +45,7 @@ View the slide deck for this unit: [Slides](portfolio-resources-slides.qmd){targ
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](portfolio-resources-transcript.md)
 
@@ -78,7 +78,7 @@ Another good resource is the [Netlify section of the Quarto documentation websit
 [Dissemination using Quarto and GitHub Pages](https://bartlettje.github.io/dissemination_quarto/) is an online book by James Bartlett which contains a lot of information about using Quarto and GitHub Pages, not just for websites but also other output formats.
 
 
-## Other portfolio type products
+## Other portfolio-type products
 
 In addition to a website that showcases some of your work, you can create other products that demonstrate your skills. For instance, you could write a book with Quarto, which is very nicely supported. See the [Quarto book documentation](https://quarto.org/docs/books/) for more information. As an example [The R for Data Science book](https://r4ds.had.co.nz/) by Hadley Wickham and Garrett Grolemund is written with Quarto/bookdown.
 
@@ -98,7 +98,7 @@ We briefly discussed resources and examples to further help you extend your onli
 
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 See above.
 
@@ -112,8 +112,8 @@ See above.
 ```{r portfolio-resources-quiz}
 #| echo: false
 #| results: "asis"
-# quizzes <- list("portfolio-resources-quiz-1.Rmd", "portfolio-resources-quiz-2.Rmd", "portfolio-resources-quiz-3.Rmd")
-# exams2forms::exams2forms(file = quizzes, title = 'portfolio-resources-quiz')
+quizzes <- list("portfolio-resources-quiz-1.Rmd", "portfolio-resources-quiz-2.Rmd", "portfolio-resources-quiz-3.Rmd")
+exams2forms::exams2forms(file = quizzes, title = 'portfolio-resources-quiz')
 ```
 :::
 <!-- end unit-quiz div -->

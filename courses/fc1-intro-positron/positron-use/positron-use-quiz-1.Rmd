@@ -1,6 +1,6 @@
 Question
 ========
-You have saved notes.txt and want to make a copy called notes-copy.txt in the same folder. Which command should you use?
+You have saved `notes.txt` and want to make a copy called `notes-copy.txt` in the same folder. Which command should you use?
 
 Answerlist
 ----------

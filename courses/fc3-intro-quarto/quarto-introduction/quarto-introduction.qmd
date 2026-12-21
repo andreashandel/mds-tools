@@ -1,5 +1,5 @@
 ---
-title: Quarto Overview
+title: Quarto overview
 ---
 
 ::: {.unit-overview}
@@ -45,7 +45,7 @@ View the slide deck for this unit: [Slides](quarto-introduction-slides.qmd){targ
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](quarto-introduction-transcript.md)
 
@@ -59,7 +59,7 @@ Read the text transcript: [Text transcript](quarto-introduction-transcript.md)
 
 Quarto is defined as "an open-source scientific and technical publishing system". In simple terms, Quarto is a piece of (powerful) software that can take various input sources (text, code, etc.) and process them to produce well-formatted output documents that are a seamless combination of text, figures, tables and other elements. Various output formats are available, including HTML, PDF, Word documents, presentations, and websites.
 
-Quarto is the successor of the R Markdown framework, which has been widely used for reproducible research and dynamic reporting in the R community. Building upon R Markdown’s strengths, Quarto extends this capability to other languages like Python, Julia, and others. 
+Quarto is the successor to the R Markdown framework, which has been widely used for reproducible research and dynamic reporting in the R community. Building upon R Markdown’s strengths, Quarto extends this capability to other languages like Python, Julia, and others.
 
 
 ## Why Quarto?
@@ -82,7 +82,7 @@ Quarto is widely applicable in various scenarios:
 
 ## Quarto and R Markdown {#quarto-vs-r-markdown}
 
-Quarto is the more powerful successor of R Markdown. R Markdown is still around and functional. However, most effort is going into implementing new features for Quarto, and it has many more features compared to R Markdown.
+Quarto is the more powerful successor to R Markdown. R Markdown is still around and functional. However, most effort is going into implementing new features for Quarto, and it has many more features compared to R Markdown.
 
 Occasionally, you might still need to use R Markdown, and you will find a lot of online information for R Markdown. Since Quarto is an evolution of R Markdown and shares many similarities, often what works in R Markdown will also work in Quarto.
 

@@ -4,7 +4,7 @@ subtitle: ""
 ---
 
 ::: {.course-overview}
-# Course Overview
+# Course overview
 
 This course provides ...
 
@@ -12,7 +12,7 @@ This course provides ...
 
 
 ::: {.course-goals}
-# Course Goals
+# Course goals
 
 * Know what QSP is.
 * Be familiar with types of QSP models.
@@ -22,7 +22,7 @@ This course provides ...
 
 
 ::: {.course-stats}
-# Course Stats
+# Course stats
 
 - N videos (X minutes)
 - N modules, M units
@@ -32,14 +32,14 @@ This course provides ...
 
 
 ::: {.course-prerequisites}
-# Course Prerequisites
+# Course prerequisites
 
 :::
 
 
 
 ::: {.course-content}
-# Course Content
+# Course content
 
 The course covers these topics (and more).
 

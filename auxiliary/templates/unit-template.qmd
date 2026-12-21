@@ -41,7 +41,7 @@ View the slide deck for this unit: [Slides](unit-template-slides.qmd){target="_b
 
 
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](unit-template-transcript.md)
 
@@ -95,7 +95,7 @@ In this unit, we covered XYZ.
 
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 * This is a [good additional reading](URL).
 * Here is some more good information.

@@ -44,7 +44,7 @@ View the slide deck for this unit: [Slides](positron-introduction-slides.qmd){ta
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](positron-introduction-transcript.md)
 
@@ -55,7 +55,7 @@ Read the text transcript: [Text transcript](positron-introduction-transcript.md)
 # Reading
 
 
-## Integrated Development Environments (IDEs)
+## Integrated development environments (IDEs)
 
 
 Any kind of data analysis and modeling project generally requires interacting with data, writing and debugging code, managing files, producing figures and tables, generating manuscripts or reports, and more. It is convenient to do all this through a single interface, at least as much as possible. This is where the concept of an Integrated Development Environment (IDE) comes in. It is a piece of software that not only lets you write code, but also allows you to do many other project functions through a single interface.
@@ -103,7 +103,7 @@ This unit introduced IDEs and explained why we use Positron for data analysis an
 
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 * [The official Positron website](https://positron.posit.co/)
 * [The official VS Code website](https://code.visualstudio.com/) - VS Code is a very popular editor, and it is the basis for Positron. A lot of information about VS Code will also apply to Positron.

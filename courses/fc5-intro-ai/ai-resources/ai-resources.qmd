@@ -5,7 +5,7 @@ title: Further AI resources
 ::: {.unit-overview}
 # Overview
 
-This unit consists of a collection of links to AI resources that might be useful. The focus is on generative, LLM AI tools.
+This unit consists of a collection of links to AI resources that might be useful. The focus is on generative AI tools.
 
 :::
 <!-- end unit-overview div -->
@@ -42,7 +42,7 @@ View the slide deck for this unit: [Slides](ai-resources-slides.qmd){target="_bl
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](ai-resources-transcript.md)
 
@@ -64,31 +64,31 @@ Below is a curated list of resources grouped by theme. Use them to go deeper on 
 
 * A good (but non-free) book is [*Artificial Intelligence: A Guide for Thinking Humans*](https://melaniemitchell.me/aibook/). The author, Melanie Mitchell, also has [an AI blog](https://aiguide.substack.com/) that is worth checking out.
 
-* This [Coursera course](https://www.coursera.org/learn/generative-ai-for-everyone) gives a brief, non-technical introduction to current LLM AI tools (such as GPT).
+* This [Coursera course](https://www.coursera.org/learn/generative-ai-for-everyone) gives a brief, non-technical introduction to current AI tools (such as GPT).
 
 
 ## Technical aspects of AI
 
-* The [Deep Learning Chapter of *HOML*](https://bradleyboehmke.github.io/HOML/deep-learning.html) provides a nice basic introduction.
+* The [deep learning chapter of *Hands-On Machine Learning with R*](https://bradleyboehmke.github.io/HOML/deep-learning.html) provides a nice basic introduction.
 
 * The [StatQuest YouTube channel](https://www.youtube.com/@statquest) has multiple videos with nice explanations on various AI-related topics, at times going fairly deep into the technical details, while still being rather easy to understand.
 
-## AI Skills
+## AI skills
 
-Skills are basically instructions that allow LLM AI to be better at specific tasks. By now, many collections of skills are available online. Sometimes, they improve the AI performance, at other times they don't have much of an impact. It can be worth playing around with them. Here are a few that might be relevant for MDS projects.
+Skills are basically instructions that allow AI to be better at specific tasks. By now, many collections of skills are available online. Sometimes, they improve the AI performance, at other times they don't have much of an impact. It can be worth playing around with them. Here are a few that might be relevant for MDS projects.
 
-[AI Skills for Better Data Visualization](https://www.data-to-viz.com/ai-skills.html) - created by Yan Holtz, an expert in data visualization.
+* [AI Skills for Better Data Visualization](https://www.data-to-viz.com/ai-skills.html) - created by Yan Holtz, an expert in data visualization.
 
 [Learning Opportunities](https://github.com/DrCatHicks/learning-opportunities) and [Learning Goal](https://github.com/DrCatHicks/learning-goal) by Cat Hicks are meant to use AI as a tool to learn material you are working on. Worth trying out if you are both working on and trying to learn material.
 
 
 ## R-based AI tools
 
-R has several packages that allow you to interact with LLM AI tools from within R. The most comprehensive and best supported one is probably the [`ellmer` R package](https://ellmer.tidyverse.org/) developed by Posit. It provides a unified interface to several LLM AI tools. The `ellmer` website has good tutorials and documentation to get you started. 
+R has several packages that allow you to interact with AI tools from within R. The most comprehensive and best supported one is probably the [`ellmer` R package](https://ellmer.tidyverse.org/) developed by Posit. It provides a unified interface to several AI tools. The `ellmer` website has good tutorials and documentation to get you started.
 
 Another interesting package is the [`btw` package](https://posit-dev.github.io/btw/) which allows you to give the AI model context information.
 
-The [`vitals` R package](https://vitals.tidyverse.org/) is another interesting package. It helps you assess the quality of responses you get from different LLM tools. Especially if you plan on building workflows around LLM AI tools (e.g. agentic approaches), this is an important aspect to consider.
+The [`vitals` R package](https://vitals.tidyverse.org/) is another interesting package. It helps you assess the quality of responses you get from different LLM tools. Especially if you plan on building workflows around AI tools (e.g. agentic approaches), this is an important aspect to consider.
 
 
 
@@ -106,7 +106,7 @@ This page provided a few additional resources for learning and staying up-to-dat
 
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 They are listed above.
 

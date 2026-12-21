@@ -1,5 +1,5 @@
 ---
-title: Basic Positron Use
+title: Basic Positron use
 ---
 
 ::: {.unit-overview}
@@ -43,7 +43,7 @@ View the slide deck for this unit: [Slides](positron-use-slides.qmd){target="_bl
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](positron-use-transcript.md)
 
@@ -62,7 +62,7 @@ At the heart of every IDE, such as Positron, is the editor. Positron allows you 
 
 Choose **File → Open Folder** and open a folder where you can save practice files. **Explorer**, on the left, shows the files in that folder. Create a new text file. 
 
-Once you created a new file, type a few lines in the Editor. Use the word `meeting` in one line so you have something to search for later. Choose **File → Save** to write your changes to disk. Close the editor tab and reopen the file from Explorer to check that your text was saved.
+After you create a new file, type a few lines in the Editor. Use the word `meeting` in one line so you have something to search for later. Choose **File → Save** to write your changes to disk. Close the editor tab and reopen the file from Explorer to check that your text was saved.
 
 ## Edit, undo, and save
 
@@ -70,14 +70,14 @@ Change one line in the file. A dot on the editor tab indicates an unsaved change
 
 ## Find text in one file or across a folder
 
-With your file is open and the cursor in the Editor, press **Ctrl+F** on Windows or Linux or **Cmd+F** on macOS. Search for `meeting`. **Find** highlights matches in the file you have open.
+With your file open and the cursor in the Editor, press **Ctrl+F** on Windows or Linux or **Cmd+F** on macOS. Search for `meeting`. **Find** highlights matches in the file you have open.
 
 Choose **File → Save As** to save a copy under a new name. Your original file stays in Explorer. Select the magnifying glass in the **Activity Bar** to open the **Search** view. Search for `meeting` again. The results are grouped by file. Click a match to open the file at that line.
 
 
 ## Beyond basic text files
 
-IDEs like Positron are mainly meant for working with code. We'll explore how to run R code in Positron later, in the _A brief introduction to R_ course. Positron is also good for working with files that contain text but are not code, such as MarkDown files, Quarto files, and LaTeX files. These are all text files with some formatting. 
+IDEs like Positron are mainly meant for working with code. We'll explore how to run R code in Positron later, in *A brief introduction to R*. Positron is also good for working with files that contain text but are not code, such as Markdown files, Quarto files, and LaTeX files. These are all text files with some formatting.
 
 Depending on the type of file you are editing, Positron will try to provide some features that make it easier to work with it. For instance, if you open an R script, it will highlight the syntax and provide some code completion features. Syntax highlighting exists for many languages, not just R. As you work with the editor and learn more features, you will continue to find features that make your workflow easier and more efficient.
 
@@ -95,7 +95,7 @@ Use Explorer to reopen files and the Editor to change and save them. Use Find wi
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 * [Positron keyboard shortcuts](https://positron.posit.co/keyboard-shortcuts.html)
 * [VS Code guide to basic editing](https://code.visualstudio.com/docs/editing/codebasics), which also covers the editor features used here.

@@ -4,10 +4,10 @@ Why do we currently recommend Positron as an IDE?
 
 Answerlist
 ----------
-* It integrates well with tools such as R, Quarto and Git/GitHub.
-* It is the only IDE that exists.
-* It requires no installation.
-* It doesn't require you to write R code.
+* It integrates well with tools such as R, Quarto and Git/GitHub
+* It is the only IDE that exists
+* It requires no installation
+* It doesn't require you to write R code
 
 Solution
 ========

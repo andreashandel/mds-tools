@@ -1,6 +1,6 @@
 Question
 ========
-You want to find the word meeting in both notes.txt and notes-copy.txt. Which view should you use?
+You want to find the word `meeting` in both `notes.txt` and notes-copy.txt. Which view should you use?
 
 Answerlist
 ----------

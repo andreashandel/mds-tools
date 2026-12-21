@@ -14,7 +14,7 @@ This unit provides an introduction to the use of artificial intelligence (AI) to
 ::: {.unit-goals}
 # Goals
 
-- Be familiar with common LLM AI tools.
+- Be familiar with common AI tools.
 - Understand strengths, weaknesses and dangers of using AI.
 
 :::
@@ -44,7 +44,7 @@ View the slide deck for this unit: [Slides](ai-llm-introduction-slides.qmd){targ
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](ai-llm-introduction-transcript.md)
 
@@ -61,7 +61,7 @@ AI tools are changing the way we do a lot of things. Here, we only discuss their
 Currently, the best tools for that are those based on large language models (LLMs). For simplicity, we are going to just call them AI tools here. The focus is on using them to help with modeling and data science projects.
 
 
-## The opportunity and danger of LLM AI 
+## Opportunities and risks of AI tools {#the-opportunity-and-danger-of-llm-ai}
 
 AI tools are still fairly new, and are evolving rapidly. It is very likely that soon, no modeling and data science project will be done without them. The important part is to figure out how to use these tools in a maximally efficient, productive and responsible manner. 
 
@@ -90,12 +90,12 @@ Note that if it feels easy, you are likely not learning. If it feels too hard an
 
 
 
-## Shortcomings and Dangers of AI Tools
+## Shortcomings and dangers of AI tools
 
-For all their promise, LLM AI tools continue to have shortcomings and there are dangers. The following topics are most relevant in the context of using AI tools to help with modeling and data science.
+For all their promise, AI tools continue to have shortcomings and there are dangers. The following topics are most relevant in the context of using AI tools to help with modeling and data science.
 
 
-### Privacy/Confidentiality
+### Privacy and confidentiality {#privacyconfidentiality}
 
 When you use AI to help with data analysis, you might want to show your data to the AI and ask it to do something with it. The problem is that this could mean your data finds its way onto the servers of the company whose tool you are using. While many companies might have a version of an AI tool running that is not supposed to leak data, it's basically impossible for a regular end user to verify this.
 
@@ -124,7 +124,7 @@ All of this means that in the end, you need to take responsibility. The best pra
 AI tools receive constant updates. Further, the underlying methods often have random components. This means that if you give the same instructions to an AI tool on different occasions, the results/code you get might differ. This means things might be non-reproducible. Thus, while AI tools can be useful helpers during the data analysis process, they should not be considered part of the final workflow, which instead should contain results/code (possibly generated with AI help) which can run in such a way to allow full reproducibility.
 
 
-### Ethics and Etiquette of using AI
+### Ethics and etiquette of using AI
 
 The ethics of AI being trained on data that might be owned by others is a major issue we are not discussing here. 
 
@@ -149,7 +149,7 @@ AI tools are very useful for MDS projects. Use the tools wisely so that you can 
 
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 * Some very good thoughts and writings on AI can be found on Ethan Mollick's blog [One Useful Thing](https://www.oneusefulthing.org/).
 

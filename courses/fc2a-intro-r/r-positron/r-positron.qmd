@@ -42,7 +42,7 @@ View the slide deck for this unit: [Slides](r-positron-slides.qmd){target="_blan
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](r-positron-transcript.md)
 
@@ -54,7 +54,7 @@ Read the text transcript: [Text transcript](r-positron-transcript.md)
 
 ## Positron and projects
 
-Open your project folder as a workspace in Positron. For a refresher, see the [Positron Projects unit](../../fc1-intro-positron/positron-projects/positron-projects.qmd).
+Open your project folder as a workspace in Positron. For a refresher, see the Positron projects unit in *A brief introduction to Positron*.
 
 
 ## Writing R code in Positron
@@ -85,7 +85,7 @@ If Positron was 'just an editor', we would now have to switch over to R and run 
 
 Let's say you want to have a line instead of circles for the plot but don't remember the command. In the R console, you can type `?plot` to call the help file for the `plot` function, which will show in a separate pane.
 
-Once you have found what you need, change your code so it says `plot(x,y,type='l')` and run again. This time, instead of pressing the 'run' button, try to execute the code one line at a time. You can do that by starting in the first line and pressing `Ctrl/Cmd + Enter`. You should see the code execute in the R Console below the Editor. Try that with each of the lines of code in your script. Note that you usually need to execute code in order. Try that. Go to the R console and hit that circle icon that says "Restart R". This clears out the previously created `x` and `y` objects. Now go into the second line of your code `y <- x^2` and try to run it with `Ctrl/Cmd + Enter`. You should see an error message in the R console, because `x` does not exist yet. Go back to the first line and run it, then go back to the second line and run it again. This time it should work.
+Once you have found what you need, change your code so it says `plot(x,y,type='l')` and run again. This time, instead of pressing the 'run' button, try to execute the code one line at a time. You can do that by starting in the first line and pressing **Ctrl+Enter** on Windows or Linux or **Cmd+Enter** on macOS. You should see the code execute in the R Console below the Editor. Try that with each of the lines of code in your script. Note that you usually need to execute code in order. Try that. Go to the R console and hit that circle icon that says **Restart R**. This clears out the previously created `x` and `y` objects. Now go into the second line of your code `y <- x^2` and try to run it with **Ctrl+Enter** or **Cmd+Enter**. You should see an error message in the R console, because `x` does not exist yet. Go back to the first line and run it, then go back to the second line and run it again. This time it should work.
 
 Once you ran your new code, you will see the new plot show up. You should also see that the old plot is still there, you can go back to it with the arrows above the plot. The menu above the plot also allows you to save any of them, and do other things.
 
@@ -96,7 +96,7 @@ That said, for exploring and testing, these iterative and manual steps are often
 
 ## Debugging R code in Positron
 
-As you just saw, if something went wrong running the script, you would see an error message in that console. Positron is trying to help you avoid bugs. Let's look at a few features. Replace one of the round parentheses `(` with a square bracket `[`. As you do so, you should see the `Problems` tab go from _No problems detected_ to a statement about what is wrong. Sometimes these statements are more informative, sometimes less. But it does tell you where in your code something looks off, so you can inspect and fix. You will also notice that the syntax highlighting of the code changed to show where the mistake is.
+As you just saw, if something went wrong running the script, you would see an error message in that console. Positron is trying to help you avoid bugs. Let's look at a few features. Replace one of the round parentheses `(` with a square bracket `[`. As you do so, you should see the **Problems** tab go from _No problems detected_ to a statement about what is wrong. Sometimes these statements are more informative, sometimes less. But it does tell you where in your code something looks off, so you can inspect and fix. You will also notice that the syntax highlighting of the code changed to show where the mistake is.
 
 Let's for now ignore the warning. Save the file again and try to run it. You can run it again as before by clicking the triangle button. Or you can go into the R console, use the arrow up button to pull up the last command, which should be the `source...` statement, and hit enter to re-execute. You should see an error message appear in the console. You will also see a `Show Traceback` option. Click on it, and something maybe not too informative will show. What traceback means is it tries to figure out where exactly the error happened. For a simple script like the one we are running, this doesn't provide more information than the error message itself. But once you start writing more complex code, it is quite often the case that your script calls some function which calls another function,... And then it's often tricky to figure out where the error occurred and how it got triggered. The `Traceback` information is often helpful.
 
@@ -105,7 +105,7 @@ If you haven't done so yet, fix the error and run the script again to make sure 
 
 ## Code formatting
 
-Positron gives you syntax highlighting, which is very useful for reading and writing code. For instance it makes it much easier to ensure that for every open `(` or `{` you have a matching `)` or `}`. Another nice feature of Positron is that it comes pre-configured with the `air` formatter which automatically formats code in a way that makes it easier to read. In general, whenever you save your file, it will reformat whatever you wrote to make it follow a certain structure. If you are an advanced coder and/or have your own style, maybe you don't want this extra help. But it's very useful for novice coders, it really makes code easier to read.
+Positron gives you syntax highlighting, which is very useful for reading and writing code. For instance it makes it much easier to ensure that for every open `(` or `{` you have a matching `)` or `}`. Another nice feature of Positron is that it comes pre-configured with the Air formatter which automatically formats code in a way that makes it easier to read. In general, whenever you save your file, it will reformat whatever you wrote to make it follow a certain structure. If you are an advanced coder and/or have your own style, maybe you don't want this extra help. But it's very useful for novice coders, it really makes code easier to read.
 
 
 ## More features
@@ -130,7 +130,7 @@ We discussed how to use R from within Positron. We will pretty much always use R
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 * The Positron website has a brief [R in Positron Tutorial](https://positron.posit.co/guide-r.html).
 
@@ -153,8 +153,8 @@ exams2forms::exams2forms(file = quizzes, title = 'r-positron-quiz')
 
 ::: {.unit-exercise}
 # Practice
-* Create a short script in Positron, save it, and run it with `Source R File`, then rerun it from the Console with `source("your-script.R")` to compare.
-* Intentionally introduce an error in your script, watch how the `Problems` tab and syntax highlighting change, then fix it.
+* Create a short script in Positron, save it, and run it with **Source R File**, then rerun it from the Console with `source("your-script.R")` to compare.
+* Intentionally introduce an error in your script, watch how the **Problems** tab and syntax highlighting change, then fix it.
 
 
 :::

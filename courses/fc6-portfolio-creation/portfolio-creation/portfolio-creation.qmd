@@ -1,5 +1,5 @@
 ---
-title: Portfolio Creation
+title: Building a portfolio website
 subtitle: ""
 ---
 
@@ -46,7 +46,7 @@ View the slide deck for this unit: [Slides](portfolio-creation-slides.qmd){targe
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](portfolio-creation-transcript.md)
 
@@ -71,7 +71,7 @@ Next, use GitHub Desktop or any other tool you prefer and **clone** the reposito
 
 ## Quick initial check
 
-Open the repository folder on your computer as a project/workspace in Positron. Then open the main `index.qmd` file in the editor. You should see the `Preview` button in the upper left corner of the editor. Click it to render **the website**. Alternatively, you can type `quarto render` into the terminal.
+Open the repository folder on your computer as a project/workspace in Positron. Then open the main `index.qmd` file in the editor. You should see the **Preview** button in the upper left corner of the editor. Click it to render **the website**. Alternatively, you can type `quarto render` into the terminal.
 
 You should see in the terminal window what Quarto is doing. It is not only rendering the current open `.qmd` file, but instead all files that are part of this project - which is a Quarto website. 
 
@@ -82,7 +82,7 @@ You will likely get an error message during rendering, telling you about missing
 
 The `index.qmd` file is the main landing page for your website. Change the text however you want to. What you are writing here is Markdown, so now would be a good time to check out some of the Markdown resources and play with them. The [Markdown basics](https://quarto.org/docs/authoring/markdown-basics.html) section of the Quarto guide might be helpful - or any of the other many Markdown resources available online.
 
-Also recall that you can switch between `Source` and `Visual` view in the editor by clicking on those buttons at the top of the editor window. It’s a good idea to switch back and forth to learn how certain graphical elements look like in plain text formatting. You’ll likely be using a mix of visual and source view a lot.
+Also recall that you can switch between **Source** and **Visual** view in the editor by clicking on those buttons at the top of the editor window. It’s a good idea to switch back and forth to learn how certain graphical elements look like in plain text formatting. You’ll likely be using a mix of visual and source view a lot.
 
 Next, open `aboutme.qmd` and write some text introducing yourself, as follows:
 
@@ -115,7 +115,7 @@ Make the following changes:
 -   It is possible to change the look of your website. Full styling requires some knowledge of CSS/HTML. We won't get into this. But we'll explore a quick way to change the look. Replace `theme` with a different one. [Many themes are available](https://quarto.org/docs/output-formats/html-themes.html). Try some, see how things change. You can also change the highlight scheme. For further styling, you can put custom CSS code into the `styles.css` file. We won't do this here, but feel free to explore on your own. There are lots of examples available online that you can use as a starting point.
 
 ::: warning
-YAML (which is the format of `_quarto.yml`) is VERY finicky when it comes to formatting. You need to have exactly the right number of empty spaces. If you ever change a YAML file and you get a weird error message when trying to rebuild your website, it's likely because some minor formatting is wrong, e.g. an empty space is missing or there is one too many of them. Just keep that in mind. Positron usually gives you a warning in the `Problems` tab.
+YAML (which is the format of `_quarto.yml`) is VERY finicky when it comes to formatting. You need to have the correct indentation. If you ever change a YAML file and you get a weird error message when trying to rebuild your website, it's likely because some minor formatting is wrong, e.g. a line is indented by too few or too many spaces. Just keep that in mind. Positron usually gives you a warning in the **Problems** tab.
 :::
 
 
@@ -128,18 +128,18 @@ Once you are happy with your updates, or if you want to take a break, make sure 
 
 So far, we just have a GitHub repository on your computer and on GitHub.com that contains the files for your website. When you render the website locally, it is created by Quarto and placed into the `docs` folder. This is what you see when you do the preview in the Viewer window or the browser. 
 
-But the website itself is not yet publicly hosted. This is where GitHub has a very convenient feature that makes this very easy. It allows you to turn your repository into a public website with its **GitHub Pages** feature. To turn on GitHub Pages, go to your repository on github.com. At the top of the website for your repository, you should see a `Settings` button. Click on it and then on the left menu, find the `Pages` section. In the `Branch` section, switch `none` to `main` and folder as `/docs`. Click `Save`.
+But the website itself is not yet publicly hosted. This is where GitHub has a very convenient feature that makes this very easy. It allows you to turn your repository into a public website with its **GitHub Pages** feature. To turn on GitHub Pages, go to your repository on github.com. At the top of the website for your repository, you should see **Settings**. Choose **Settings → Pages**. Under **Branch**, select `main` and `/docs`, then click **Save**.
 
 This should now have turned on your website. GitHub is now taking everything inside the `docs` folder, which was created by Quarto when you rendered the website, and is now hosting it as a public website.
 
 To see your public website, go to its URL, which has the form `https://username.github.io/FirstnameLastname-portfolio/`. It might take several seconds before the page is available, if you get a 'not found' error, wait a bit and try again. If everything works, your website is now public!
 
-You might have noticed that all the files that contain the content of your new website live on the domain `github.com`, while your shiny new website lives at the domain `github.io`. This is how GitHub Pages work. It takes files from your repository and turns them into a website with a distinct URL. Those files can either be in the main repository folder or in a subfolder (`/docs` for our setup). Your website URL and your repository URL are distinct. All GitHub actions, like pushing, pulling, cloning, etc. are done with **the repository** on the `github.com` domain. The `github.io` domain is only there to display websites.
+You might have noticed that all the files that contain the content of your new website live on the domain `github.com`, while your shiny new website lives at the domain `github.io`. This is how GitHub Pages works. It takes files from your repository and turns them into a website with a distinct URL. Those files can either be in the main repository folder or in a subfolder (`/docs` for our setup). Your website URL and your repository URL are distinct. All GitHub actions, like pushing, pulling, cloning, etc. are done with **the repository** on the `github.com` domain. The `github.io` domain is only there to display websites.
 
 
-## Update your repository README file
+## Update your repository's `README.md` file {#update-your-repository-readme-file}
 
-To allow quick switching between your repository and the website created from that repository, we'll add that information to the repository README file. Open the README.md file. This file does not show on your website, but it is what people see if they land at your GitHub repository (i.e. if they visit `https://github.com/githubusername/FirstnameLastname-portfolio`). Add text and a link to the README that points users to the URL for your new website. Something like this:
+To allow quick switching between your repository and the website created from that repository, we'll add that information to the repository's `README.md` file. Open the `README.md` file. This file does not show on your website, but it is what people see if they land at your GitHub repository (i.e. if they visit `https://github.com/githubusername/FirstnameLastname-portfolio`). Add a link to `README.md` that points to your new website. Replace `username` and `FirstnameLastname-portfolio` in this example with your own GitHub username and repository name.
 
 ```verbatim
 [Here is the link to the website for this repository](https://username.github.io/FirstnameLastname-portfolio/)
@@ -147,9 +147,9 @@ To allow quick switching between your repository and the website created from th
 
 You've done the reverse above in your Quarto YAML file. This now allows users to quickly go from your GitHub repository to your website and the reverse.
 
-Make any other edits to the README you like. Once done with edits, remember to commit and push.
+Make any other edits to `README.md` you like. Once done with edits, remember to commit and push.
 
-Visit your GitHub repository page to see your updated README file and test that the link works. Also check that the link in the top right corner of your website (the GitHub icon) takes you back to your repository.
+Visit your GitHub repository page to see your updated `README.md` file and test that the link works. Also check that the link in the top right corner of your website (the GitHub icon) takes you back to your repository.
 
 If you find anything not yet working, make edits, re-render the website with Quarto, then commit and push everything.
 
@@ -168,7 +168,7 @@ You created a portfolio repository, customized Quarto content, and published the
 
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 - [A beginner’s guide to building a simple website with Quarto & Netlify](https://jadeyryan.com/blog/2024-02-19_beginner-quarto-netlify/) by Jadey Ryan is a potentially good resource. Her instructions are very detailed. She uses RStudio instead of Positron, and doesn't use GitHub but instead uses Netlify for hosting. Still, a lot of the information is relevant and possibly useful. 
 
@@ -186,8 +186,8 @@ You created a portfolio repository, customized Quarto content, and published the
 ```{r portfolio-creation-quiz}
 #| echo: false
 #| results: "asis"
-# quizzes <- list("portfolio-creation-quiz-1.Rmd", "portfolio-creation-quiz-2.Rmd", "portfolio-creation-quiz-3.Rmd")
-# exams2forms::exams2forms(file = quizzes, title = 'portfolio-creation-quiz')
+quizzes <- list("portfolio-creation-quiz-1.Rmd", "portfolio-creation-quiz-2.Rmd", "portfolio-creation-quiz-3.Rmd")
+exams2forms::exams2forms(file = quizzes, title = 'portfolio-creation-quiz')
 ```
 :::
 <!-- end unit-quiz div -->

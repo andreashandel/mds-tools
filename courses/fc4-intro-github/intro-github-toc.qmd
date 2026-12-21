@@ -1,17 +1,17 @@
 ---
-title: "TOC: A brief introduction to Git/GitHub"
+title: A brief introduction to Git/GitHub
 ---
 
 
 ::: {.course-content}
-# Course Content
+# Course content
 
 - [Introduction to Git/GitHub](github-introduction/github-introduction.qmd)
-- [Installation and Setup](github-install-setup/github-install-setup.qmd)
-- [Basic Use](github-basic-use/github-basic-use.qmd)
+- [Git and GitHub installation and setup](github-install-setup/github-install-setup.qmd)
+- [Basic Git and GitHub use](github-basic-use/github-basic-use.qmd)
 - [Git and GitHub in Positron](github-positron/github-positron.qmd)
-- [Branches, Forks, and Pull Requests](github-forks-prs/github-forks-prs.qmd)
-- [Additional Topics](github-additional-topics/github-additional-topics.qmd)
-- [Further Resources](github-resources/github-resources.qmd)
+- [Branches, forks, and pull requests](github-forks-prs/github-forks-prs.qmd)
+- [Additional Git and GitHub topics](github-additional-topics/github-additional-topics.qmd)
+- [Further Git and GitHub resources](github-resources/github-resources.qmd)
 
 :::

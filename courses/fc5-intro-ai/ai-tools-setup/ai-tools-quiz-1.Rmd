@@ -4,10 +4,10 @@ What does the unit mean by an agentic AI tool?
 
 Answerlist
 ----------
-* A tool that works only in a web browser.
-* A tool that answers questions and requires you to copy every edit by hand.
-* A tool that can work directly with files in your project when you give it access.
-* A tool that can only suggest changes to a single line of code.
+* A tool that works only in a web browser
+* A tool that answers questions and requires you to copy every edit by hand
+* A tool that can work directly with files in your project when you give it access
+* A tool that can only suggest changes to a single line of code
 
 Solution
 ========

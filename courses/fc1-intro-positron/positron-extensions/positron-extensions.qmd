@@ -1,5 +1,5 @@
 ---
-title: Positron Extensions
+title: Positron extensions
 ---
 
 ::: {.unit-overview}
@@ -42,7 +42,7 @@ View the slide deck for this unit: [Slides](positron-extensions-slides.qmd){targ
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](positron-extensions-transcript.md)
 
@@ -65,9 +65,9 @@ Positron comes with a number of extensions already installed. To see and manage 
 
 By default, you see a list of installed extensions. If you just installed Positron, some extensions might need updating. Go ahead and update them. Some might need a restart of the extension (occasionally, you might have to fully restart Positron).
 
-Extensions can be turned on and off. Enabled extensions are shown normally. Those that are installed but disabled are grayed out. It's generally safe to disable extensions you don't need. Just click on the gear icon next to the extension name, then click on 'Disable'. You can always re-enable it later.
+Extensions can be turned on and off. Enabled extensions are shown normally. Those that are installed but disabled are grayed out. It's generally safe to disable extensions you don't need. Just click on the gear icon next to the extension name, then click on **Disable**. You can always re-enable it later.
 
-Enabling or disabling extensions can be helpful for specific situations. For instance there are various extensions that can give you access to AI support. It could be that you don't want to use one of them for a while, since it is getting in the way of your coding or writing. You can then disable the extension by clicking on the gear icon, then on 'Disable' (you have to likely restart it). You can also disable extensions for specific projects (which Positron calls workspaces). Say you have some project with sensitive data where you don't want AI to operate on. You can turn the AI off for that project/workspace.
+Enabling or disabling extensions can be helpful for specific situations. For instance there are various extensions that can give you access to AI support. It could be that you don't want to use one of them for a while, since it is getting in the way of your coding or writing. You can then disable the extension by clicking on the gear icon, then on **Disable** (you have to likely restart it). You can also disable extensions for specific projects (which Positron calls workspaces). Say you have some project with sensitive data where you don't want AI to operate on. You can turn the AI off for that project/workspace.
 
 Finally, if you decide you don't like an extension at all, just click on it to completely uninstall it.
 
@@ -75,7 +75,7 @@ Finally, if you decide you don't like an extension at all, just click on it to c
 ## Getting extensions
 
 
-You can install more extensions to get extra functionality. Getting extensions is easy. Let's practice and install an additional extension. First, choose **File** → **Open File** and open some `CSV` file on your computer. If you don't have one readily available, ask your favorite AI to make you one, e.g. with a prompt like _"Generate a small, realistic dataset with 10 variables and 20 observations. Return the result as a downloadable CSV file."_
+You can install more extensions to get extra functionality. Getting extensions is easy. Let's practice and install an additional extension. First, choose **File → Open File** and open a CSV file on your computer. If you don't have one readily available, ask your favorite AI to make you one, e.g. with a prompt like _"Generate a small, realistic dataset with 10 variables and 20 observations. Return the result as a downloadable CSV file."_
 
 The file should open in the main window, and you should see a nicely formatted data frame. This formatting is courtesy of Positron, one of the many nice features of this IDE. But let's say we don't want to have it pre-formatted by Positron. Select **Open as Plain Text File** in the action bar. This should open the CSV file as simple text, you'll see entries separated by commas. That's ok, but a bit hard to read. So let's improve this with an extension.
 
@@ -89,7 +89,7 @@ Recall that Positron is based on VS Code. To learn a bit more about Positron ext
 ## Configuring extensions
 
 
-Many extensions have their own settings that allow you to adjust their behavior. Simply click on the extension you want to customize, then in the title area of the extension, next to `Auto Update`, click on the gear icon and go to `Settings`. For instance if you do that for the `Quarto` extension that comes pre-installed with Positron, you see a long list of settings you can change. There is for instance 'Quarto > Render > Preview Type'. It's by default set to internal, meaning Quarto documents are shown inside Positron. If you want to show them in the browser (we personally prefer that), you can change the setting to 'external'. The *Brief Introduction to Quarto* course explains rendering and previewing in more detail.
+Many extensions have their own settings that allow you to adjust their behavior. Simply click on the extension you want to customize, then in the title area of the extension, next to **Auto Update**, click on the gear icon and go to **Settings**. For instance if you do that for the Quarto extension that comes pre-installed with Positron, you see a long list of settings you can change. There is for instance **Quarto → Render → Preview Type**. It is set to **Internal** by default, meaning Quarto documents are shown inside Positron. If you want to show them in the browser (we personally prefer that), you can change the setting to **External**. *A brief introduction to Quarto* explains rendering and previewing in more detail.
 
 
 
@@ -109,7 +109,7 @@ Extensions are a way to add extra functionality to Positron. They are easy to in
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 * [Positron extension development guide](https://positron.posit.co/extension-development.html) - this is advanced and it's likely you'll never need or want to develop your own extension, but it's good to know that you could.
 :::
 <!-- end unit-resources div -->

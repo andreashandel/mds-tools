@@ -1,5 +1,5 @@
 ---
-title: Additional Topics
+title: Additional Git and GitHub topics
 subtitle: ""
 ---
 
@@ -45,7 +45,7 @@ View the slide deck for this unit: [Slides](github-additional-topics-slides.qmd)
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](github-additional-topics-transcript.md)
 
@@ -72,7 +72,7 @@ If you do end up with merge conflicts -- we have all been there -- here are a fe
 
 ### Force push
 
-If you are sure your local version is the correct one, you can perform a **force push**. A force push will overwrite the remote repo with the local repo forcibly. This means that the remote will be updated with any changes that exist on your local computer. If any changes have been made to the code since you began editing (i.e. someone else has made a commit to the repo while you were working on it) they will be **destroyed** by the force push since they are not on your local repo. Use with care.
+If you are sure your local version is the correct one, you can perform a **force push**. A force push overwrites the remote repository with the local version. This means that the remote will be updated with any changes that exist on your local computer. If any changes have been made to the code since you began editing (i.e. someone else has made a commit to the repo while you were working on it) they will be **destroyed** by the force push since they are not on your local repo. Use with care.
 
 
 ### Discard changes
@@ -164,7 +164,7 @@ Fear not, there is always an option to start over. Here is how you can do that.
 
 First, move the local main repo folder and its contents to a safe location on your computer, and maybe rename it to be safe, e.g. call it `myrepo-local-old`. Then re-clone the repo from GitHub.com to your local computer and also move it to a safe location, again maybe renaming it to `myrepo-remote-old`. You now have local copies of all content in a safe location.
 
-Next, delete the entire repository both locally and on GitHub.com. To do that on GitHub.com, go to your repo, then go to `Settings` (the gear icon), scroll all the way down to the bottom, and find the `Delete this repository` button in the `Danger Zone` section. Click on it and follow the instructions.
+Next, delete the entire repository both locally and on GitHub.com. To do that on GitHub.com, go to your repo, then go to **Settings** (the gear icon), scroll all the way down to the bottom, and find the **Delete this repository** button in the **Danger Zone** section. Click on it and follow the instructions.
 
 Now, recreate an empty repository on GitHub.com. You probably want to give it the same name as before, but don't have to. Clone this new empty repository to your local computer. Then copy all the files you want to keep into this new local repository folder. Make sure to **not** copy over any files that caused problems before (e.g., large files, confidential files, etc.). Also make sure you have the right `.gitignore` file. You can also do this in bits and pieces, committing and pushing as you go along, to make sure everything works.
 
@@ -189,7 +189,7 @@ Using GitHub requires paying attention to common pitfalls like merge conflicts a
 
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 * [Git LFS documentation](https://git-lfs.com/) provides more information on setting up and using Git LFS.
 

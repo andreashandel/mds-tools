@@ -7,7 +7,7 @@ Answerlist
 * They permanently delete old commits
 * They make repositories private
 * They force everyone to work on the same files
-* They let you isolate work before merging into main
+* They let you isolate work before merging into `main`
 
 Solution
 ========

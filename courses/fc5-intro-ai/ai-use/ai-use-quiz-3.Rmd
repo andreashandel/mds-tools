@@ -4,10 +4,10 @@ An AI tool returns code that runs and produces a plausible plot. What should you
 
 Answerlist
 ----------
-* Check that the code answers your question and handles the data as intended.
-* Accept the output because the code ran without errors.
-* Accept the output if a second AI tool agrees.
-* Check the plot title and assume the calculations are correct.
+* Check that the code answers your question and handles the data as intended
+* Accept the output because the code ran without errors
+* Accept the output if a second AI tool agrees
+* Check the plot title and assume the calculations are correct
 
 Solution
 ========

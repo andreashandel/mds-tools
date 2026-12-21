@@ -4,10 +4,10 @@ Which file is used to configure a Quarto website project?
 
 Answerlist
 ----------
-* index.qmd
-* quarto.yml
-* _quarto.yml
-* site.json
+* `index.qmd`
+* `quarto.yml`
+* `_quarto.yml`
+* `site.json`
 
 Solution
 ========

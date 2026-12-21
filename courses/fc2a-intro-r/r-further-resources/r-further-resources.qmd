@@ -1,5 +1,5 @@
 ---
-title: Further R Resources
+title: Further R resources
 ---
 
 ::: {.unit-overview}
@@ -41,7 +41,7 @@ View the slide deck for this unit: [Slides](r-further-resources-slides.qmd){targ
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](r-further-resources-transcript.md)
 
@@ -101,7 +101,7 @@ This unit provided a few pointers to resources that can help you learn R further
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 See [Selected learning resources](#selected-learning-resources) for tutorials, books, and quick references.
 

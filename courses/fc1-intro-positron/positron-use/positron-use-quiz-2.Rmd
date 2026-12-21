@@ -4,10 +4,10 @@ You edit a line and see a dot on the editor tab. What does the dot indicate?
 
 Answerlist
 ----------
-* The file contains a search match.
-* The file has been renamed.
-* The file has been saved to disk.
-* The open file has unsaved edits.
+* The file contains a search match
+* The file has been renamed
+* The file has been saved to disk
+* The open file has unsaved edits
 
 Solution
 ========

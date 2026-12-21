@@ -4,10 +4,10 @@ If you use a provider’s own AI extension in Positron, how does that differ fro
 
 Answerlist
 ----------
-* The extension interacts with you directly, so the experience can differ even when the underlying model is the same.
-* The two setups always behave exactly the same when they use the same model.
-* The extension only works outside Positron.
-* The extension automatically connects every model provider in Posit Assistant.
+* The extension interacts with you directly, so the experience can differ even when the underlying model is the same
+* The two setups always behave exactly the same when they use the same model
+* The extension only works outside Positron
+* The extension automatically connects every model provider in Posit Assistant
 
 Solution
 ========

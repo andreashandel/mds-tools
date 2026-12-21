@@ -1,5 +1,5 @@
 ---
-title: R Coding Tips
+title: R coding tips
 ---
 
 ::: {.unit-overview}
@@ -43,7 +43,7 @@ View the slide deck for this unit: [Slides](r-coding-tips-slides.qmd){target="_b
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](r-coding-tips-transcript.md)
 
@@ -100,7 +100,7 @@ In this unit, we briefly discussed a few general tips and guidelines for writing
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 * If you are completely new to functions, you might want to check out the *Functions* section in [Hands-On Programming with R](https://rstudio-education.github.io/hopr/).
 * The tidyverse has a [style guide](https://style.tidyverse.org/) which is a good one to use. But you don't have to follow it, you can have your own style.
 

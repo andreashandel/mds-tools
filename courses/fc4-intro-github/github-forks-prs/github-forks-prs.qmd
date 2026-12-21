@@ -1,5 +1,5 @@
 ---
-title: Branches, Forks, and Pull Requests
+title: Branches, forks, and pull requests
 subtitle: ""
 ---
 
@@ -47,7 +47,7 @@ View the slide deck for this unit: [Slides](github-forks-prs-slides.qmd){target=
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](github-forks-prs-transcript.md)
 
@@ -61,7 +61,7 @@ Read the text transcript: [Text transcript](github-forks-prs-transcript.md)
 
 GitHub is great for collaboration. There are two main ways to collaborate on GitHub: as *collaborators* on the same repository, or via *forks* and *pull requests*. 
 
-To add collaborators to your repository, go to the repository on GitHub, click on **Settings** > **Manage access** > **Invite collaborators**. You can then search for GitHub user names or email addresses to invite people. Once they accept the invitation, they can push changes directly to your repository. This is the simplest way to collaborate if you trust the people you are working with.
+To add collaborators to your repository, go to the repository on GitHub, click on **Settings → Manage access → Invite collaborators**. You can then search for GitHub usernames or email addresses to invite people. Once they accept the invitation, they can push changes directly to your repository. This is the simplest way to collaborate if you trust the people you are working with.
 
 A potential problem with this approach is that multiple people might work on the same files at the same time, leading to *merge conflicts* when changes are pushed. To avoid this, collaborators often create separate *branches* for their work.
 
@@ -79,7 +79,7 @@ Branches are useful for projects with collaborators. Different individuals can w
 
 ## Forks
 
-To be able to use branches, you need to be an owner or member of a repository. In contrast, you can fork any public repository. A fork is a personal copy of someone else's repository. While you can only contribute directly to a repository to which you have been added as collaborator, you can fork any public repository and make changes to your copy of the repository (your fork) without needing permission from the original owner and without affecting the original repository. Forks are commonly used when you want to contribute to a project that you do not have write access to.
+To be able to use branches, you need to be an owner or member of a repository. In contrast, you can fork any public repository. A fork is a personal copy of someone else's repository. While you can only contribute directly to a repository to which you have been added as a collaborator, you can fork any public repository and make changes to your copy of the repository (your fork) without needing permission from the original owner and without affecting the original repository. Forks are commonly used when you want to contribute to a project that you do not have write access to.
 
 
 ## Making a fork 
@@ -96,13 +96,13 @@ Assume that you forked a repository because you wanted to contribute some improv
 
 Next, you ask the owner of the original repository to incorporate the updates you made in the fork into their main repository. This last part is called issuing a **pull request**. You are requesting that the other person *pull* your changes into their repository, hence the at times confusing (at least for us) terminology. Maybe thinking of it as *merge* requests or *sync* requests is better, i.e. you are requesting that they merge or sync your changes into their repository. You'll find the terminology *merge request* is used at times. If the person who controls the main repository likes your changes, they will *merge* your fork into the main branch. And just like that, you have contributed to some project becoming better!
 
-To open a pull request, go to your fork of the repo on GitHub. At the top, you should see something like `This branch is N commits ahead of NNN:main.` and next to it a `Contribute` button. Click on that button and choose **Open pull request**.
+To open a pull request, go to your fork of the repo on GitHub. At the top, you should see something like `This branch is N commits ahead of NNN:main.` and next to it a **Contribute** button. Click on that button and choose **Open pull request**.
 
 You will be taken to a page where you can provide a title and description of your changes. Be clear about what you changed and why. 
 
 Hopefully, you'll see a green check-mark that says *able to merge*. If the owner of the original repository made changes to the same files you did, it could have created a merge conflict. Hopefully, this won't be the case. If it is, you might want to put the file that has been edited by both into a safe location outside of your repository, then pull the latest version of the original repository into your local copy, re-apply your changes, commit and push again.
 
-In either case (merge conflict or not), you can click the green button and *Create a pull request*. This should send a notification to the owner of the repository that a pull request was created. 
+In either case (merge conflict or not), you can click the green button and **Create a pull request**. This should send a notification to the owner of the repository that a pull request was created.
 
 
 ## Merge a pull request
@@ -128,7 +128,7 @@ We discussed branches, forks, and pull requests. As you continue your GitHub jou
 
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 * [The Repositories section of the GitHub Docs](https://docs.github.com/en/repositories) provides more information on branches.
 * [The Pull Request section of the GitHub Docs](https://docs.github.com/en/pull-requests) provides more information on forks and pull requests.

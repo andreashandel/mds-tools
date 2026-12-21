@@ -4,19 +4,19 @@ subtitle: ""
 ---
 
 ::: {.course-overview}
-# Course Overview
+# Course overview
 
 This course provides a brief introduction to Git and GitHub.
 
 The focus is on getting you set up so you can start using Git/GitHub. The information we provide is not a thorough course on Git/GitHub. You'll be doing a lot of _learning as you go_ once you start using these tools.
 
-This course focuses on the _how_ of Git/GitHub, and only briefly talks about the big-picture for _why_ to use Git/GitHub.
+This course focuses on how to use Git and GitHub and briefly discusses why you might use them.
 
 :::
 
 
 ::: {.course-goals}
-# Course Goals
+# Course goals
 * Understand what Git and GitHub are and what they are good for.
 * Install Git and create and set up a GitHub account.
 * Be able to perform basic Git/GitHub operations. 
@@ -29,7 +29,7 @@ This course focuses on the _how_ of Git/GitHub, and only briefly talks about the
 
 <!--
 ::: {.course-stats}
-# Course Stats
+# Course stats
 
 - N videos (X minutes)
 - N modules, M units
@@ -42,9 +42,9 @@ This course focuses on the _how_ of Git/GitHub, and only briefly talks about the
 
 
 ::: {.course-prerequisites}
-# Course Prerequisites
+# Course prerequisites
 
-We show how to use Git/GitHub with Positron. For that, you should be familiar with Positron at least at the level covered in our [**Brief Introduction to Positron** course](fc1-intro-positron.qmd).
+We show how to use Git/GitHub with Positron. For that, you should be familiar with Positron at least at the level covered in *A brief introduction to Positron*.
 
 If you don't want to use Git/GitHub through Positron, you can skip that part of the course and still follow along with the rest.
 
@@ -54,15 +54,16 @@ If you don't want to use Git/GitHub through Positron, you can skip that part of 
 
 
 ::: {.course-content}
-# Course Content
+# Course content
 
 - Introduction to Git/GitHub
-- Installation and Setup
-- Basic Use
+- Git and GitHub installation and setup
+- Basic Git and GitHub use
 - Git and GitHub in Positron
-- Branches, Forks, and Pull Requests
-- Additional Topics
-- Further Resources
+- Branches, forks, and pull requests
+- Additional Git and GitHub topics
+- Further Git and GitHub resources
+
 
 :::
 

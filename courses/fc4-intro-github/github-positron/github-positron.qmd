@@ -43,7 +43,7 @@ View the slide deck for this unit: [Slides](github-positron-slides.qmd){target="
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](github-positron-transcript.md)
 
@@ -60,7 +60,7 @@ The GitHub Desktop application is generally a bit more user- and beginner-friend
 
 ## Git/GitHub in Positron
 
-Positron has built-in Git support. You can find it on the left sidebar, it is generally the third icon from the top (the icon looks like a branch with a dot at each end). If you have a project open that is also a GitHub repository, you will see information in the Git panel that shows you what files have changed (top part) and the history of your project (bottom part).
+Positron has built-in Git support. Select **Source Control** in the **Activity Bar** on the left. Its icon looks like a branch with a dot at each end. If you have a project open that is also a GitHub repository, you will see information in the **Source Control** view that shows you what files have changed (top part) and the history of your project (bottom part).
 
 Through this panel, you can do the same push/pull/commit workflow as in GitHub Desktop, but without leaving Positron.
 
@@ -73,13 +73,13 @@ Let's go through a minimal Git workflow in Positron. Open the GitHub repository 
 
 If you recently did a push/pull with GitHub Desktop, the panel showing changes should be empty. You will also see in the bottom panel that the `main` symbol (your local repo) and the `origin/main` symbol (the remote repo on GitHub) are in sync and on the same line.
 
-Now edit `README.md` or another file you created in that repository. After saving the file, go back to the Git panel in Positron. You should see the changed file listed in the top panel.
+Now edit `README.md` or another file you created in that repository. After saving the file, go back to the **Source Control** view in Positron. You should see the changed file listed in the top panel.
 
-You will also see the `Commit` button. In the box above, write a short, descriptive commit message. Then click the `Commit` button.
+You will also see the **Commit** button. In the box above, write a short, descriptive commit message. Then click the **Commit** button.
 
 You will see in the bottom panel that your local `main` branch is now ahead of the `origin/main` branch by one commit. This means you have changes locally that are not yet on GitHub.
 
-Now click the `Push` button on top of the lower panel (the outgoing arrow symbol) to send your local commit to GitHub.
+Now click the **Push** button on top of the lower panel (the outgoing arrow symbol) to send your local commit to GitHub.
 
 
 :::
@@ -96,7 +96,7 @@ Positron provides an alternative to GitHub Desktop for performing Git/GitHub tas
 
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 * [The Positron documentation](https://positron.posit.co/git.html) provides a few more details for using Git in Positron.
 * [The VS Code documentation](https://code.visualstudio.com/docs/sourcecontrol/overview) has very detailed instructions and explanations of Git functionality in VS Code that also apply to Positron.
@@ -122,7 +122,7 @@ exams2forms::exams2forms(file = quizzes, title = 'github-positron-quiz')
 
 ::: {.unit-exercise}
 # Practice
-* Open a GitHub repository in Positron. As needed, find one online and clone it to your computer (with or without forking it). Change a few files in the repo, then commit and push the changes to GitHub using Positron's Git panel.
+* Open a GitHub repository in Positron. As needed, find one online and clone it to your computer (with or without forking it). Change a few files in the repo, then commit and push the changes to GitHub using Positron's **Source Control** view.
 
 
 :::

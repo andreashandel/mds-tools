@@ -43,7 +43,7 @@ View the slide deck for this unit: [Slides](r-introduction-slides.qmd){target="_
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](r-introduction-transcript.md)
 
@@ -94,7 +94,7 @@ This unit explained what R is and its strengths and weaknesses.
 
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 Since R is widely used, there's a ton of information available. The official R website is actually not the best source for introductory documentation, but the Internet is full of tutorials on every aspect of R. Google will help you find information, and your favorite AI tool can explain things or write code for you.
 
@@ -106,7 +106,7 @@ Since R is widely used, there's a ton of information available. The official R w
 ::: {.unit-quiz}
 # Test yourself
 
-```{r qsp-quiz}
+```{r r-introduction-quiz}
 #| echo: false
 #| results: "asis"
 quizzes <- list("r-introduction-quiz-1.Rmd", "r-introduction-quiz-2.Rmd", "r-introduction-quiz-3.Rmd")

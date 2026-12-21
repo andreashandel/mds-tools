@@ -4,10 +4,10 @@ Why can results from AI tools be hard to reproduce?
 
 Answerlist
 ----------
-* AI tools never change.
-* AI tools can be updated and have randomness in outputs.
-* AI tools only run on local machines.
-* AI tools always use fixed seeds.
+* AI tools never change
+* AI tools can be updated and have randomness in outputs
+* AI tools only run on local machines
+* AI tools always use fixed seeds
 
 Solution
 ========

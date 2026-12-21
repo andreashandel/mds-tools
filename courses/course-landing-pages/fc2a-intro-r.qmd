@@ -3,9 +3,9 @@ title: A brief introduction to R
 ---
 
 ::: {.course-overview}
-# Course Overview
+# Course overview
 
-This course provides a very brief introduction to the `R` programming language. We cover install, setup and first steps. This course is not meant to teach you how to code in `R`, only to get you started with using it.
+This course provides a very brief introduction to the R programming language. We cover installation, setup, and first steps. This course is not meant to teach you how to code in R, only to get you started with using it.
 
 
 
@@ -13,18 +13,18 @@ This course provides a very brief introduction to the `R` programming language. 
 
 
 ::: {.course-goals}
-# Course Goals
+# Course goals
 
 * Know what R is.
 * Have R successfully installed and set up.
 * Be familiar with some basic R use.
 * Be able to run R code.
-* Understand the ideas of packages and how to manage them.
+* Understand what packages are and how to manage them.
 :::
 
 <!--
 ::: {.course-stats}
-# Course Stats
+# Course stats
 
 - N videos (X minutes)
 - N modules, M units
@@ -37,25 +37,26 @@ This course provides a very brief introduction to the `R` programming language. 
 
 
 ::: {.course-prerequisites}
-# Course Prerequisites
+# Course prerequisites
 
-This course assumes you have installed Positron and are familiar with the material in [A brief introduction to Positron](fc1-intro-positron.qmd).
+This course assumes you have installed Positron and are familiar with the material in *A brief introduction to Positron*.
 
 :::
 
 
 
 ::: {.course-content}
-# Course Content
+# Course content
 
 - Introduction to R
-- R Installation and Setup
+- R installation and setup
 - Using R through Positron
-- Basics of Coding in R
-- R Packages
-- R tidyverse, tidymodels and more
-- R Coding Tips
-- Further R Resources
+- Basics of coding in R
+- R packages
+- R tidyverse, tidymodels, and more
+- R coding tips
+- Further R resources
+
 :::
 
 

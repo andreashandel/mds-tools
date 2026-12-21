@@ -4,10 +4,10 @@ Which risk is highlighted when sharing data with AI tools?
 
 Answerlist
 ----------
-* Data is always deleted immediately.
-* Data may be stored on company servers and used for training.
-* Data becomes public automatically.
-* Data cannot be processed by AI tools.
+* Data is always deleted immediately
+* Data may be stored on company servers and used for training
+* Data becomes public automatically
+* Data cannot be processed by AI tools
 
 Solution
 ========

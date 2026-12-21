@@ -4,10 +4,10 @@ Which command renders a Quarto document without opening a preview?
 
 Answerlist
 ----------
-* quarto render name-of-file.qmd
-* quarto preview name-of-file.qmd
-* quarto check
-* quarto --version
+* `quarto render name-of-file.qmd`
+* `quarto preview name-of-file.qmd`
+* `quarto check`
+* `quarto --version`
 
 Solution
 ========

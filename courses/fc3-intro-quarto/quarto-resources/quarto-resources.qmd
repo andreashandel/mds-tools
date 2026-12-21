@@ -1,5 +1,5 @@
 ---
-title: Further Resources
+title: Further Quarto resources
 ---
 
 ::: {.unit-overview}
@@ -43,7 +43,7 @@ View the slide deck for this unit: [Slides](quarto-resources-slides.qmd){target=
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](quarto-resources-transcript.md)
 
@@ -83,7 +83,7 @@ This unit provided some additional pointers towards resources that will be helpf
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 See [Official documentation](#official-documentation) and [Community support](#community-support) above.
 

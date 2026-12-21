@@ -1,5 +1,5 @@
 ---
-title: Further Positron Resources
+title: Further Positron resources
 ---
 
 ::: {.unit-overview}
@@ -42,7 +42,7 @@ View the slide deck for this unit: [Slides](positron-resources-slides.qmd){targe
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](positron-resources-transcript.md)
 
@@ -73,7 +73,7 @@ It also means that most - [though not all](https://positron.posit.co/extensions.
 
 When you open a folder or workspace in Positron for the first time, you might be asked if you trust the authors of the files in that folder/workspace. This is a security feature to prevent malicious code from running on your computer without your knowledge. If you are working on your own projects, you can generally safely trust the folder. If you are working on projects from others, make sure you know and trust the source before trusting the folder.
 
-If you want to change the overall trust settings, you can go to 'Settings', then search for 'trust'. You can adjust various settings related to trust. For instance if you don't want to get these notifications, you can set `Trust: Startup Prompt` to _never_.
+If you want to change the overall trust settings, you can go to **Settings**, then search for 'trust'. You can adjust various settings related to trust. For instance if you don't want to get these notifications, you can set `Trust: Startup Prompt` to _never_.
 
 
 
@@ -99,7 +99,7 @@ You reached the end of the brief Introduction to Positron Course. This should ge
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 See the tutorials and resources linked above.
 

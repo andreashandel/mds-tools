@@ -40,7 +40,7 @@ View the slide deck for this unit: [Slides](positron-configuration-slides.qmd){t
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](positron-configuration-transcript.md)
 
@@ -66,14 +66,14 @@ There are way too many settings to cover them all here, but you can search for s
 * Adjust **Editor Font Size** to make code easier to read.
 * Use **Editor Word Wrap** to control whether long lines wrap in the editor.
 
-One important fact to keep in mind: You can change settings globally (for all projects) or per project. If you want to change a setting only for the current project, make sure to select the *Workspace* tab at the top of the settings window. If you want to change it globally, select the *User* tab at the top of the settings window.
+One important fact to keep in mind: You can change settings globally (for all projects) or per project. If you want to change a setting only for the current project, make sure to select the **Workspace** tab at the top of the settings window. If you want to change it globally, select the **User** tab at the top of the settings window.
 
 
 ## Themes 
 
 You can change the layout and look of Positron to suit your preferences. The easiest way to do so is to explore pre-made themes. If you want to have even more control, you can customize further. For most users, this is probably not worth it.
 
-You can explore themes by clicking on the gear icon in the lower left corner, then selecting *Themes* and *Color Theme*. This opens a list of available themes. Explore them to see what you might like.
+You can explore themes by clicking on the gear icon in the lower left corner, then selecting **Themes** and **Color Theme**. This opens a list of available themes. Explore them to see what you might like.
 
 Theme selection can help adjust things to make work as ergonomic for you as possible. It's completely your choice how you set up your colors. To be clear, the themes do not change anything about the code; they are just potentially helping you read/write code. 
 
@@ -83,7 +83,7 @@ Theme selection can help adjust things to make work as ergonomic for you as poss
 
 Some users prefer different keyboard shortcuts for common commands. Positron allows you to customize these key bindings to match your workflow. 
 
-You can access key bindings by clicking the gear icon in the lower left corner, then selecting *Keyboard Shortcuts*. This opens a list of all available commands and their current key bindings. You can search for specific commands and change their shortcuts by clicking the pencil icon next to them. 
+You can access key bindings by clicking the gear icon in the lower left corner, then selecting **Keyboard Shortcuts**. This opens a list of all available commands and their current key bindings. You can search for specific commands and change their shortcuts by clicking the pencil icon next to them.
 
 <!-- For instance, in Positron, to quickly turn code into comments (by adding a `#` in front of it for R code), the default is to select the code chunk you want to comment out and then press the `Ctrl/Cmd + /` keyboard shortcut. This differs from RStudio, where it is the `Ctrl/Cmd + Shift + C` shortcut. If you prefer the RStudio shortcut, you can change it in Positron.  -->
 
@@ -109,7 +109,7 @@ You can customize Positron to fit your workflow and preferences. You can change 
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 * [Fun with Positron](https://www.andrewheiss.com/blog/2024/07/08/fun-with-positron/) - in this blog post, Andrew Heiss discusses some ways he likes to customize Positron.
 

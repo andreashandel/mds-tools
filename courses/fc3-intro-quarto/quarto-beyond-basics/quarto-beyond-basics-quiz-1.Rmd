@@ -4,10 +4,10 @@ Which presentation format does the unit recommend as a default choice?
 
 Answerlist
 ----------
-* beamer
-* revealjs
-* docx
-* pdf
+* `beamer`
+* `revealjs`
+* `docx`
+* `pdf`
 
 Solution
 ========

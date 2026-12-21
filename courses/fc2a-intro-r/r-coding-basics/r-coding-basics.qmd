@@ -1,5 +1,5 @@
 ---
-title: Basics of Coding in R
+title: Basics of coding in R
 ---
 
 ::: {.unit-overview}
@@ -43,7 +43,7 @@ View the slide deck for this unit: [Slides](r-coding-basics-slides.qmd){target="
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](r-coding-basics-transcript.md)
 
@@ -242,7 +242,7 @@ coding, see the *Further Resources* unit.
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 -   The [Posit (formerly RStudio) Community
     Forum](https://forum.posit.co/) is also a great place to ask for

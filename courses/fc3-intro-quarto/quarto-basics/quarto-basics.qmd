@@ -1,5 +1,5 @@
 ---
-title: Quarto Basics
+title: Quarto basics
 ---
 
 ::: {.unit-overview}
@@ -44,7 +44,7 @@ View the slide deck for this unit: [Slides](quarto-basics-slides.qmd){target="_b
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](quarto-basics-transcript.md)
 
@@ -159,11 +159,11 @@ This unit introduced the basics of Quarto documents, including their structure, 
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 * The [Quarto Website](https://quarto.org) provides comprehensive information on Quarto features and usage.
-* The [Get Started section](https://quarto.org/docs/get-started/) of the Quarto website has a bit more information to get started, including a bit of 'behind the scenes' details.
+* The [Get Started section](https://quarto.org/docs/get-started/) of the Quarto website has a bit more information to get started, including some background.
 * For documentation on Markdown syntax, check the [Markdown Basics guide](https://quarto.org/docs/authoring/markdown-basics.html) of the Quarto website, and the references linked there.
-* For more details on Code chunks, check the `Computation` section of the [Quarto Guide](https://quarto.org/docs/guide/).
+* For more details on code chunks, check the `Computation` section of the [Quarto Guide](https://quarto.org/docs/guide/).
 * While there's no single place on the Quarto website that explains all of YAML, the `Documents` section of the [Quarto Guide](https://quarto.org/docs/guide/) is a good starting point.
 
 

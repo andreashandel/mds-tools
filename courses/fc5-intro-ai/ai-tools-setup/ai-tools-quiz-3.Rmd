@@ -4,10 +4,10 @@ What does the unit say about the pace of change in AI tools?
 
 Answerlist
 ----------
-* The field is stable and unlikely to change.
-* The field is rapidly evolving with frequent new tools.
-* The field is declining and shrinking.
-* The field is only focused on image generation.
+* The field is stable and unlikely to change
+* The field is rapidly evolving with frequent new tools
+* The field is declining and shrinking
+* The field is only focused on image generation
 
 Solution
 ========

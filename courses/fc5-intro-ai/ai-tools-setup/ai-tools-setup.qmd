@@ -6,7 +6,7 @@ subtitle: ""
 ::: {.unit-overview}
 # Overview
 
-This is a brief introduction to some currently available LLM AI tools useful for coding and data analysis tasks, especially within our tool stack.
+This is a brief introduction to some currently available AI tools useful for coding and data analysis tasks, especially within our tool stack.
 
 This is a rapidly changing area, so be sure to explore and try out new tools as they become available.
 
@@ -46,7 +46,7 @@ View the slide deck for this unit: [Slides](ai-tools-slides.qmd){target="_blank"
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](ai-tools-transcript.md)
 
@@ -62,13 +62,13 @@ As with the underlying AI tools, the way to use them is changing rapidly. This i
 
 
 
-## Main LLM AI tools
+## Common AI tools {#main-llm-ai-tools}
 
-Currently, the main LLM AI tools that are widely used are from OpenAI (ChatGPT), Google (Gemini) and Anthropic (Claude). Microsoft also has Copilot. Other tools exist, including open-source tools.
+Currently, the main AI tools that are widely used are from OpenAI (ChatGPT), Google (Gemini) and Anthropic (Claude). GitHub also offers GitHub Copilot. Other tools exist, including open-source tools.
 
 Almost all of the major players provide free access to their less powerful models, and paid access to their more powerful ones. The more powerful ones tend to be much better, so in general, trying to get access to those flagship models is a good idea. That said, even the free ones can be quite useful.
 
-For open source tools, one still needs a server to run them, and that for most people requires a subscription to some service (e.g. Positron's _Posit AI Pass_ through the _Posit Assistant_). 
+For open-source tools, one still needs a server to run them, and that for most people requires a subscription to some service (e.g. Positron's _Posit AI Pass_ through the _Posit Assistant_).
 
 **It is important to use a tool that has _agentic_ abilities. That means the AI tool should be set up such that it can directly work in your project and can access and write/edit/change files and folders inside the project. Without this ability, the performance of the AI tool will be severely limited.**
 
@@ -79,20 +79,20 @@ One of the great features of Positron is that it provides AI integration. It com
 
 The assistant is under rapid development. Please [check the official Posit AI assistant documentation](https://assistant.posit.co/) for detailed and up-to-date information. To use Posit Assistant, you need to have a subscription to some AI model provider. Posit itself provides access through their (paid) [Posit AI Pass](https://posit.ai/). Posit Assistant also supports [many other models](https://assistant.posit.co/docs/getting-started/providers/).
 
-If you are a student and qualify for the [GitHub student developer pack](https://education.github.com/pack) you get GitHub Pro, which comes with the GitHub Copilot AI. This is one of the AI tools supported by Posit Assistant. Thus, this is a free way to get access to an LLM AI tool that works within Positron. Through GitHub Copilot, you can get access to several providers such as ChatGPT Codex and Claude Code.
+If you are a student and qualify for the [GitHub Student Developer Pack](https://education.github.com/pack) you get GitHub Pro, which comes with GitHub Copilot. This is one of the AI tools supported by Posit Assistant. Thus, this is a free way to get access to an AI tool that works within Positron. Through GitHub Copilot, you can get access to models from several providers, including OpenAI and Anthropic.
 
 
 
-## Positron AI Extensions
+## Positron AI extensions
 
-Positron also supports other AI tools through _Extensions_. There is for instance an extension for ChatGPT's Codex tool and Claude's Code tool. It is very easy to install and activate these extensions. Just make sure you install the official extensions, i.e. Claude Code from Anthropic or Codex from OpenAI. Once you have installed the extensions and logged in, you can then access the AI models through a sidebar inside Positron. The problem is that you'll need an account with the provider of the LLM model you want to use, and will likely need to pay for use, either per token or through a subscription. The free accounts with either provider do not work for this.
+Positron also supports other AI tools through _Extensions_. There is for instance an extension for OpenAI's Codex and Anthropic's Claude Code. It is very easy to install and activate these extensions. Just make sure you install the official extensions, i.e. Claude Code from Anthropic or Codex from OpenAI. Once you have installed the extensions and logged in, you can then access the tools through a sidebar inside Positron. The problem is that you'll need an account with the provider of the LLM model you want to use, and will likely need to pay for use, either per token or through a subscription. The free accounts with either provider do not work for this.
 
-Note that this use removes the _Posit Assistant_ layer. This means the AI might behave differently, even if you use the same model (e.g. Claude Code through the Extension versus through Posit Assistant). It might be worth experimenting to decide if you prefer to go through the Posit Assistant or not.
+Note that this use removes the _Posit Assistant_ layer. This means the AI might behave differently, even if you use the same underlying model (for example, a Claude model through the Claude Code extension or Posit Assistant). It might be worth experimenting to decide if you prefer to go through the Posit Assistant or not.
 
 
 ## AI tools outside Positron
 
-At this point, the main providers have apps you can install that give you access to their agentic tools like ChatGPT Codex and Claude Code. If you use these tools in Codex/Code mode and point them to your project repository, they can do work in the same way as they would do if you used them through the Positron extension. The experience and results you get should be pretty much the same. The only difference is the setup. If you use the Positron extension, it's all inside the same app, but the AI only lives in an often small window inside Positron. If you use the stand-alone app, you will have to switch back and forth between Positron and the app, but you get a full window in which to interact with the AI.  
+At this point, the main providers have apps you can install that give you access to their agentic tools like Codex and Claude Code. If you use these tools in their coding mode and point them to your project repository, they can do work in the same way as they would do if you used them through the Positron extension. The experience and results you get should be pretty much the same. The only difference is the setup. If you use the Positron extension, it's all inside the same app, but the AI only lives in an often small window inside Positron. If you use the stand-alone app, you will have to switch back and forth between Positron and the app, but you get a full window in which to interact with the AI.
 
 
 ## Recommended setup 
@@ -100,9 +100,9 @@ At this point, the main providers have apps you can install that give you access
 Unfortunately, UGA currently does not provide all students with a subscription to one of the AI models that includes the ability to use it in agentic mode, i.e. one of the ways just described. Some students have been able to get such a subscription to a UGA pilot program, but it's not universal. 
 The current recommendations for AI setup for this class are as follows:
 
-- If you have access to one of the premium models through UGA (ChatGPT Codex or Claude Code, unfortunately, UGA's Google Gemini subscription doesn't work), use it. 
+- If you have access to a premium tool through UGA (Codex or Claude Code, unfortunately, UGA's Google Gemini subscription doesn't work), use it.
 - Get the GitHub Pro student account with Copilot, then connect Copilot inside Posit Assistant and use one of the available models.
-- Subscribe to one of the premium providers yourself, and use it through Posit Assistant or the Positron extension. I recommend either Claude Code or ChatGPT Codex or Posit's own Posit AI Pass. If you do this, make sure you use the agentic mode of the tool, so it can work directly in your project.
+- Subscribe to one of the premium providers yourself, and use it through Posit Assistant or the Positron extension. I recommend either Claude Code or Codex or Posit's own Posit AI Pass. If you do this, make sure you use the agentic mode of the tool, so it can work directly in your project.
 
 
 :::
@@ -112,7 +112,7 @@ The current recommendations for AI setup for this class are as follows:
 ::: {.unit-summary}
 # Summary
 
-LLM AI tools are changing rapidly, both the underlying foundation models from companies like ChatGPT, Claude and Google, and the many tools that integrate those models into your modeling and data science workflow. The ones described above are great starting points. The important thing is to try existing ones, and keep exploring as new ones become available. 
+AI tools are changing rapidly, both the underlying foundation models from providers such as OpenAI, Anthropic, and Google, and the many tools that integrate those models into your modeling and data science workflow. The ones described above are great starting points. The important thing is to try existing ones, and keep exploring as new ones become available.
 
 
 
@@ -121,8 +121,8 @@ LLM AI tools are changing rapidly, both the underlying foundation models from co
 
 
 ::: {.unit-resources}
-# Further Resources
-* [Positron AI Assistant documentation](https://positron.posit.co/assistant.html)
+# Further resources
+* [Posit Assistant documentation](https://positron.posit.co/assistant.html)
 
 :::
 <!-- end unit-resources div -->
@@ -144,8 +144,8 @@ exams2forms::exams2forms(file = quizzes, title = 'ai-tools-quiz')
 
 ::: {.unit-exercise}
 # Practice
-* Explore the Positron AI assistant and try using it to help with a coding or data analysis task.
-* Install `ellmer` and try using it to interact with an LLM AI tool from within R.
+* Explore Posit Assistant and try using it to help with a coding or data analysis task.
+* Install `ellmer` and try using it to interact with an AI tool from within R.
 
 :::
 <!-- end unit-exercise div -->

@@ -4,10 +4,10 @@ Which resource does the unit recommend for accessible commentary on how people u
 
 Answerlist
 ----------
-* The `ellmer` R package.
-* Ethan Mollick’s *One Useful Thing*.
-* The deep learning chapter of *Hands-On Machine Learning with R*.
-* The `vitals` R package.
+* The `ellmer` R package
+* Ethan Mollick’s *One Useful Thing*
+* The deep learning chapter of *Hands-On Machine Learning with R*
+* The `vitals` R package
 
 Solution
 ========

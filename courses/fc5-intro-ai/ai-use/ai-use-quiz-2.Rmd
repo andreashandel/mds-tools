@@ -4,10 +4,10 @@ You want help writing R code for a confidential dataset. What approach does the 
 
 Answerlist
 ----------
-* Upload the dataset and ask the AI to delete it afterward.
-* Paste a few confidential records to show how the data are organized.
-* Describe the data structure or use a made-up dataset, then review and run the resulting code on the real data yourself.
-* Ask the AI to guess the results without writing any code.
+* Upload the dataset and ask the AI to delete it afterward
+* Paste a few confidential records to show how the data are organized
+* Describe the data structure or use a made-up dataset, then review and run the resulting code on the real data yourself
+* Ask the AI to guess the results without writing any code
 
 Solution
 ========

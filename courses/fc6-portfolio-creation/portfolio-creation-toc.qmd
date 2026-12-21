@@ -1,15 +1,15 @@
 ---
-title: "TOC: Online Portfolio Creation" 
+title: Creating an online portfolio
 subtitle: ""
 ---
 
 ::: {.course-content}
-# Course Content
+# Course content
 
 
-* [Introduction and Motivation](./portfolio-introduction/portfolio-introduction.qmd)
-* [Creating an Online Portfolio](./portfolio-creation/portfolio-creation.qmd)
-* [Further Resources](./portfolio-resources/portfolio-resources.qmd)
+- [Introduction to online portfolios](./portfolio-introduction/portfolio-introduction.qmd)
+- [Building a portfolio website](./portfolio-creation/portfolio-creation.qmd)
+- [Further portfolio resources](./portfolio-resources/portfolio-resources.qmd)
 
 :::
 

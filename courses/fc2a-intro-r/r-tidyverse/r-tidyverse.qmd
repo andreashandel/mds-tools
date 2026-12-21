@@ -1,5 +1,5 @@
 ---
-title: R tidyverse, tidymodels and more
+title: R tidyverse, tidymodels, and more
 ---
 
 ::: {.unit-overview}
@@ -43,7 +43,7 @@ View the slide deck for this unit: [Slides](r-tidyverse-slides.qmd){target="_bla
 
 <!--
 ::: {.unit-transcript}
-# Text and Audio Transcripts
+# Text and audio transcripts
 
 Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 
@@ -162,7 +162,7 @@ In this unit, we briefly discussed the `tidyverse` and `tidymodels` collections 
 <!-- end unit-summary div -->
 
 ::: {.unit-resources}
-# Further Resources
+# Further resources
 
 * The book [R for Data Science](https://r4ds.had.co.nz/) by Hadley Wickham and Garrett Grolemund provides a comprehensive introduction to the tidyverse and its applications in data science.
 * The [learn section of the tidyverse website](https://www.tidyverse.org/learn/) lists further useful resources.

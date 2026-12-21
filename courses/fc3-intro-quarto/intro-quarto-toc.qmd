@@ -1,17 +1,17 @@
 ---
-title: "TOC: A brief introduction to Quarto"
+title: A brief introduction to Quarto
 subtitle: ""
 ---
 
 
 ::: {.course-content}
-# Course Content
+# Course content
 
-- [Quarto Overview](quarto-introduction/quarto-introduction.qmd)
-- [Quarto Installation and Setup](quarto-install-setup/quarto-install-setup.qmd)
+- [Quarto overview](quarto-introduction/quarto-introduction.qmd)
+- [Quarto installation and setup](quarto-install-setup/quarto-install-setup.qmd)
 - [Quarto and Positron](quarto-positron/quarto-positron.qmd)
-- [Quarto Basics](quarto-basics/quarto-basics.qmd)
+- [Quarto basics](quarto-basics/quarto-basics.qmd)
 - [More Quarto](quarto-beyond-basics/quarto-beyond-basics.qmd)
-- [Further Resources](quarto-resources/quarto-resources.qmd)
+- [Further Quarto resources](quarto-resources/quarto-resources.qmd)
 
 :::
