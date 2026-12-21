@@ -81,12 +81,10 @@ Positron is cross-platform and free. Because it's from the same folks that creat
 
 Positron is a spin-off of VS Code, which is a very popular IDE developed by Microsoft. Positron builds on top of VS Code and adds a lot of functionality that is specifically useful for data analysis and modeling projects. Because of this, Positron also supports a wide range of extensions (add-ons) that can further enhance its functionality. We'll discuss extensions in more detail in a later unit.
 
+
 ## Positron versus other IDEs
 
-
-We think that currently, Positron is a great choice because it plays nicely with Quarto and R, supports Python, Julia and Git/GitHub, and is likely to become an increasingly popular and powerful editor for projects related to modeling and data analysis.
-
-That said, almost everything we discuss and teach could also be done in a different IDE, such as VS Code or RStudio. While the instructions we provide are often Positron-specific, you should be able to get everything working in pretty much any IDE.
+Positron plays nicely with Quarto and R, supports Python, Julia and Git/GitHub, and is likely to become an increasingly popular and powerful editor for projects related to modeling and data analysis. That said, almost everything we discuss and teach could also be done in a different IDE, such as VS Code or RStudio. While the instructions we provide are often Positron-specific, you should be able to get everything working in pretty much any IDE.
 
 
 :::
@@ -128,8 +126,7 @@ exams2forms::exams2forms(file = quizzes, title = 'positron-introduction-quiz')
 ::: {.unit-exercise}
 # Practice
 
-Read through the [getting started](https://positron.posit.co/welcome.html) section of the Positron website and make sure your computer is ready for the Positron installation.
-
+Browse around on the [Positron website](https://positron.posit.co/) and read a bit more about the software.
 
 :::
 <!-- end unit-exercise div -->

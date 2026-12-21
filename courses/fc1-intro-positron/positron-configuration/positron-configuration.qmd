@@ -5,7 +5,7 @@ title: Configuring Positron
 ::: {.unit-overview}
 # Overview
 
-This unit shows how to customize Positron.
+This unit explains how you can customize Positron.
 :::
 <!-- end unit-overview div -->
 
@@ -54,7 +54,7 @@ Read the text transcript: [Text transcript](positron-configuration-transcript.md
 ## Introduction
 
 
-Like VS Code, Positron lets you customize the editor to suit your workflow. This unit covers a few common settings.
+Like VS Code, Positron lets you customize the editor to suit your workflow. You can adjust almost everything. This unit covers a few common settings. 
 
 
 ## Settings 
@@ -96,7 +96,7 @@ It should be clear from just this brief discussion that Positron is highly custo
 
 In general, if you find yourself thinking "I wish I could change Positron to do/show X", there's probably a way to do so. If it's not built into Positron, you might find the needed functionality in an extension, which is discussed in a separate unit. 
 
-And again remember, while Positron is fairly new, it's based on VS Code which has been around for a while and is widely used. So if you are trying to figure out how to customize something, it's probably better to search for "How do I do X in VS Code" instead of "How do I do X in Positron". Many of the same principles and settings apply.
+And again remember, Positron is based on VS Code which has been around for a while and is widely used. So if you are trying to figure out how to customize something, it's probably better to search for "How do I do X in VS Code" instead of "How do I do X in Positron". Many of the same principles and settings apply.
 
 :::
 <!-- end unit-reading div -->

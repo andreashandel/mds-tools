@@ -5,8 +5,7 @@ title: Further Positron resources
 ::: {.unit-overview}
 # Overview
 
-This unit explains where to find help with Positron and how to approach workspace trust prompts.
-
+This unit provides a few pointers to additional learning resources for Positron.
 :::
 <!-- end unit-overview div -->
 
@@ -81,8 +80,7 @@ If you want to change the overall trust settings, you can go to **Settings**, th
 
 
 * The Positron website has a number of [Guides](https://positron.posit.co/welcome.html) that cover various topics. They are a good starting point to learn more about specific topics. These are still fairly new and expected to grow over time.
-* The VS Code website has a large number of [Getting Started Tutorials](https://code.visualstudio.com/docs/getstarted/getting-started) that are also applicable to Positron.
-* Beyond the getting started section, the [VS Code Documentation](https://code.visualstudio.com/docs) is very comprehensive.
+* The [VS Code Documentation](https://code.visualstudio.com/docs) is very comprehensive.
 * For prior RStudio users, there is a specific [Migration Guide](https://positron.posit.co/migrate-rstudio.html) available at the Positron website. 
 
 

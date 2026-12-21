@@ -35,3 +35,20 @@ Lists should by default be bulleted, not numbered. Only change the default if in
 Naming of software tools and styling of their names should be consistent across all courses. 
 
 References to other courses should be consistent in naming and styling. They should not be linked. 
+
+
+## Git Commit and Push Suggestions
+
+When a coherent set of changes is complete, the AI assistant should commit the
+intended changes automatically. This helps preserve useful checkpoints without
+requiring the user to ask after every small but meaningful update. Automatic
+commits are especially appropriate after reproducibility updates, documentation
+changes, analysis-code changes, regenerated outputs, or reviewed fixes.
+
+Use a concise commit message. Commit messages should start with "AI: " to make it clear that this commit was AI generated.
+
+Do not push automatically unless the user explicitly asks for a push. Instead,
+mention the local commit hash when reporting the completed work. After several
+useful local commits, or when the work reaches a natural sharing/review point,
+suggest that pushing to the GitHub remote might be useful. If the user approves
+or asks for a push, push to the appropriate GitHub remote/branch.

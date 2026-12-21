@@ -95,7 +95,8 @@ Use the **Command Palette** to find commands by name. Click the search box in th
 ::: {.unit-summary}
 # Summary
 
-Write code in the Editor and check the active interpreter before entering it in the Console. Use Session for variables and plots, Data Explorer for tables, and Viewer for HTML previews.
+Positron is divided into windows/panels that serve different functions. This lets you do almost all of your project work in one place.
+
 
 :::
 <!-- end unit-summary div -->
@@ -106,7 +107,7 @@ Write code in the Editor and check the active interpreter before entering it in 
 * [Positron layout and presets](https://positron.posit.co/layout.html)
 * [Managing interpreters and console sessions](https://positron.posit.co/managing-interpreters.html)
 * [Data Explorer](https://positron.posit.co/data-explorer)
-* [Quarto preview in Positron](https://positron.posit.co/quarto.html)
+
 
 :::
 <!-- end unit-resources div -->
@@ -126,7 +127,7 @@ exams2forms::exams2forms(file = quizzes, title = 'positron-features-quiz')
 ::: {.unit-exercise}
 # Practice
 
-Open the **Command Palette** and search for **layout**. Try another preset, then return to **Stacked**. Find the Editor, Console, and Session pane.
+Open the **Command Palette** and search for **layout**. Try another preset, then return to **Stacked** (or choose whatever layout you like best).
 
 :::
 <!-- end unit-exercise div -->

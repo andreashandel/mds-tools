@@ -5,6 +5,7 @@ format:
     toc-depth: 3
 ---
 
+The courses below provide brief introductions to tools that are useful for data science and modeling projects. They are designed to be short, self-contained, and practical. Each course is structured into units that cover specific topics, with readings, summaries, quizzes, and exercises.
 
 These short courses/tutorials are not meant to cover any of the tools in detail. They only provide information to get started. You will have to keep learning as you go along, either on your own or by using other resources. Pointers to further resources are provided in each course.
 

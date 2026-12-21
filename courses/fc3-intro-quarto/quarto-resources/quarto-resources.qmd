@@ -106,7 +106,7 @@ exams2forms::exams2forms(file = quizzes, title = 'quarto-resources-quiz')
 # Practice
 
 * Explore the official Quarto documentation and locate the information about customizing output formats. Bookmark or note down key sections.
-* Visit the Quarto Gallery, select a detailed example relevant to your interests, and download its source code. Study and customize the example document by altering the parameters, content, or formatting. Render your customized version and submit your modified `.qmd` file, the rendered output, and a brief explanation of your modifications and learning experience.
+* Visit the Quarto Gallery, select a detailed example relevant to your interests, and explore it.
 
 ::: 
 <!-- end unit-exercise div -->

@@ -62,40 +62,25 @@ a basic idea of how R coding works. To really learn R coding, you need
 to take a full course on R programming and/or do a lot of "learning as
 you go".
 
+
 ## Learning coding
 
-R (or any other programming language) is best learned by "doing it". You
-will learn more R as we go along, but the focus of the class is on data
-analysis, so while I will provide you with resources to figure out the R
-bits, outside of this module we will not focus on 'learning R'. You will
-learn by doing as we go through the course. As with anything, the more
-you practice, the better you will get. You should approach learning to
-code with an attitude of *fearless curiosity*. You will get stuck, you
-will get frustrated with some weird error message in your code (still
-happens to me at least once a week), and you will eventually figure it
-out. Make use of the great resources that are out there.
+R (or any other programming language) is best learned by "doing it". As with anything, the more
+you practice, the better you will get. You should approach learning to code with an attitude of *fearless curiosity*. You will get stuck, you
+will get frustrated with some weird error message in your code, and you will eventually figure it out. Make use of the great resources that are out there.
 
 This figure, which was likely inspired by the [Dunning-Kruger effect](https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect), illustrates the journey of learning to write code:
 
 ![The journey of learning to code. Originally published on the Thinkful blog.](learning-to-code.jpg){fig-alt="Graph titled Coding Confidence vs Competence. The x-axis is Competence and y-axis is confidence. The first peak is called the hand-holding honeymoon, the decline is called the cliff of confusion, the bottom of the decline is called the desert of despair, the beginning of the incline is called the upswing of awesome, and the end of the graph is the highest peak that says Job Ready."}
 
-My goal is that during this course, you will reach the beginning of the
+Hopefully, you will soon reach the beginning of the
 *upswing of awesome*, at least when it comes to being able to use R to
 perform data analyses. But to get there, you'll have to go over the
 *cliff of confusion* and through the *desert of despair*, and I'm
 confident that you'll get there and won't be stuck in the *hand-holding
-honeymoon*. In fact, at times I'm providing you less detailed
-instructions than I could to get you quickly to the stage where you have
-to figure out bits yourself. I guess one could say that instead of
-hand-holding, I let you stumble and fall some, and then will help you to
-get back up 😃. It might feel a bit more frustrating at least initially,
-but it's a much better way to learn.
+honeymoon*. The latter has become more tempting with AI doing a lot of the coding for you. Make sure you stay on top and learn yourself, both by understanding what AI does and trying to do some coding yourself.
 
-It goes without saying that learning to code (or learning anything else)
-is not a linear process. Even after many years of coding and using R, I
-regularly encounter the *cliff of confusion* and the *desert of despair*
-if I'm trying to do something new that I haven't done before and
-invariably get stuck.
+It goes without saying that learning to code (or learning anything else) is not a linear process. Even after many years of experience, you will regularly encounter the *cliff of confusion* and the *desert of despair*. If you don't, it might be a sign you are not learning new things and progressing. So getting occasionally stuck is a good sign, it means you are pushing your boundaries and learning new things. 
 
 ## Learning the basics of R
 
@@ -136,10 +121,7 @@ round(mean(df$score), digits = 1)
 Maybe the most important skill for learning any programming language is
 figuring out how to find and get help with any problem.
 
-In the past, we recommended starting with Google, Stack Overflow, and the
-Internet to find relevant help. At this point, most of the time, you
-will likely get the best initial help from some AI tool. We recommend
-starting there, and if that doesn't solve your problem, then move on to
+In the past, using Google to find answers on sites like Stack Overflow and the wider internet was the best way to get help. Nowadays, AI tools are often the first place to look for help. You can ask an AI tool a question about your coding problem, and it will usually give you a good answer. It's probably best to start that way, and if that doesn't solve your problem, then move on to
 other sources.
 
 ![Wisdom of the Ancients, by [xkcd](https://xkcd.com/979/).](xkcd_wisdom_of_the_ancients.png){width="90%"
@@ -172,28 +154,7 @@ of just being lazy and wanting others to do the work for you), and the
 easier you make it for others to understand what your problem is, the
 more likely you will get good answers.
 
-With any coding problem you encounter there are three things you can do
-to make it easier to solve.
 
-1.  Make the error smaller. Break it down by steps and work through them
-    one at a time. Commenting out code lines sequentially can be very
-    helpful to identify where the error or issue is coming from. Reduce
-    to a minimal example (i.e., instead of working with a large data set
-    and thousands of lines use a small data subset and just the code you
-    need so you can more easily see what's happening or not).
-
-2.  Ask AI. This has the caveat that if you don't write a good prompt it
-    can lead you astray and make things worse especially if you don't
-    have a good understanding of what you are trying to do.
-
-3.  Someone has had the same problem before and written about it on the
-    internet so search for the solution there. These searches are most
-    fruitful when you use specific search terms with accepted jargon.
-    Search like you’d write a function call, not a sentence, and it should
-    generally follow this pattern function name + argument names + error
-    keyword. (i.e., “R reshape data error” is a bad search while “R
-    tidyr pivot_longer names_to values_to error duplicate names” is a
-    good search)
 
 ## Some further comments
 
@@ -268,12 +229,9 @@ exams2forms::exams2forms(file = quizzes, title = 'r-coding-basics-quiz')
 ::: {.unit-exercise}
 # Practice
 
--   Write a short script that creates a vector, computes its mean, and
-    prints the result. Save the file with a `.R` extension and run the whole script.
--   Add comments (`#`) to that script explaining what each line does,
-    then rerun it to confirm that the result is the same.
--   Use both `scores * 2` and `mean(scores)` on a numeric vector to see
-    vectorization in action; change the values and rerun.
+-   Write a short script that creates a vector, computes its mean, and prints the result. Save the file with a `.R` extension and run the whole script.
+-   Add comments (`#`) to that script explaining what each line does, then rerun it to confirm that the result is the same.
+-   Use both `scores * 2` and `mean(scores)` on a numeric vector to see vectorization in action; change the values and rerun.
 :::
 
 <!-- end unit-exercise div -->

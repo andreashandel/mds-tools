@@ -89,7 +89,7 @@ Depending on the type of file you are editing, Positron will try to provide some
 ::: {.unit-summary}
 # Summary
 
-Use Explorer to reopen files and the Editor to change and save them. Use Find within the current file and the Search view to locate text across the folder.
+The main use of Positron is to edit files. But it also allows you to execute files, search for content in your project, and has many more powerful features.
 
 :::
 <!-- end unit-summary div -->
