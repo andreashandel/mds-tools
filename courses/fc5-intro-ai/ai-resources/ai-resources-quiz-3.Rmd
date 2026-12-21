@@ -1,27 +1,27 @@
 Question
 ========
-What should you do if you find a high-quality AI resource not listed?
+Which R package is described as helping you assess the quality of model responses?
 
 Answerlist
 ----------
-* Ignore it
-* Share it so the list can be updated
-* Delete the existing list
-* Replace the unit with your notes
+* `vitals`
+* `ellmer`
+* `btw`
+* `ggplot2`
 
 Solution
 ========
-The unit invites readers to share suggestions for new resources.
+The unit introduces `vitals` as a package for evaluating responses from large language models.
 
 Answerlist
 ----------
-* False
 * True
+* False
 * False
 * False
 
 Meta-information
 ================
-exname: Suggest resources
+exname: ai-resources-vitals
 extype: schoice
-exsolution: 0100
+exsolution: 1000

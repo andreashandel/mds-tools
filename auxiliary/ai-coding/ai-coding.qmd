@@ -63,26 +63,21 @@ We are already in a scenario where most coders have AI tools running that help w
 
 ## Good prompting
 
-To get good results from the AI, it is important that you be as specific as you can with your prompt.
+Giving AI good instructions/prompts used to be critical until recently. This is less important today, as AI tools have gotten better at figuring out on their own what you want. Still, it often helps to be explicit, so you can get what you want. It also helps you think through it what you actually want, before telling the AI.
 
-Try this prompt with one of the LLM AI:
+For instance, if you give the follow prompt to an AI, you likely will get something useful, but it's unclear if it is close to what you had in mind.
 
 ::: prompt
 Write R code that generates a scatterplot and a violin plot.
 :::
 
-Your result might or might not be close to what you had in mind. If you are not providing a lot of details, the AI can decide what to do and sometimes it is close to what you had in mind, but often it is not.
-
-
-Now try this prompt:
+If you give the AI the following prompt, you will likely get code that is much closer to what you had in mind - because you told the AI what you had in mind.
 
 ::: prompt
 Write R code that generates a dataset of 100 individuals with ages from 18 to 49, BMI values from 15 to 40 and smoking status as yes or no. Assume that age and BMI are uncorrelated. Assume that smokers have a somewhat lower BMI. Then use the patchwork R package to generate a panel of ggplot2 plots. The first panel should show a violin plot with BMI on the y-axis and smoking status on the x-axis. The second panel should show a scatterplot with age on the y-axis and BMI on the x-axis. Add thorough documentation to your code.
 :::
 
-Quite likely, the second prompt will lead to code that is very close to what you had in mind, since you specified a lot of details. 
-
-Good prompts can be quite long, but they can also save you time by not having to go back and forth between your requests and what the AI produces. Also, detailed prompts force you to carefully think through what you want the code to do, and how you want things structured.
+Good prompts tend to be longer,  but they can also save you time by not having to go back and forth between your requests and what the AI produces. Also, detailed prompts force you to carefully think through what you want the code to do, and how you want things structured.
 
 You can of course always iterate and ask for changes. But the more you can specify up front, the better.
 

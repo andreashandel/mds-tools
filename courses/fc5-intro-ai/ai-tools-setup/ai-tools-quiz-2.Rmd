@@ -1,27 +1,27 @@
 Question
 ========
-What is one reason to turn off Copilot indexing in RStudio?
+If you use a provider’s own AI extension in Positron, how does that differ from using the provider through Posit Assistant?
 
 Answerlist
 ----------
-* It blocks access to all packages.
-* It can expose project files to the AI service.
-* It prevents code completion.
-* It disables Quarto rendering.
+* The extension interacts with you directly, so the experience can differ even when the underlying model is the same.
+* The two setups always behave exactly the same when they use the same model.
+* The extension only works outside Positron.
+* The extension automatically connects every model provider in Posit Assistant.
 
 Solution
 ========
-Indexing can share project files with the AI service, which raises privacy concerns.
+The provider’s own extension and Posit Assistant are different interfaces, so the same model can behave differently in each.
 
 Answerlist
 ----------
-* False
 * True
+* False
 * False
 * False
 
 Meta-information
 ================
-exname: Copilot indexing
+exname: ai-tools-extension
 extype: schoice
-exsolution: 0100
+exsolution: 1000

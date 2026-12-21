@@ -1,27 +1,27 @@
 Question
 ========
-Which type of resource is included on the AI resources page?
+Which resource does the unit suggest for exploring AI skills for data visualization?
 
 Answerlist
 ----------
-* A podcast
-* A list of hardware drivers
-* A database of patient records
-* A proprietary dataset
+* StatQuest.
+* The `btw` R package.
+* The Coursera course on generative AI.
+* Yan Holtz’s *AI Skills for Better Data Visualization*.
 
 Solution
 ========
-The resources list includes a podcast among other sources.
+The AI Skills section links to Yan Holtz’s collection of skills for making graphs.
 
 Answerlist
 ----------
+* False
+* False
+* False
 * True
-* False
-* False
-* False
 
 Meta-information
 ================
-exname: Resource types
+exname: ai-resources-skills
 extype: schoice
-exsolution: 1000
+exsolution: 0001

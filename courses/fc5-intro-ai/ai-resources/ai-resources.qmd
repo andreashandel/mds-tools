@@ -62,7 +62,7 @@ Below is a curated list of resources grouped by theme. Use them to go deeper on 
 
 * [DeepLearning.AI](https://www.deeplearning.ai/) is a platform/company that offers a lot of teaching material related to AI. Some of the materials are free. They also have a great weekly newsletter.
 
-* A really good (but non-free) book is [*Artificial Intelligence: A Guide for Thinking Humans*](https://melaniemitchell.me/aibook/). The author, Melanie Mitchell, also has [an AI blog](https://aiguide.substack.com/) that is worth checking out.
+* A good (but non-free) book is [*Artificial Intelligence: A Guide for Thinking Humans*](https://melaniemitchell.me/aibook/). The author, Melanie Mitchell, also has [an AI blog](https://aiguide.substack.com/) that is worth checking out.
 
 * This [Coursera course](https://www.coursera.org/learn/generative-ai-for-everyone) gives a brief, non-technical introduction to current LLM AI tools (such as GPT).
 
@@ -82,21 +82,14 @@ Skills are basically instructions that allow LLM AI to be better at specific tas
 [Learning Opportunities](https://github.com/DrCatHicks/learning-opportunities) and [Learning Goal](https://github.com/DrCatHicks/learning-goal) by Cat Hicks are meant to use AI as a tool to learn material you are working on. Worth trying out if you are both working on and trying to learn material.
 
 
-## R LLM AI tools
+## R-based AI tools
 
 R has several packages that allow you to interact with LLM AI tools from within R. The most comprehensive and best supported one is probably the [`ellmer` R package](https://ellmer.tidyverse.org/) developed by Posit. It provides a unified interface to several LLM AI tools. The `ellmer` website has good tutorials and documentation to get you started. 
 
-Another interesting package is the [btw package](https://posit-dev.github.io/btw/) which allows you to give the AI model context information.
+Another interesting package is the [`btw` package](https://posit-dev.github.io/btw/) which allows you to give the AI model context information.
 
-The [vitals R package](https://vitals.tidyverse.org/) is another interesting package. It helps you assess the quality of responses you get from different LLM tools. Especially if you plan on building workflows around LLM AI tools (e.g. agentic approaches), this is an important aspect to consider.
+The [`vitals` R package](https://vitals.tidyverse.org/) is another interesting package. It helps you assess the quality of responses you get from different LLM tools. Especially if you plan on building workflows around LLM AI tools (e.g. agentic approaches), this is an important aspect to consider.
 
-
-## More AI tools
-
-
-
-* [ellmer R package](https://ellmer.tidyverse.org/)
-* [btw R package](https://posit-dev.github.io/btw/)
 
 
 :::
@@ -115,7 +108,7 @@ This page provided a few additional resources for learning and staying up-to-dat
 ::: {.unit-resources}
 # Further Resources
 
-* They are listed above.
+They are listed above.
 
 
 :::
@@ -126,6 +119,10 @@ This page provided a few additional resources for learning and staying up-to-dat
 # Test yourself
 
 ```{r ai-resources-quiz}
+#| echo: false
+#| results: "asis"
+quizzes <- list("ai-resources-quiz-1.Rmd", "ai-resources-quiz-2.Rmd", "ai-resources-quiz-3.Rmd")
+exams2forms::exams2forms(file = quizzes, title = 'ai-resources-quiz')
 ```
 :::
 <!-- end unit-quiz div -->

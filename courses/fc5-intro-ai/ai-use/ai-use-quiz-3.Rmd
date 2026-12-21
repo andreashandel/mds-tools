@@ -1,0 +1,27 @@
+Question
+========
+An AI tool returns code that runs and produces a plausible plot. What should you do before accepting the result?
+
+Answerlist
+----------
+* Check that the code answers your question and handles the data as intended.
+* Accept the output because the code ran without errors.
+* Accept the output if a second AI tool agrees.
+* Check the plot title and assume the calculations are correct.
+
+Solution
+========
+Code can run and still answer the wrong question or mishandle data. You are responsible for reviewing the code and the result.
+
+Answerlist
+----------
+* True
+* False
+* False
+* False
+
+Meta-information
+================
+exname: ai-use-review
+extype: schoice
+exsolution: 1000

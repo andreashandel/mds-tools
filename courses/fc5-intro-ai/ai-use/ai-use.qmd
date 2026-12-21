@@ -1,0 +1,238 @@
+---
+title: Using AI for MDS projects
+---
+
+
+::: {.unit-overview}
+# Overview
+
+In this unit, we discuss how to use LLM AI tools to help with MDS projects.
+
+:::
+<!-- end unit-overview div -->
+
+::: {.unit-goals}
+# Goals
+
+* Know how and why to use current LLM AI tools.
+* Be familiar with AI-assisted coding.
+* Understand how to use AI for data analysis.
+
+:::
+<!-- end unit-goals div -->
+
+<!--
+::: {.unit-video}
+# Video
+
+Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
+
+<iframe class="video" src="https://www.youtube.com/embed/VIDEO_ID" title="Unit video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+:::
+-->
+<!-- end unit-video div -->
+
+<!--
+::: {.unit-slides}
+# Slides
+
+View the slide deck for this unit: [Slides](ai-coding-slides.qmd){target="_blank" rel="noopener"}
+
+:::
+-->
+<!-- end unit-slides div -->
+
+<!--
+::: {.unit-transcript}
+# Text and Audio Transcripts
+
+Read the text transcript: [Text transcript](ai-coding-transcript.md)
+
+:::
+-->
+<!-- end unit-transcript div -->
+::: {.unit-reading}
+# Reading
+
+## Introduction
+
+While some of the details of AI use are changing rapidly, there are some general principles that are likely to remain relevant for a while. This unit discusses some of these principles and provides some specific tips on how to use AI tools with coding and data analysis.
+
+
+## Tips for best AI practices
+
+Here is a list of suggestions on how to use AI tools as efficiently as possible.
+
+- Use it. The more you use these tools, the better you will get at it, and the more you will understand what they can and cannot do.
+
+- Plan. Think carefully about what exactly you want the AI to accomplish and provide instructions that are as detailed and specific as possible. You can also use AI to help with planning.
+
+- Iterate. Often the first version you get from the AI will not be exactly what you want. Ask the AI to rewrite/change/fix things. Or you can manually edit, then ask the AI to jump back in.
+
+- Modularize. Break down big tasks into smaller tasks. Ask the AI to solve these smaller tasks individually and then pull things together.
+
+- Document. Ask AI to explain what it's doing, make it add comments to any code it writes. Keep a record of decisions.
+
+- Learn. Use the AI to help you learn new topics. Ask it to explain what it does or suggests. Ask it to give specific examples. All of this helps you understand what the AI is doing, and helps you assess if the output makes sense.
+
+- Question. Ask the AI to explain and justify what it does. If useful, ask it to provide references.
+
+- Review. Before anything is accepted, make sure you review it at a level that you need to take responsibility for the results.
+
+- Experiment. Performance between tools from competing companies, or even different AI models from the same company, can produce widely varying results. If one tool does not give you a satisfactory answer, try another one.
+
+- Disclose. Be clear and transparent about the way you use AI.
+
+
+In the following sections, some of these topics are discussed in a bit more detail.
+
+
+## Good prompting
+
+Giving AI good instructions/prompts used to be critical until recently. This is less important today, as AI tools have gotten better at figuring out on their own what you want. Still, it often helps to be explicit, so you can get what you want. It also helps you think through what you actually want, before telling the AI.
+
+For instance, if you give the following prompt to an AI, you likely will get something useful, but it's unclear if it is close to what you had in mind.
+
+::: prompt
+Write R code that generates a scatterplot and a violin plot.
+:::
+
+If you give the AI the following prompt, you will likely get code that is much closer to what you had in mind - because you told the AI what you had in mind.
+
+::: prompt
+Write R code that generates a dataset of 100 individuals with ages from 18 to 49, BMI values from 15 to 40 and smoking status as yes or no. Assume that age and BMI are uncorrelated. Assume that smokers have a somewhat lower BMI. Then use the patchwork R package to generate a panel of ggplot2 plots. The first panel should show a violin plot with BMI on the y-axis and smoking status on the x-axis. The second panel should show a scatterplot with age on the y-axis and BMI on the x-axis. Add thorough documentation to your code.
+:::
+
+Good prompts tend to be longer, but they can also save you time by not having to go back and forth between your requests and what the AI produces. Also, detailed prompts force you to carefully think through what you want the code to do, and how you want things structured.
+
+You can of course always iterate and ask for changes. But the more you can specify up front, the better.
+
+It can be useful to write down AI prompts so you remember what you asked for. That also helps somewhat with reproducibility. You could for instance stick AI prompts at the top of R/Quarto files, or place them into a separate file.
+
+You also notice that for the second prompt, I had to know more about the programming language, for instance I had to know that there is a package called `ggplot2` and one called `patchwork`.
+
+The importance of prompts applies generally, e.g. when you are trying to fix some code. The more detailed you can tell the AI what went wrong, for instance giving it the exact error message, the more likely it is that you get a useful response.
+
+You will find that the more you broadly know about a topic, the more useful those AI tools become. This means that you still have to learn some coding (or whatever the topic is) and understand it enough on a big picture level to be able to be useful. But you don't necessarily need to be an expert.
+
+Think of being like a composer, who needs to know enough about the various instruments of an orchestra to be able to write music for each instrument. But they don't need to be able to play each instrument. Similarly, you need to know enough about coding or whatever the topic is you are working on to _compose_ prompts for the AI and evaluate what it produces, but you don't necessarily need to be an expert coder.
+
+
+## Iterating
+
+Often, you might not get exactly what you want from the AI with your first prompt. Quite likely, you realize that you weren't specific enough, or that you really wanted something slightly different but didn't properly specify it in the prompt. While it would be nice to get a great product on the first try, the process is so fast that it doesn't matter much. Just try again. You can either update your prompt and feed it to the AI again. Or you can tell it what changes you want to make.
+
+Again, you are the conductor or manager. The AI is a very willing and usually also fast worker. Don't hesitate to tell it to change, re-do, update, etc.
+
+Iteration can be you repeatedly instructing the AI, in which case you work solely as manager and orchestrator. But it is also possible to take over from the AI, make changes yourself, and then at some later stage you can pull the AI tool back in. You will want to be involved at various stages, especially towards the end when you write up any findings, it is generally a good idea to do a lot of the writing yourself and use the AI mainly as a supporting tool, not the main writer.
+
+In general, AI doesn't care if you intervene or not. However, you should tell it explicitly to use the latest versions of any files to work with it, since sometimes it might keep its own - now stale - versions in memory.
+
+
+## Ask for explanations and documentation
+
+When AI does something or proposes something (e.g. writes a piece of code, or proposes a certain statistical analysis approach), you should always ask it to explain what it did and why. This is important for two reasons. First, you need to understand what it did and why, so you can evaluate if it makes sense. Second, you can learn from the explanations and improve your own understanding of the topic.
+
+For coding, it is useful to give the AI instructions to always provide detailed explanations and documentation, most usefully as comments in the code files. If you do this consistently, you will likely get versions of new or updated code that are fairly understandable.
+
+And of course keep asking for more details. For instance if there's a bit of code you don't understand, or a piece of statistical methodology you are unfamiliar with, ask the AI to be your tutor and explain it to you until you understand. At that point you can decide if what it did is proper, or if changes are needed.
+
+The _explain it to me_ approach is also very good for coding. If you have a bug in your code, you can ask the AI to fix it, but you should also ask it to explain what the problem was and how it fixed it. If it's a silly problem like using the wrong object for an operation, the explanation might not be too insightful. But if it's a more complex problem, the explanation can be very helpful. This way you can learn from the process and avoid similar problems in the future.
+
+
+## Switching AI tools
+
+As with all tasks, it can happen that a certain AI tool just gets stuck and doesn't produce useful code or other output. In that case, it might be worth trying a different tool. That could be a different model from the same company, or a different AI provider altogether. Different models have different strengths and weaknesses, and switching can sometimes get you unstuck.
+
+Switching between tools can also be useful if you want to have another level of review. Of course, in the end you need to review and verify, but you can also use one AI tool to review the output of another AI tool. For instance, you can ask one AI tool to review the code produced by another AI tool and check if it makes sense, or if there are any problems with it.
+
+## Work in small steps
+
+While the AI tools are getting increasingly better at doing big projects one at a time, it is still often useful to break down tasks into bits. Not only can you provide more guidance for each bit, but it is also easier to evaluate smaller bits of code. For instance, if you want to write code that does something fairly complex, you can first ask the AI to write code for smaller sub-tasks, then combine those into a bigger function. This way, if something goes wrong, you can more easily identify where the problem is. It also makes it easier to ask for explanations and documentation for smaller bits of code.
+
+
+
+## Coding suggestions
+
+If you write code, there are (at least) two major parts to the effort. First, you have to figure out what exactly you want to accomplish with your code. Second, you need to write a bunch of commands in the programming language of your choice to get what you are hoping to accomplish.
+
+The first part is generally the intellectually more challenging one, and a step which AI can help somewhat, but this is largely still driven by the expert modeler/analyst (that would be you). The second part is generally less hard, but it can be very tedious and time-consuming, especially if you are new to coding or if you need to write a lot of code. AI tools are getting very good at assisting with the actual writing of code.
+
+We are already in a scenario where most coders have AI tools running that help with writing code. Sometimes this is just the coding of small parts of a project, but increasingly AI tools can write complex bits of software rather well. This can lead to much more efficient, and potentially also better code. However, it is still important that a human understands, directs and evaluates what the AI produces.
+
+Especially for academic and research MDS projects, the way AI writes code is often not the way you might want it. AI tools are trained on _production type_ code, which has a lot of ways to catch errors and work even if the user does something wrong. For instance a website should not crash if you are expected to enter your phone number using only digits but someone puts blanks or dashes between the digits. The code running the website should either just not do anything until the user fixes it, or it should ideally do the conversion itself. That can sometimes be useful for research and science projects, but often it's dangerous. If you are given data that is not in the expected format (e.g. there are letters in a column that should only have numbers in it), you want to know about it and fix it, not have the AI silently fix it for you. It is therefore useful to explicitly tell the AI to write code that fails if something isn't the way it should be, instead of trying to work anyway (e.g. by silently removing all entries with letters and then continuing).
+
+
+## Suggestions for data work
+
+AI has gotten pretty good at working with data. While there is no substitute for you understanding your data, AI can help speed up the process. R has many powerful functions that let you explore your data quickly. Combining R with AI-generated code can speed up things even more.
+
+Remember: If you allow the AI to "see" your data, this data might end up on the servers of the company running the AI (ChatGPT, Microsoft, Google) and might be used by them for future training of their models. Therefore, be careful with what you let the AI see. If you are re-analyzing publicly available data, you shouldn't have to worry. But if the data is in any way confidential, it might not be a good idea to allow the AI to see it.
+
+If you are working in a setting where your company/organization has their own instance of an AI service, this confidentiality issue might not be that important. But if you are using public AI services, be somewhat careful.
+
+
+### Data analysis with no data
+
+Ok, this sounds dumb, but it's not that stupid. Instead of trying to feed the AI your data, you can describe your data and ask it to return code that could analyze it. For instance, you could provide a prompt like this:
+
+::: prompt
+Write R code to perform an exploratory data analysis of a data frame called `dat`. The data frame contains the continuous variables `age` and `BMI`, and the categorical variables `sex` and `favorite color`. Write code that produces a summary table, univariate plots for each variable, and a bivariate plot of `age` versus `BMI`.
+:::
+
+Of course, you can take this further and ask the AI to first write code that generates hypothetical/synthetic data that has the structure of your real data, and then ask it to write code that analyzes it.
+
+### Data analysis with synthetic data
+
+A good solution is to generate synthetic data that looks like your real data, then ask the AI to write code to analyze this synthetic data. Once the AI gives you working code, you can take it off-line and apply it to your real data.
+
+Since synthetic (artificial/fake/simulated) data is very useful for many parts of the data analysis workflow, having synthetic data generation as part of your project is in general a good idea.
+
+
+:::
+<!-- end unit-reading div -->
+
+
+::: {.unit-summary}
+# Summary
+
+LLM AI tools are very helpful for all aspects of MDS projects. You need to learn how to use those tools efficiently, responsibly and effectively. Some of the tips provided here will help you do that.
+
+Don't forget that in the end, you are in charge and have final responsibility. You need to understand what the AI does and why, and you need to evaluate if it makes sense.
+:::
+<!-- end unit-summary div -->
+
+
+::: {.unit-resources}
+# Further Resources
+
+* [Posit Assistant’s permissions and workspace trust guide](https://assistant.posit.co/docs/features/permissions/) explains how to review requests to edit files or run commands.
+* The [exploratory data analysis chapter in *R for Data Science*](https://r4ds.hadley.nz/EDA) shows how to explore data and check its quality in R.
+
+:::
+<!-- end unit-resources div -->
+
+
+::: {.unit-quiz}
+# Test yourself
+
+```{r ai-use-quiz}
+#| echo: false
+#| results: "asis"
+quizzes <- list("ai-use-quiz-1.Rmd", "ai-use-quiz-2.Rmd", "ai-use-quiz-3.Rmd")
+exams2forms::exams2forms(file = quizzes, title = 'ai-use-quiz')
+```
+:::
+<!-- end unit-quiz div -->
+
+
+
+::: {.unit-exercise}
+# Practice
+
+* Write a detailed prompt for a small coding task and compare it with a vague version.
+* Ask the AI to generate a synthetic dataset, then ask it to propose an analysis. You can try this in Posit Assistant and review the suggested R code before running it.
+
+:::
+<!-- end unit-exercise div -->

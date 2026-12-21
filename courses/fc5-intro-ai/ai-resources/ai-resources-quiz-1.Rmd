@@ -1,17 +1,17 @@
 Question
 ========
-What is the primary purpose of the AI resources unit?
+Which resource does the unit recommend for accessible commentary on how people use AI?
 
 Answerlist
 ----------
-* Provide a full AI textbook
-* Offer curated links for learning more about AI
-* Replace all other course content
-* Teach only GPU programming
+* The `ellmer` R package.
+* Ethan Mollick’s *One Useful Thing*.
+* The deep learning chapter of *Hands-On Machine Learning with R*.
+* The `vitals` R package.
 
 Solution
 ========
-The unit is a curated list of resources grouped by theme.
+*One Useful Thing* discusses practical uses of generative AI from a user’s perspective.
 
 Answerlist
 ----------
@@ -22,6 +22,6 @@ Answerlist
 
 Meta-information
 ================
-exname: AI resources purpose
+exname: ai-resources-general
 extype: schoice
 exsolution: 0100

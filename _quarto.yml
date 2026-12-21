@@ -128,7 +128,7 @@ website:
         - courses/fc4-intro-github/github-additional-topics/github-additional-topics.qmd
         - courses/fc4-intro-github/github-resources/github-resources.qmd
     - id: fc5              # sidebar shown on all files it lists
-      title: "Introduction to AI Tools"
+      title: "A brief introduction to AI tools"
       style: floating
       alignment: center
       collapse-level: 2
@@ -136,8 +136,7 @@ website:
         - courses/fc5-intro-ai/intro-ai-toc.qmd
         - courses/fc5-intro-ai/ai-llm-introduction/ai-llm-introduction.qmd
         - courses/fc5-intro-ai/ai-tools-setup/ai-tools-setup.qmd
-        - courses/fc5-intro-ai/ai-coding/ai-coding.qmd
-        - courses/fc5-intro-ai/ai-data-analysis/ai-data-analysis.qmd
+        - courses/fc5-intro-ai/ai-use/ai-use.qmd
         - courses/fc5-intro-ai/ai-resources/ai-resources.qmd
     - id: fc6              # sidebar shown on all files it lists
       title: "Portfolio Creation"

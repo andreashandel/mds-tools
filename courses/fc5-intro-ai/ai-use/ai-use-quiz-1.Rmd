@@ -1,0 +1,27 @@
+Question
+========
+Which prompt gives the clearest instructions for a coding task?
+
+Answerlist
+----------
+* Make this data interesting.
+* Write R code that makes a scatterplot of BMI on the x-axis and age on the y-axis. Explain the code.
+* Use whatever plot you think is best.
+* Write a script using as many packages as possible.
+
+Solution
+========
+The prompt specifies the language, the plot, what goes on each axis, and the requested explanation.
+
+Answerlist
+----------
+* False
+* True
+* False
+* False
+
+Meta-information
+================
+exname: ai-use-specific-prompt
+extype: schoice
+exsolution: 0100

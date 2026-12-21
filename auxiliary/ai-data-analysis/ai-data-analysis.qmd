@@ -106,7 +106,7 @@ You can then ask the AI to operate on the data. While you can ask it to analyze 
 
 Probably the best way to use AI tools to analyze data is to have the AI tools running on your own computer. This way you can have the AI operate directly on your local files, without having to upload them anywhere. This also allows the AI to see other parts of your project. The tools discussed in the _AI Tools_ unit, especially those that tie in nicely with Positron, are great ways of doing this. 
 
-The [DataBot extension](https://positron.posit.co/databot.html) for Positron is one such tool that is specifically designed to perform AI based data analysis and certainly worth trying.
+Posit Assistant is an option for AI-assisted data analysis in Positron.
 
 
 
@@ -154,7 +154,7 @@ exams2forms::exams2forms(file = quizzes, title = 'ai-data-analysis-quiz')
 ::: {.unit-exercise}
 # Practice
 
-* Try out the [DataBot extension](https://positron.posit.co/databot.html) for Positron to analyze a dataset of your choice.
+* Try Posit Assistant in Positron with a synthetic dataset and review the suggested R code.
 
 :::
 <!-- end unit-exercise div -->
