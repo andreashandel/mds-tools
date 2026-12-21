@@ -156,7 +156,7 @@ exams2forms::exams2forms(file = quizzes, title = 'github-forks-prs-quiz')
 ::: {.unit-exercise}
 # Practice
 
-* Fork the [repository of the website you are currently on](https://github.com/andreashandel/mds-tools). Clone it and make a change, for instance fix a typo or make any other improvement you can think of. Push the change and initiate a pull request. 
+Fork the [repository of the website you are currently on](https://github.com/andreashandel/mds-tools). Clone it and make a change, for instance fix a typo or make any other improvement you can think of. Push the change and initiate a pull request.
 
 
 :::

@@ -14,7 +14,8 @@ This unit guides you through the installation and initial setup of Quarto. You w
 ::: {.unit-goals}
 # Goals
 
-- Successfully install Quarto on your system.
+Successfully install Quarto on your system.
+
 ::: 
 <!-- end unit-goals div -->
 
@@ -116,7 +117,7 @@ In this unit, you learned how to install Quarto and perform initial setup tasks.
 ::: {.unit-resources}
 # Further resources
 
-- The [Official Quarto website](https://quarto.org) has extensive documentation and tutorials.
+The [Official Quarto website](https://quarto.org) has extensive documentation and tutorials.
 
 ::: 
 <!-- end unit-resources div -->

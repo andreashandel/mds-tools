@@ -119,7 +119,7 @@ exams2forms::exams2forms(file = quizzes, title = 'r-introduction-quiz')
 ::: {.unit-exercise}
 # Practice
 
-* Ask your favorite AI to give you a quick overview of R, compare it to some other language you already know (if applicable), and provide you with any other R-related information you are curious about.
+Ask your favorite AI to give you a quick overview of R, compare it to some other language you already know (if applicable), and provide you with any other R-related information you are curious about.
 
 :::
 <!-- end unit-exercise div -->

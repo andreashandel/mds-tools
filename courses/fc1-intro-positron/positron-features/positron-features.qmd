@@ -126,7 +126,7 @@ exams2forms::exams2forms(file = quizzes, title = 'positron-features-quiz')
 ::: {.unit-exercise}
 # Practice
 
-* Open the **Command Palette** and search for **layout**. Try another preset, then return to **Stacked**. Find the Editor, Console, and Session pane.
+Open the **Command Palette** and search for **layout**. Try another preset, then return to **Stacked**. Find the Editor, Console, and Session pane.
 
 :::
 <!-- end unit-exercise div -->

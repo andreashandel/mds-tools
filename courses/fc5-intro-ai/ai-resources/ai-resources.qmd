@@ -13,7 +13,7 @@ This unit consists of a collection of links to AI resources that might be useful
 ::: {.unit-goals}
 # Goals
 
-* Be aware of a few resources where you can learn more about AI.
+Be aware of a few resources where you can learn more about AI.
 
 :::
 <!-- end unit-goals div -->
@@ -77,7 +77,7 @@ Below is a curated list of resources grouped by theme. Use them to go deeper on 
 
 Skills are basically instructions that allow AI to be better at specific tasks. By now, many collections of skills are available online. Sometimes, they improve the AI performance, at other times they don't have much of an impact. It can be worth playing around with them. Here are a few that might be relevant for MDS projects.
 
-* [AI Skills for Better Data Visualization](https://www.data-to-viz.com/ai-skills.html) - created by Yan Holtz, an expert in data visualization.
+[AI Skills for Better Data Visualization](https://www.data-to-viz.com/ai-skills.html) - created by Yan Holtz, an expert in data visualization.
 
 [Learning Opportunities](https://github.com/DrCatHicks/learning-opportunities) and [Learning Goal](https://github.com/DrCatHicks/learning-goal) by Cat Hicks are meant to use AI as a tool to learn material you are working on. Worth trying out if you are both working on and trying to learn material.
 

@@ -96,7 +96,7 @@ You installed Git, created a GitHub account and installed and set up GitHub Desk
 ::: {.unit-resources}
 # Further resources
 
-* Software Carpentry has [a Git lesson](https://swcarpentry.github.io/git-novice/#creating-a-github-account) which among other things provides some more install/setup instructions.
+Software Carpentry has [a Git lesson](https://swcarpentry.github.io/git-novice/#creating-a-github-account) which among other things provides some more install/setup instructions.
 
 :::
 <!-- end unit-resources div -->
@@ -120,7 +120,7 @@ exams2forms::exams2forms(file = quizzes, title = 'github-install-setup-quiz')
 ::: {.unit-exercise}
 # Practice
 
-* Make sure you implemented all the steps described above and have Git, a GitHub account, and GitHub Desktop set up and ready to go.
+Make sure you implemented all the steps described above and have Git, a GitHub account, and GitHub Desktop set up and ready to go.
 
 :::
 <!-- end unit-exercise div -->

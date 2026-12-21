@@ -13,7 +13,7 @@ This unit explains how to use Quarto within the Positron IDE.
 ::: {.unit-goals}
 # Goals
 
-- Be able to create and render basic Quarto documents through Positron. 
+Be able to create and render basic Quarto documents through Positron.
 
 ::: 
 <!-- end unit-goals div -->

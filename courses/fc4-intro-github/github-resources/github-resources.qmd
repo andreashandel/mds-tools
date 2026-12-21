@@ -14,7 +14,7 @@ This unit provides a few pointers to resources for learning more about Git and G
 ::: {.unit-goals}
 # Goals
 
-* Know where to find additional Git and GitHub documentation.
+Know where to find additional Git and GitHub documentation.
 
 :::
 <!-- end unit-goals div -->

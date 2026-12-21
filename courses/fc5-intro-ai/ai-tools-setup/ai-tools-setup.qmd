@@ -122,7 +122,8 @@ AI tools are changing rapidly, both the underlying foundation models from provid
 
 ::: {.unit-resources}
 # Further resources
-* [Posit Assistant documentation](https://positron.posit.co/assistant.html)
+
+[Posit Assistant documentation](https://positron.posit.co/assistant.html)
 
 :::
 <!-- end unit-resources div -->

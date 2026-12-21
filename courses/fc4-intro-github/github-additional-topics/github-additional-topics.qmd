@@ -191,7 +191,7 @@ Using GitHub requires paying attention to common pitfalls like merge conflicts a
 ::: {.unit-resources}
 # Further resources
 
-* [Git LFS documentation](https://git-lfs.com/) provides more information on setting up and using Git LFS.
+[Git LFS documentation](https://git-lfs.com/) provides more information on setting up and using Git LFS.
 
 :::
 <!-- end unit-resources div -->

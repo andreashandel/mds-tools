@@ -14,7 +14,7 @@ Positron includes Git tooling so you can commit, pull, and push without leaving 
 ::: {.unit-goals}
 # Goals
 
-* Know how to use Git/GitHub within Positron.
+Know how to use Git/GitHub within Positron.
 
 :::
 <!-- end unit-goals div -->
@@ -122,7 +122,8 @@ exams2forms::exams2forms(file = quizzes, title = 'github-positron-quiz')
 
 ::: {.unit-exercise}
 # Practice
-* Open a GitHub repository in Positron. As needed, find one online and clone it to your computer (with or without forking it). Change a few files in the repo, then commit and push the changes to GitHub using Positron's **Source Control** view.
+
+Open a GitHub repository in Positron. As needed, find one online and clone it to your computer (with or without forking it). Change a few files in the repo, then commit and push the changes to GitHub using Positron's **Source Control** view.
 
 
 :::

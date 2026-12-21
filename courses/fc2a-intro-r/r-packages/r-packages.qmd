@@ -130,7 +130,8 @@ This unit covered R packages, what they are, how to install them, and how to loa
 
 ::: {.unit-resources}
 # Further resources
-* If you are interested in packages on a specific topic, the [CRAN task views](https://cran.r-project.org/web/views/) provide curated descriptions of packages sorted by topic.
+
+If you are interested in packages on a specific topic, the [CRAN task views](https://cran.r-project.org/web/views/) provide curated descriptions of packages sorted by topic.
 
 :::
 <!-- end unit-resources div -->

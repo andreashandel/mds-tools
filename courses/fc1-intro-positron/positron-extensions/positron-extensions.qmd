@@ -110,7 +110,9 @@ Extensions are a way to add extra functionality to Positron. They are easy to in
 
 ::: {.unit-resources}
 # Further resources
-* [Positron extension development guide](https://positron.posit.co/extension-development.html) - this is advanced and it's likely you'll never need or want to develop your own extension, but it's good to know that you could.
+
+[Positron extension development guide](https://positron.posit.co/extension-development.html) - this is advanced and it's likely you'll never need or want to develop your own extension, but it's good to know that you could.
+
 :::
 <!-- end unit-resources div -->
 
@@ -129,7 +131,8 @@ exams2forms::exams2forms(file = quizzes, title = 'positron-extensions-quiz')
 
 ::: {.unit-exercise}
 # Practice
-* Find another extension you are interested in, either by searching online or inside the extension manager. Install it and try it out. If you don't like it, uninstall it again.
+
+Find another extension you are interested in, either by searching online or inside the extension manager. Install it and try it out. If you don't like it, uninstall it again.
 
 :::
 <!-- end unit-exercise div -->

@@ -244,9 +244,10 @@ coding, see the *Further Resources* unit.
 ::: {.unit-resources}
 # Further resources
 
--   The [Posit (formerly RStudio) Community
-    Forum](https://forum.posit.co/) is also a great place to ask for
-    help.
+The [Posit (formerly RStudio) Community
+Forum](https://forum.posit.co/) is also a great place to ask for
+help.
+
 :::
 
 <!-- end unit-resources div -->

@@ -156,7 +156,7 @@ exams2forms::exams2forms(file = quizzes, title = 'github-introduction-quiz')
 ::: {.unit-exercise}
 # Practice
 
-* Nothing to practice for now.
+Nothing to practice for now.
 
 :::
 <!-- end unit-exercise div -->

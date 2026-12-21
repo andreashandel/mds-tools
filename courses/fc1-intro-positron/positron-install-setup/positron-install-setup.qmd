@@ -94,7 +94,7 @@ We discussed how to install Positron and how to keep it updated. You should now 
 ::: {.unit-resources}
 # Further resources
 
-* [Positron Get Started Guide](https://positron.posit.co/start.html)
+[Positron Get Started Guide](https://positron.posit.co/start.html)
 
 :::
 <!-- end unit-resources div -->
@@ -114,7 +114,8 @@ exams2forms::exams2forms(file = quizzes, title = 'positron-install-setup-quiz')
 
 ::: {.unit-exercise}
 # Practice
-* There's nothing to practice here. You can open and close Positron a few times to make sure it works.
+
+There's nothing to practice here. You can open and close Positron a few times to make sure it works.
 
 
 :::

@@ -132,7 +132,7 @@ We discussed how to use R from within Positron. We will pretty much always use R
 ::: {.unit-resources}
 # Further resources
 
-* The Positron website has a brief [R in Positron Tutorial](https://positron.posit.co/guide-r.html).
+The Positron website has a brief [R in Positron Tutorial](https://positron.posit.co/guide-r.html).
 
 
 :::

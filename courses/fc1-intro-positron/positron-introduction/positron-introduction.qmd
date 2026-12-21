@@ -128,7 +128,7 @@ exams2forms::exams2forms(file = quizzes, title = 'positron-introduction-quiz')
 ::: {.unit-exercise}
 # Practice
 
-* Read through the [getting started](https://positron.posit.co/welcome.html) section of the Positron website and make sure your computer is ready for the Positron installation.
+Read through the [getting started](https://positron.posit.co/welcome.html) section of the Positron website and make sure your computer is ready for the Positron installation.
 
 
 :::

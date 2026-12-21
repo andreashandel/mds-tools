@@ -118,7 +118,7 @@ exams2forms::exams2forms(file = quizzes, title = 'positron-use-quiz')
 ::: {.unit-exercise}
 # Practice
 
-* Find some text file on your computer, load it in Positron. Make a copy of the file, then make some edits to the copy. Undo one of the edits, then save the file. Use Find to locate a word in the file, then use Search to locate it across the folder.
+Find some text file on your computer, load it in Positron. Make a copy of the file, then make some edits to the copy. Undo one of the edits, then save the file. Use Find to locate a word in the file, then use Search to locate it across the folder.
 
 
 :::

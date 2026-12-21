@@ -39,7 +39,7 @@ This course provides a very brief introduction to the Julia programming language
 ::: {.course-prerequisites}
 # Course prerequisites
 
-* We assume you have Positron up and running and can use it at the level covered in *A brief introduction to Positron*.
+We assume you have Positron up and running and can use it at the level covered in *A brief introduction to Positron*.
 
 :::
 

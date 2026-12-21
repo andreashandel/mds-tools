@@ -11,7 +11,8 @@ This unit shows how to customize Positron.
 
 ::: {.unit-goals}
 # Goals
-* Change themes, fonts, and key bindings to suit your preferences.
+
+Change themes, fonts, and key bindings to suit your preferences.
 
 :::
 <!-- end unit-goals div -->
@@ -111,7 +112,7 @@ You can customize Positron to fit your workflow and preferences. You can change 
 ::: {.unit-resources}
 # Further resources
 
-* [Fun with Positron](https://www.andrewheiss.com/blog/2024/07/08/fun-with-positron/) - in this blog post, Andrew Heiss discusses some ways he likes to customize Positron.
+[Fun with Positron](https://www.andrewheiss.com/blog/2024/07/08/fun-with-positron/) - in this blog post, Andrew Heiss discusses some ways he likes to customize Positron.
 
 
 

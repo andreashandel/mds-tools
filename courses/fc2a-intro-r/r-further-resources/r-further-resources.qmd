@@ -12,7 +12,8 @@ This unit points you to resources for learning and practicing R.
 
 ::: {.unit-goals}
 # Goals
-* Find resources for learning and practicing R independently.
+
+Find resources for learning and practicing R independently.
 
 :::
 <!-- end unit-goals div -->

@@ -151,7 +151,7 @@ AI tools are very useful for MDS projects. Use the tools wisely so that you can 
 ::: {.unit-resources}
 # Further resources
 
-* Some very good thoughts and writings on AI can be found on Ethan Mollick's blog [One Useful Thing](https://www.oneusefulthing.org/).
+Some very good thoughts and writings on AI can be found on Ethan Mollick's blog [One Useful Thing](https://www.oneusefulthing.org/).
 
 :::
 <!-- end unit-resources div -->
