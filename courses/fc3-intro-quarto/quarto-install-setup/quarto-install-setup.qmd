@@ -127,7 +127,8 @@ exams2forms::exams2forms(file = quizzes, title = 'quarto-install-setup-quiz')
 ::: {.unit-exercise}
 ## Practice
 
-Use the commands above to verify your installation.
+Visit the [Quarto website](https://quarto.org) and browse around for a bit to get a better sense of Quarto is and can do.
+
 
 
 ::: 

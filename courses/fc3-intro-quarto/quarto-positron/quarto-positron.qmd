@@ -156,7 +156,7 @@ exams2forms::exams2forms(file = quizzes, title = 'quarto-positron-quiz')
 ::: {.unit-exercise}
 ## Practice
 
-* Find a Quarto file somewhere online. Copy it to your computer, open it in Positron, and render it.
+* Find a Quarto example somewhere on the official Quarto website. Copy it to your computer, open it in Positron, and render it.
 * Open the Quarto settings and change some of the options. Then create and render a new Quarto document and see if or how the changed settings affect the new document.
 
 ::: 
