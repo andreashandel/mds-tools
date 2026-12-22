@@ -77,18 +77,18 @@ Below is a curated list of resources grouped by theme. Use them to go deeper on 
 
 Skills are basically instructions that allow AI to be better at specific tasks. By now, many collections of skills are available online. Sometimes, they improve the AI performance, at other times they don't have much of an impact. It can be worth playing around with them. Here are a few that might be relevant for MDS projects.
 
-[AI Skills for Better Data Visualization](https://www.data-to-viz.com/ai-skills.html) - created by Yan Holtz, an expert in data visualization.
+* [AI Skills for Better Data Visualization](https://www.data-to-viz.com/ai-skills.html) is a collection by data visualization specialist Yan Holtz.
 
-[Learning Opportunities](https://github.com/DrCatHicks/learning-opportunities) and [Learning Goal](https://github.com/DrCatHicks/learning-goal) by Cat Hicks are meant to use AI as a tool to learn material you are working on. Worth trying out if you are both working on and trying to learn material.
+* [Learning Opportunities](https://github.com/DrCatHicks/learning-opportunities) and [Learning Goal](https://github.com/DrCatHicks/learning-goal) are skills by Cat Hicks for using AI to learn as you work.
 
 
 ### R-based AI tools
 
-R has several packages that allow you to interact with AI tools from within R. The most comprehensive and best supported one is probably the [`ellmer` R package](https://ellmer.tidyverse.org/) developed by Posit. It provides a unified interface to several AI tools. The `ellmer` website has good tutorials and documentation to get you started.
+The [`ellmer` R package](https://ellmer.tidyverse.org/), developed by Posit, provides a common interface for interacting with several model providers from R. Its website has tutorials and documentation to help you get started.
 
-Another interesting package is the [`btw` package](https://posit-dev.github.io/btw/) which allows you to give the AI model context information.
+The [`btw` R package](https://posit-dev.github.io/btw/) helps you provide context to an AI model.
 
-The [`vitals` R package](https://vitals.tidyverse.org/) is another interesting package. It helps you assess the quality of responses you get from different LLM tools. Especially if you plan on building workflows around AI tools (e.g. agentic approaches), this is an important aspect to consider.
+The [`vitals` R package](https://vitals.tidyverse.org/) helps you evaluate responses from large language models. This can be useful when those responses are part of a workflow.
 
 
 

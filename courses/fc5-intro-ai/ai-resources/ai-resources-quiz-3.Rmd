@@ -1,27 +1,27 @@
 Question
 ========
-Which R package is described as helping you assess the quality of model responses?
+You are already getting model responses from R and now want to evaluate their quality. Which package in the reading serves that purpose?
 
 Answerlist
 ----------
-* `vitals`
-* `ellmer`
-* `btw`
-* `ggplot2`
+* `ellmer`, for using AI tools from R.
+* `btw`, for providing context to the model.
+* `vitals`, for evaluating model responses.
+* `ggplot2`, for visualizing data.
 
 Solution
 ========
-The unit introduces `vitals` as a package for evaluating responses from large language models.
+Use `vitals` when the goal is to evaluate responses. The reading introduces `ellmer` for interacting with AI tools and `btw` for supplying context to them.
 
 Answerlist
 ----------
+* False
+* False
 * True
-* False
-* False
 * False
 
 Meta-information
 ================
-exname: ai-resources-vitals
+exname: R model evaluation tools
 extype: schoice
-exsolution: 1000
+exsolution: 0010

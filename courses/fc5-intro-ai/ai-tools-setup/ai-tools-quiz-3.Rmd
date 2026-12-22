@@ -1,27 +1,27 @@
 Question
 ========
-What does the unit say about the pace of change in AI tools?
+Posit Assistant opens in Positron, but you have not connected a model provider. What does the reading suggest doing next?
 
 Answerlist
 ----------
-* The field is stable and unlikely to change
-* The field is rapidly evolving with frequent new tools
-* The field is declining and shrinking
-* The field is only focused on image generation
+* Install a second copy of Positron so the sidebar can start a session.
+* Open the project folder again and wait for it to choose a provider.
+* Install an unrelated provider extension and assume it configures Posit Assistant.
+* Choose and connect a provider supported by Posit Assistant.
 
 Solution
 ========
-The unit emphasizes rapid change and frequent new tools.
+Positron is where you open Posit Assistant. Posit Assistant uses a connected provider to access a model. Its provider documentation lists the available connections.
 
 Answerlist
 ----------
 * False
+* False
+* False
 * True
-* False
-* False
 
 Meta-information
 ================
-exname: AI tools pace
+exname: Posit Assistant setup
 extype: schoice
-exsolution: 0100
+exsolution: 0001

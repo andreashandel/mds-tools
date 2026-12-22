@@ -1,27 +1,27 @@
 Question
 ========
-Which risk is highlighted when sharing data with AI tools?
+You want help writing R code for a dataset containing confidential records. How can you give a hosted AI tool useful context while keeping the records private?
 
 Answerlist
 ----------
-* Data is always deleted immediately
-* Data may be stored on company servers and used for training
-* Data becomes public automatically
-* Data cannot be processed by AI tools
+* Paste a few real records instead of the entire dataset.
+* Upload the data and ask the tool to ignore the sensitive columns.
+* Ask for the code in a new chat, then attach the same confidential file.
+* Describe the dataset's structure or provide a made-up dataset with the same structure.
 
 Solution
 ========
-The unit warns that data can be retained by providers for model improvement.
+A description or synthetic dataset can give the tool enough context to help draft code. The real records stay out of the service. Check the code before you use it with the real data.
 
 Answerlist
 ----------
 * False
+* False
+* False
 * True
-* False
-* False
 
 Meta-information
 ================
-exname: AI data privacy
+exname: Keep confidential records private
 extype: schoice
-exsolution: 0100
+exsolution: 0001

@@ -1,27 +1,27 @@
 Question
 ========
-Which resource does the unit suggest for exploring AI skills for data visualization?
+You already have an AI assistant and want to explore reusable instructions specifically for its work on charts. Where would you start?
 
 Answerlist
 ----------
-* StatQuest
-* The `btw` R package
-* The Coursera course on generative AI
-* Yan Holtz’s *AI Skills for Better Data Visualization*
+* The StatQuest YouTube channel.
+* Yan Holtz's *AI Skills for Better Data Visualization*.
+* The `btw` R package documentation.
+* The Coursera course on generative AI.
 
 Solution
 ========
-The AI Skills section links to Yan Holtz’s collection of skills for making graphs.
+Yan Holtz's collection is the reading's example of skills for data visualization. A skill provides task-specific instructions to the assistant.
 
 Answerlist
 ----------
 * False
-* False
-* False
 * True
+* False
+* False
 
 Meta-information
 ================
-exname: ai-resources-skills
+exname: Skills for data visualization
 extype: schoice
-exsolution: 0001
+exsolution: 0100

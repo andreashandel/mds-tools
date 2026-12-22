@@ -1,17 +1,17 @@
 Question
 ========
-What is the main focus of this unit on AI tools?
+You are new to an analysis method. How can an AI tool help you learn enough to decide whether the method fits your project?
 
 Answerlist
 ----------
-* Training neural networks from scratch
-* Using AI tools to help with coding and data analysis tasks
-* Building GPUs for AI workloads
-* Designing new AI algorithms
+* Ask for a recommendation and use the method as soon as the explanation sounds plausible.
+* Ask for a recommendation, have the tool explain its assumptions and trade-offs, and check that you can justify the choice yourself.
+* Ask for a complete script and use whether it runs as your main evidence that the method fits.
+* Ask for a longer list of methods and use whichever one the tool mentions first.
 
 Solution
 ========
-The unit focuses on practical use of LLM tools for coding and data analysis.
+Use the tool as a tutor as well as an assistant. The explanation should help you understand the method well enough to judge whether it fits and take responsibility for using it.
 
 Answerlist
 ----------
@@ -22,6 +22,6 @@ Answerlist
 
 Meta-information
 ================
-exname: LLM unit focus
+exname: AI as an assistant
 extype: schoice
 exsolution: 0100

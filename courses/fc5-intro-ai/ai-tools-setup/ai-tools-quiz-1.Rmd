@@ -1,17 +1,17 @@
 Question
 ========
-What does the unit mean by an agentic AI tool?
+You want an assistant to edit one R script in a practice project. What capability does that require?
 
 Answerlist
 ----------
-* A tool that works only in a web browser
-* A tool that answers questions and requires you to copy every edit by hand
-* A tool that can work directly with files in your project when you give it access
-* A tool that can only suggest changes to a single line of code
+* A web chat that returns suggested code for you to paste.
+* A newer model that can give more detailed explanations.
+* An agent with access and permission to edit the project file.
+* A sidebar that displays the answer next to the editor.
 
 Solution
 ========
-The unit uses agentic to describe a tool that can work in a project and make file changes when it has access.
+An agent can act on a project file when it has the necessary access and permission. A chat response can suggest the same change for you to make by hand.
 
 Answerlist
 ----------
@@ -22,6 +22,6 @@ Answerlist
 
 Meta-information
 ================
-exname: ai-tools-agentic
+exname: Project access
 extype: schoice
 exsolution: 0010

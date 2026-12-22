@@ -1,27 +1,27 @@
 Question
 ========
-Why can results from AI tools be hard to reproduce?
+You used an AI tool to help draft an analysis script. What should someone else use to rerun the analysis later?
 
 Answerlist
 ----------
-* AI tools never change
-* AI tools can be updated and have randomness in outputs
-* AI tools only run on local machines
-* AI tools always use fixed seeds
+* The reviewed analysis script and its inputs.
+* The original prompt, submitted again to the same tool.
+* A new script generated from the same prompt by a different tool.
+* The most recent chat response and a screenshot of the results.
 
 Solution
 ========
-Updates and randomness can lead to different outputs for the same prompt.
+The same prompt can produce different responses because models can change and their output can vary. A saved, reviewed script gives someone else the actual analysis to rerun.
 
 Answerlist
 ----------
-* False
 * True
+* False
 * False
 * False
 
 Meta-information
 ================
-exname: AI reproducibility
+exname: Reproducible analysis
 extype: schoice
-exsolution: 0100
+exsolution: 1000

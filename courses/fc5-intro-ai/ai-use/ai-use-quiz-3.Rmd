@@ -1,17 +1,17 @@
 Question
 ========
-An AI tool returns code that runs and produces a plausible plot. What should you do before accepting the result?
+The AI-generated script runs and produces a plot. What should you check before using it in your report?
 
 Answerlist
 ----------
-* Check that the code answers your question and handles the data as intended
-* Accept the output because the code ran without errors
-* Accept the output if a second AI tool agrees
-* Check the plot title and assume the calculations are correct
+* Check that the code answers your question and handles the data as intended.
+* Check that the script runs a second time and accept the plot if it still looks the same.
+* Check whether a second AI tool describes the plot the same way.
+* Check the labels and caption, then assume the calculations are correct.
 
 Solution
 ========
-Code can run and still answer the wrong question or mishandle data. You are responsible for reviewing the code and the result.
+A script can run successfully and still answer the wrong question or mishandle data. Check the steps that produce the result and decide whether you can stand behind it.
 
 Answerlist
 ----------
@@ -22,6 +22,6 @@ Answerlist
 
 Meta-information
 ================
-exname: ai-use-review
+exname: Review code that runs
 extype: schoice
 exsolution: 1000

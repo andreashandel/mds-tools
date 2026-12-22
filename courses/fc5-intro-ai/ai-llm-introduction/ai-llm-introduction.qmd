@@ -14,8 +14,8 @@ This unit introduces artificial intelligence (AI) tools for modeling and data sc
 ::: {.unit-goals}
 ## Goals
 
-- Be familiar with common AI tools.
-- Understand strengths, weaknesses and dangers of using AI.
+* Be familiar with common AI tools.
+* Understand strengths, weaknesses and dangers of using AI.
 
 :::
 <!-- end unit-goals div -->
@@ -69,8 +69,8 @@ There is obviously vast opportunity for AI to make work faster and better. A maj
 
 There are two approaches to AI use that I believe are not ideal:
 
-- Ask AI to do it all, trust that it does it right, without having the skill and knowledge to assess what it produces.
-- Do everything without AI until you have mastered the material, only then turn on AI.
+* Ask AI to do it all, trust that it does it right, without having the skill and knowledge to assess what it produces.
+* Do everything without AI until you have mastered the material, only then turn on AI.
 
 The first approach might be fast initially, but at some point it will likely fail badly if AI does something that doesn't make sense and you are not able to figure it out. The second approach is just too slow, and prevents you from learning how to use AI tools in the best way possible. In this age of AI, it is important that you use these tools from the start.
 
@@ -79,9 +79,9 @@ The first approach might be fast initially, but at some point it will likely fai
 
 In my opinion the best approach is to think of AI as a mix of assistant and tutor. Ask it to help with certain tasks, but then also ask it to explain why it suggests or does things a certain way, so you can learn. 
 
-For instance, if you have a dataset you want to analyze, you can ask AI what statistical approaches it suggests. The next step should then be to ask why it suggests certain approaches, what the advantages and disadvantages are, etc. At some point, you might also want to ask for references, e.g. to places like Wikipedia and/or the peer-reviewed literature. Question it until you feel comfortable that you understand things enough that you can take responsibility. **The AI told me so** is not a valid excuse for doing something dumb. In the end, it's your work, and you need to stand behind it, even if you used AI help (which you should).
+For instance, if you have a dataset you want to analyze, you can ask AI what statistical approaches it suggests. The next step should then be to ask why it suggests certain approaches, what the advantages and disadvantages are, etc. At some point, you might also want to ask for references, e.g. to places like Wikipedia and/or the peer-reviewed literature. Question it until you feel comfortable that you understand the reasoning and can take responsibility for the result. **The AI told me so** is not a valid excuse for doing something dumb. In the end, it's your work, and you need to stand behind it, even if you used AI help (which you should).
 
-Similarly, if you are coding, you can ask the AI to write certain parts of code for you, and document it well. Then read through the code, make sure you understand it. If you don't, ask for explanations. Continue until you feel comfortable and can take responsibility.
+Similarly, if you are coding, you can ask the AI to write certain parts of code for you, and document it well. Then read through the code and make sure you understand it. If anything is unclear, ask for an explanation until you can judge whether the code does what you intended.
 
 For things like coding (or writing), it is sometimes also useful to start with a "blank page" even if that means things are going slower. Real learning usually happens only if there is some friction, and the friction of having to write code or text "from scratch" can be helpful in learning. Find a balance. Getting stuck too long on a dumb coding mistake (e.g. you forgot to close some parentheses) is probably just a waste of time, better to ask AI to find the problem and fix it. But some struggles can be useful.
 
@@ -99,7 +99,7 @@ For all their promise, AI tools continue to have shortcomings and there are dang
 
 When you use AI to help with data analysis, you might want to show your data to the AI and ask it to do something with it. The problem is that this could mean your data finds its way onto the servers of the company whose tool you are using. While many companies might have a version of an AI tool running that is not supposed to leak data, it's basically impossible for a regular end user to verify this.
 
-That means if you have data which is sensitive, e.g. human data, or data that you don't want to share, then you need to be careful when you decide if and how to let the AI have access to the data. A good solution is to generate synthetic data that has the structure of your real data but is made up. Then you can ask the AI to process this synthetic data and give you the code it generated. In a later step, you can go "offline" and use the code the AI helped you write on your real data. 
+That means if you have data which is sensitive, e.g. human data, or data that you don't want to share, then you need to be careful when you decide if and how to let the AI have access to the data. A good solution is to generate synthetic data that has the structure of your real data but is made up. Then you can ask the AI to process this synthetic data and give you the code it generated. You can then review the code and run it locally on the real data.
 
 Beyond the data, it is important to keep in mind that if you have the AI running, it might access not just your current file but possibly also other sources you link to, e.g. other stuff on your computer. 
 

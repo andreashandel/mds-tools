@@ -1,27 +1,27 @@
 Question
 ========
-Which resource does the unit recommend for accessible commentary on how people use AI?
+You want an accessible discussion of how people use generative AI, with little technical background required. Which resource from the reading fits that goal?
 
 Answerlist
 ----------
-* The `ellmer` R package
-* Ethan Mollick’s *One Useful Thing*
-* The deep learning chapter of *Hands-On Machine Learning with R*
-* The `vitals` R package
+* The `ellmer` package documentation for using AI tools from R.
+* The deep learning chapter of *Hands-On Machine Learning with R*.
+* The `vitals` package documentation for evaluating model responses.
+* Ethan Mollick's *One Useful Thing*.
 
 Solution
 ========
-*One Useful Thing* discusses practical uses of generative AI from a user’s perspective.
+*One Useful Thing* offers practical commentary from a user's perspective. The other resources are more appropriate when you want a technical explanation or an R tool.
 
 Answerlist
 ----------
 * False
+* False
+* False
 * True
-* False
-* False
 
 Meta-information
 ================
-exname: ai-resources-general
+exname: Practical commentary resource
 extype: schoice
-exsolution: 0100
+exsolution: 0001

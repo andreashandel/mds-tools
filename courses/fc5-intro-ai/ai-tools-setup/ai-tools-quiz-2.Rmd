@@ -1,17 +1,17 @@
 Question
 ========
-If you use a provider’s own AI extension in Positron, how does that differ from using the provider through Posit Assistant?
+You try a Claude model through Posit Assistant and through the Claude Code extension. You notice that they respond differently to the same coding request. What is a reasonable explanation from the reading?
 
 Answerlist
 ----------
-* The extension interacts with you directly, so the experience can differ even when the underlying model is the same
-* The two setups always behave exactly the same when they use the same model
-* The extension only works outside Positron
-* The extension automatically connects every model provider in Posit Assistant
+* The interfaces can lead to different behavior even when they use the same underlying model.
+* The model name tells you everything about how a coding request will be handled.
+* Opening both tools inside Positron makes their responses equivalent.
+* Claude Code always sends its requests through Posit Assistant.
 
 Solution
 ========
-The provider’s own extension and Posit Assistant are different interfaces, so the same model can behave differently in each.
+Posit Assistant and the provider's own extension are different ways of using a model. The experience can differ across those interfaces even if the selected model is the same.
 
 Answerlist
 ----------
@@ -22,6 +22,6 @@ Answerlist
 
 Meta-information
 ================
-exname: ai-tools-extension
+exname: Same model different interfaces
 extype: schoice
 exsolution: 1000

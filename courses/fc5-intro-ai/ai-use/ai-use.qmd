@@ -64,25 +64,25 @@ While some of the details of AI use are changing rapidly, there are some general
 
 Here is a list of suggestions on how to use AI tools as efficiently as possible.
 
-- Use it. The more you use these tools, the better you will get at it, and the more you will understand what they can and cannot do.
+* Use it. The more you use these tools, the better you will get at it, and the more you will understand what they can and cannot do.
 
-- Plan. Think carefully about what exactly you want the AI to accomplish and provide instructions that are as detailed and specific as possible. You can also use AI to help with planning.
+* Plan. Think carefully about what exactly you want the AI to accomplish and provide instructions that are as detailed and specific as possible. You can also use AI to help with planning.
 
-- Iterate. Often the first version you get from the AI will not be exactly what you want. Ask the AI to rewrite/change/fix things. Or you can manually edit, then ask the AI to jump back in.
+* Iterate. Often the first version you get from the AI will not be exactly what you want. Ask the AI to rewrite/change/fix things. Or you can manually edit, then ask the AI to jump back in.
 
-- Modularize. Break down big tasks into smaller tasks. Ask the AI to solve these smaller tasks individually and then pull things together.
+* Modularize. Break down big tasks into smaller tasks. Ask the AI to solve these smaller tasks individually and then pull things together.
 
-- Document. Ask AI to explain what it's doing, make it add comments to any code it writes. Keep a record of decisions.
+* Document. Ask AI to explain what it's doing, make it add comments to any code it writes. Keep a record of decisions.
 
-- Learn. Use the AI to help you learn new topics. Ask it to explain what it does or suggests. Ask it to give specific examples. All of this helps you understand what the AI is doing, and helps you assess if the output makes sense.
+* Learn. Use the AI to help you learn new topics. Ask it to explain what it does or suggests. Ask it to give specific examples. All of this helps you understand what the AI is doing, and helps you assess if the output makes sense.
 
-- Question. Ask the AI to explain and justify what it does. If useful, ask it to provide references.
+* Question. Ask the AI to explain and justify what it does. If useful, ask it to provide references.
 
-- Review. Before anything is accepted, make sure you review it at a level that you need to take responsibility for the results.
+* Review. Before anything is accepted, make sure you review it at a level that you need to take responsibility for the results.
 
-- Experiment. Performance between tools from competing companies, or even different AI models from the same company, can produce widely varying results. If one tool does not give you a satisfactory answer, try another one.
+* Experiment. Performance between tools from competing companies, or even different AI models from the same company, can produce widely varying results. If one tool does not give you a satisfactory answer, try another one.
 
-- Disclose. Be clear and transparent about the way you use AI.
+* Disclose. Be clear and transparent about the way you use AI.
 
 
 In the following sections, some of these topics are discussed in a bit more detail.
@@ -90,9 +90,9 @@ In the following sections, some of these topics are discussed in a bit more deta
 
 ### Good prompting
 
-Giving AI good instructions/prompts used to be critical until recently. This is less important today, as AI tools have gotten better at figuring out on their own what you want. Still, it often helps to be explicit, so you can get what you want. It also helps you think through what you actually want, before telling the AI.
+A clear prompt gives the AI the details it needs to respond and helps you decide what you want before you ask.
 
-For instance, if you give the following prompt to an AI, you likely will get something useful, but it's unclear if it is close to what you had in mind.
+A broad prompt like this one leaves the choice of data and variables to the AI.
 
 ::: prompt
 Write R code that generates a scatterplot and a violin plot.
@@ -104,7 +104,7 @@ If you give the AI the following prompt, you will likely get code that is much c
 Write R code that generates a dataset of 100 individuals with ages from 18 to 49, BMI values from 15 to 40 and smoking status as yes or no. Assume that age and BMI are uncorrelated. Assume that smokers have a somewhat lower BMI. Then use the `patchwork` R package to generate a panel of `ggplot2` plots. The first panel should show a violin plot with BMI on the y-axis and smoking status on the x-axis. The second panel should show a scatterplot with age on the y-axis and BMI on the x-axis. Add thorough documentation to your code.
 :::
 
-Good prompts tend to be longer, but they can also save you time by not having to go back and forth between your requests and what the AI produces. Also, detailed prompts force you to carefully think through what you want the code to do, and how you want things structured.
+Specific prompts can reduce the need for follow-up requests. Writing one also helps you decide what the code should do and how to structure the output.
 
 You can of course always iterate and ask for changes. But the more you can specify up front, the better.
 
@@ -168,7 +168,7 @@ Especially for academic and research MDS projects, the way AI writes code is oft
 
 AI has gotten pretty good at working with data. While there is no substitute for you understanding your data, AI can help speed up the process. R has many powerful functions that let you explore your data quickly. Combining R with AI-generated code can speed up things even more.
 
-Remember: If you allow the AI to "see" your data, this data might end up on the servers of the company running the AI (ChatGPT, Microsoft, Google) and might be used by them for future training of their models. Therefore, be careful with what you let the AI see. If you are re-analyzing publicly available data, you shouldn't have to worry. But if the data is in any way confidential, it might not be a good idea to allow the AI to see it.
+Remember: If you allow the AI to "see" your data, this data might end up on the servers of the provider running the tool (for example, OpenAI, Microsoft, or Google) and might be used by them for future training of their models. Therefore, be careful with what you let the AI see. If you are re-analyzing publicly available data, you shouldn't have to worry. But if the data is in any way confidential, it might not be a good idea to allow the AI to see it.
 
 If you are working in a setting where your company/organization has their own instance of an AI service, this confidentiality issue might not be that important. But if you are using public AI services, be somewhat careful.
 
@@ -185,7 +185,7 @@ Of course, you can take this further and ask the AI to first write code that gen
 
 #### Data analysis with synthetic data
 
-A good solution is to generate synthetic data that looks like your real data, then ask the AI to write code to analyze this synthetic data. Once the AI gives you working code, you can take it off-line and apply it to your real data.
+A good solution is to generate synthetic data that looks like your real data, then ask the AI to write code to analyze this synthetic data. Review the generated code with the synthetic data, then run it locally on the real data.
 
 Since synthetic (artificial/fake/simulated) data is very useful for many parts of the data analysis workflow, having synthetic data generation as part of your project is in general a good idea.
 
