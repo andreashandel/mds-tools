@@ -34,16 +34,16 @@
 }
 
 /* Header styling (first heading inside each box) */
-.unit-overview > h1,
-.unit-goals     > h1,
-.unit-video     > h1,
-.unit-slides    > h1,
-.unit-transcript> h1,
-.unit-reading   > h1,
-.unit-summary   > h1,
-.unit-resources > h1,
-.unit-quiz      > h1,
-.unit-exercise  > h1 {
+.unit-overview > h2,
+.unit-goals     > h2,
+.unit-video     > h2,
+.unit-slides    > h2,
+.unit-transcript> h2,
+.unit-reading   > h2,
+.unit-summary   > h2,
+.unit-resources > h2,
+.unit-quiz      > h2,
+.unit-exercise  > h2 {
   display: flex;
   align-items: center;
   gap: 0.6em;
@@ -55,16 +55,16 @@
 }
 
 /* Icon that precedes the heading text */
-.unit-overview  > h1::before,
-.unit-goals     > h1::before,
-.unit-video     > h1::before,
-.unit-slides    > h1::before,
-.unit-transcript> h1::before,
-.unit-reading   > h1::before,
-.unit-summary   > h1::before,
-.unit-resources > h1::before,
-.unit-quiz      > h1::before,
-.unit-exercise  > h1::before {
+.unit-overview  > h2::before,
+.unit-goals     > h2::before,
+.unit-video     > h2::before,
+.unit-slides    > h2::before,
+.unit-transcript> h2::before,
+.unit-reading   > h2::before,
+.unit-summary   > h2::before,
+.unit-resources > h2::before,
+.unit-quiz      > h2::before,
+.unit-exercise  > h2::before {
   content: "";
   display: inline-block;
   width: 36px;
@@ -75,16 +75,16 @@
 }
 
 /* Content padding */
-.unit-overview  > :not(h1),
-.unit-goals     > :not(h1),
-.unit-video     > :not(h1),
-.unit-slides    > :not(h1),
-.unit-transcript> :not(h1),
-.unit-reading   > :not(h1),
-.unit-summary   > :not(h1),
-.unit-resources > :not(h1),
-.unit-quiz      > :not(h1),
-.unit-exercise  > :not(h1) {
+.unit-overview  > :not(h2),
+.unit-goals     > :not(h2),
+.unit-video     > :not(h2),
+.unit-slides    > :not(h2),
+.unit-transcript> :not(h2),
+.unit-reading   > :not(h2),
+.unit-summary   > :not(h2),
+.unit-resources > :not(h2),
+.unit-quiz      > :not(h2),
+.unit-exercise  > :not(h2) {
   padding: 1em;
 
   &:is(ul, ol) {
@@ -101,7 +101,7 @@
   --content-bg:       #e9f2ff;
   --left-border-color:#00509e;
 }
-.unit-overview > h1::before {
+.unit-overview > h2::before {
   background-image: url("assets/images/unit-overview.png");
 }
 
@@ -110,7 +110,7 @@
   --content-bg:       #eaffea;
   --left-border-color:#1b8e0d;
 }
-.unit-goals > h1::before {
+.unit-goals > h2::before {
   background-image: url("assets/images/unit-goals.png");
 }
 
@@ -119,7 +119,7 @@
   --content-bg:       #fff4f4;
   --left-border-color:#cc3333;
 }
-.unit-video > h1::before {
+.unit-video > h2::before {
   background-image: url("assets/images/unit-video.png");
 }
 
@@ -128,7 +128,7 @@
   --content-bg:       #eef6ff;
   --left-border-color:#2b6cb0;
 }
-.unit-slides > h1::before {
+.unit-slides > h2::before {
   background-image: url("assets/images/unit-slides.png");
 }
 
@@ -137,7 +137,7 @@
   --content-bg:       #fff3ea;
   --left-border-color:#c75a1a;
 }
-.unit-transcript > h1::before {
+.unit-transcript > h2::before {
   background-image: url("assets/images/unit-transcript.png");
 }
 
@@ -146,7 +146,7 @@
   --content-bg:       #f4f2ff;
   --left-border-color:#4f3ccc;
 }
-.unit-reading > h1::before {
+.unit-reading > h2::before {
   background-image: url("assets/images/unit-reading.png");
 }
 
@@ -155,7 +155,7 @@
   --content-bg:       #fff7e6;
   --left-border-color:#b8860b;
 }
-.unit-summary > h1::before {
+.unit-summary > h2::before {
   background-image: url("assets/images/unit-summary.png");
 }
 
@@ -164,7 +164,7 @@
   --content-bg:       #f0fbff;
   --left-border-color:#0099cc;
 }
-.unit-resources > h1::before {
+.unit-resources > h2::before {
   background-image: url("assets/images/unit-resources.png");
 }
 
@@ -173,7 +173,7 @@
   --content-bg:       #f7ffe9;
   --left-border-color:#66aa00;
 }
-.unit-quiz > h1::before {
+.unit-quiz > h2::before {
   background-image: url("assets/images/unit-quiz.png");
 }
 
@@ -182,7 +182,7 @@
   --content-bg:       #f3fcff;
   --left-border-color:#0086b3;
 }
-.unit-exercise > h1::before {
+.unit-exercise > h2::before {
   background-image: url("assets/images/unit-exercise.png");
 }
 

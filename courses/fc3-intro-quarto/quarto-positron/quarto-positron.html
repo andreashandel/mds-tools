@@ -82,9 +82,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-ad6b7f926867330c24d70cc4c20dcef2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-9b57c517a89e5499694f96d9ba74b1f5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-1f0a527ae1b9da51614be4650943c890.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-9b57c517a89e5499694f96d9ba74b1f5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -228,7 +228,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
   <li><a href="#goals" id="toc-goals" class="nav-link" data-scroll-target="#goals">Goals</a></li>
   <li><a href="#reading" id="toc-reading" class="nav-link" data-scroll-target="#reading">Reading</a>
-  <ul class="collapse">
+  <ul>
   <li><a href="#quarto-and-positron" id="toc-quarto-and-positron" class="nav-link" data-scroll-target="#quarto-and-positron">Quarto and Positron</a></li>
   <li><a href="#creating-quarto-documents-with-positron" id="toc-creating-quarto-documents-with-positron" class="nav-link" data-scroll-target="#creating-quarto-documents-with-positron">Creating Quarto documents with Positron</a></li>
   <li><a href="#rendering" id="toc-rendering" class="nav-link" data-scroll-target="#rendering">Rendering</a></li>
@@ -264,19 +264,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<section id="overview" class="level1 unit-overview">
-<h1>Overview</h1>
+<section id="overview" class="level2 unit-overview">
+<h2 class="anchored" data-anchor-id="overview">Overview</h2>
 <p>This unit explains how to use Quarto within the Positron IDE.</p>
 </section>
 <!-- end unit-overview div -->
-<section id="goals" class="level1 unit-goals">
-<h1>Goals</h1>
+<section id="goals" class="level2 unit-goals">
+<h2 class="anchored" data-anchor-id="goals">Goals</h2>
 <p>Be able to create and render basic Quarto documents through Positron.</p>
 </section>
 <!-- end unit-goals div -->
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -286,31 +286,22 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 -->
 <!-- end unit-video div -->
 <!--
-::: {.unit-slides}
-# Slides
-
-View the slide deck for this unit: [Slides](quarto-positron-slides.qmd){target="_blank" rel="noopener"}
-
-:::
--->
-<!-- end unit-slides div -->
-<!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](quarto-positron-transcript.md)
 
 :::
 -->
 <!-- end unit-transcript div -->
-<section id="reading" class="level1 unit-reading">
-<h1>Reading</h1>
-<section id="quarto-and-positron" class="level2">
-<h2 class="anchored" data-anchor-id="quarto-and-positron">Quarto and Positron</h2>
+<section id="reading" class="level2 unit-reading">
+<h2 class="anchored" data-anchor-id="reading">Reading</h2>
+<section id="quarto-and-positron" class="level3">
+<h3 class="anchored" data-anchor-id="quarto-and-positron">Quarto and Positron</h3>
 <p>Quarto documents are text files with the <code>.qmd</code> extension. You can create and edit them in Positron.</p>
 </section>
-<section id="creating-quarto-documents-with-positron" class="level2">
-<h2 class="anchored" data-anchor-id="creating-quarto-documents-with-positron">Creating Quarto documents with Positron</h2>
+<section id="creating-quarto-documents-with-positron" class="level3">
+<h3 class="anchored" data-anchor-id="creating-quarto-documents-with-positron">Creating Quarto documents with Positron</h3>
 <p>Start Positron. Then start a project (or open an existing one) as you learned in the <em>A brief introduction to Positron</em> course. Next, create a new file by going to <strong>File → New File → Quarto Document</strong>. A new tab opens with a basic Quarto document template.</p>
 <p>We’ll talk more about what Quarto documents look like in the next unit. For now, let’s just create a simple Quarto document to see how it works in Positron. Delete the bit of text that’s there, and replace it with this text.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>---</span>
@@ -340,48 +331,48 @@ Read the text transcript: [Text transcript](quarto-positron-transcript.md)
 <p>Positron supports editing Quarto files in two ways. One is called <strong>Source</strong>, which is where you see the actual text with Markdown formatting. The other one is called <strong>Visual</strong>, which gives you a preview of how the document will look when rendered. You can switch between these two modes by clicking the buttons in the top right corner of the editor window. Give it a try.</p>
 <p>If you do switch back and forth, you might notice that sometimes the formatting of the source changes slightly. This should not matter and you should always be able to switch back and forth between source and visual views.</p>
 </section>
-<section id="rendering" class="level2">
-<h2 class="anchored" data-anchor-id="rendering">Rendering</h2>
-<p>Once you have written your document and want to see the result, you can render it. Rendering is the name used by Quarto for turning your source document(s) (your <code>.qmd</code> files) into some other output, such as HTML, PDF, or Word. The easiest way to do this is to click the <strong>Preview</strong> button at the top left of the editor window. Positron will execute the <code>quarto preview</code> command in the terminal (go there to see it). This both renders the document and opens the resulting file either in Positron’s <strong>Viewer</strong> or in your default software (e.g.&nbsp;a browser for HTML output or Microsoft Word for Word documents).</p>
+<section id="rendering" class="level3">
+<h3 class="anchored" data-anchor-id="rendering">Rendering</h3>
+<p>Once you have written your document and want to see the result, you can render it. Rendering is the name used by Quarto for turning your source document(s) (your <code>.qmd</code> files) into some other output, such as HTML, PDF, or Word. The easiest way to do this is to click the <strong>Preview</strong> button at the top left of the editor window. Positron will execute the <code>quarto preview</code> command in the <strong>Terminal</strong>. This both renders the document and opens the resulting file either in Positron’s <strong>Viewer</strong> or in your default software (e.g.&nbsp;a browser for HTML output or Microsoft Word for Word documents).</p>
 <p>Try this now. Click the <strong>Preview</strong> button. You should see the rendered document appear either in the <strong>Viewer</strong> or in your web browser.</p>
 <div class="note">
 <p>During rendering, the R code will be executed. You therefore need to have R installed. We assume you completed <em>A brief introduction to R</em>. If not, do so first.</p>
 </div>
 <p>While it is convenient to press the <strong>Preview</strong> button in Positron, it’s good to know and be able to run Quarto directly. Let’s say you don’t want the preview and instead just render the file, i.e.&nbsp;create the output file (here HTML) without opening it.</p>
-<p>You can do this by running Quarto through the terminal. Go to the terminal. It might still be busy from showing the preview. If the terminal still shows <code>Listening on …</code>, press <strong>Ctrl+C</strong> to stop it. You should then see the prompt, which ends with the <code>&gt;</code> symbol. Now type the following command:</p>
+<p>You can do this by running Quarto in the <strong>Terminal</strong>. It might still be busy from showing the preview. If the <strong>Terminal</strong> still shows <code>Listening on …</code>, press <strong>Ctrl+C</strong> to stop it. You should then see the prompt, which ends with the <code>&gt;</code> symbol. Now type the following command:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> render name-of-file.qmd</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Run the command from the folder where you saved the Quarto file. The HTML output will appear in that folder. You should see the file show up in the <strong>Explorer</strong> view in Positron (the top icon on the left sidebar).</p>
 </section>
-<section id="customizing-quarto-settings-in-positron" class="level2">
-<h2 class="anchored" data-anchor-id="customizing-quarto-settings-in-positron">Customizing Quarto settings in Positron</h2>
+<section id="customizing-quarto-settings-in-positron" class="level3">
+<h3 class="anchored" data-anchor-id="customizing-quarto-settings-in-positron">Customizing Quarto settings in Positron</h3>
 <p>Positron comes with the Quarto extension pre-installed, providing seamless integration for Quarto document creation and rendering. You can change settings for Quarto as described in the Positron extensions unit of <em>A brief introduction to Positron</em>.</p>
 </section>
-<section id="debugging-and-troubleshooting" class="level2">
-<h2 class="anchored" data-anchor-id="debugging-and-troubleshooting">Debugging and troubleshooting</h2>
-<p>If you encounter issues when using Quarto, you will usually see an error message in the <strong>Terminal</strong> pane that explains what might be going wrong. Quite often, rendering fails if links are broken, code doesn’t run properly, or the YAML block is not properly formatted.</p>
+<section id="debugging-and-troubleshooting" class="level3">
+<h3 class="anchored" data-anchor-id="debugging-and-troubleshooting">Debugging and troubleshooting</h3>
+<p>If you encounter issues when using Quarto, you will usually see an error message in the <strong>Terminal</strong> pane that explains what might be going wrong. Quite often, rendering fails if links are broken, code doesn’t run properly, or the YAML front matter is not properly formatted.</p>
 </section>
 </section>
 <!-- end unit-reading div -->
-<section id="summary" class="level1 unit-summary">
-<h1>Summary</h1>
+<section id="summary" class="level2 unit-summary">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
 <p>Quarto is nicely integrated into Positron, allowing you to create, edit, and render Quarto documents directly within the IDE.</p>
 </section>
 <!-- end unit-summary div -->
-<section id="further-resources" class="level1 unit-resources">
-<h1>Further resources</h1>
+<section id="further-resources" class="level2 unit-resources">
+<h2 class="anchored" data-anchor-id="further-resources">Further resources</h2>
 <ul>
 <li>The <a href="https://positron.posit.co/quarto.html">Quarto section of the Positron documentation</a> has more details on using Quarto within Positron.</li>
 <li>The <a href="https://quarto.org/">Quarto website</a> provides comprehensive documentation on all Quarto features.</li>
 </ul>
 </section>
 <!-- end unit-resources div -->
-<section id="test-yourself" class="level1 unit-quiz">
-<h1>Test yourself</h1>
+<section id="test-yourself" class="level2 unit-quiz">
+<h2 class="anchored" data-anchor-id="test-yourself">Test yourself</h2>
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Which file extension indicates a Quarto document?</p>
-<div id="webex-3318ec8fc957263a2521a3f72c3b983a" class="webex-radiogroup" data-answer="aAMdCUlTFFY+">
-<label><input type="radio" autocomplete="off" name="3318ec8fc957263a2521a3f72c3b983a"><span><code>.Rmd</code></span></label><label><input type="radio" autocomplete="off" name="3318ec8fc957263a2521a3f72c3b983a"><span><code>.qmd</code></span></label><label><input type="radio" autocomplete="off" name="3318ec8fc957263a2521a3f72c3b983a"><span><code>.md</code></span></label><label><input type="radio" autocomplete="off" name="3318ec8fc957263a2521a3f72c3b983a"><span><code>.docx</code></span></label>
+<div id="webex-6f41d47d3193582427657956cdbe2a40" class="webex-radiogroup" data-answer="bVYYAEgEG1Ru">
+<label><input type="radio" autocomplete="off" name="6f41d47d3193582427657956cdbe2a40"><span><code>.Rmd</code></span></label><label><input type="radio" autocomplete="off" name="6f41d47d3193582427657956cdbe2a40"><span><code>.qmd</code></span></label><label><input type="radio" autocomplete="off" name="6f41d47d3193582427657956cdbe2a40"><span><code>.md</code></span></label><label><input type="radio" autocomplete="off" name="6f41d47d3193582427657956cdbe2a40"><span><code>.docx</code></span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -397,8 +388,8 @@ Read the text transcript: [Text transcript](quarto-positron-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>In Positron, what happens when you click the <strong>Preview</strong> button for a Quarto file?</p>
-<div id="webex-a00ef98e468f232f633dc8718e8cee58" class="webex-radiogroup" data-answer="OgAcVUoIFFVp">
-<label><input type="radio" autocomplete="off" name="a00ef98e468f232f633dc8718e8cee58"><span>It only checks YAML syntax</span></label><label><input type="radio" autocomplete="off" name="a00ef98e468f232f633dc8718e8cee58"><span>It opens a blank document tab</span></label><label><input type="radio" autocomplete="off" name="a00ef98e468f232f633dc8718e8cee58"><span>It runs <code>quarto preview</code> and shows the rendered output</span></label><label><input type="radio" autocomplete="off" name="a00ef98e468f232f633dc8718e8cee58"><span>It deletes temporary files in the project</span></label>
+<div id="webex-3d3f3dd7bef754a0e4219536bfd4b790" class="webex-radiogroup" data-answer="aFQfVh9VSAc/">
+<label><input type="radio" autocomplete="off" name="3d3f3dd7bef754a0e4219536bfd4b790"><span>It only checks YAML syntax</span></label><label><input type="radio" autocomplete="off" name="3d3f3dd7bef754a0e4219536bfd4b790"><span>It opens a blank document tab</span></label><label><input type="radio" autocomplete="off" name="3d3f3dd7bef754a0e4219536bfd4b790"><span>It runs <code>quarto preview</code> and shows the rendered output</span></label><label><input type="radio" autocomplete="off" name="3d3f3dd7bef754a0e4219536bfd4b790"><span>It deletes temporary files in the project</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -414,8 +405,8 @@ Read the text transcript: [Text transcript](quarto-positron-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Which command renders a Quarto document without opening a preview?</p>
-<div id="webex-62383e8c33edde835e8db5873fa1e51c" class="webex-radiogroup" data-answer="bQMfCB9VFFNu">
-<label><input type="radio" autocomplete="off" name="62383e8c33edde835e8db5873fa1e51c"><span><code>quarto render name-of-file.qmd</code></span></label><label><input type="radio" autocomplete="off" name="62383e8c33edde835e8db5873fa1e51c"><span><code>quarto preview name-of-file.qmd</code></span></label><label><input type="radio" autocomplete="off" name="62383e8c33edde835e8db5873fa1e51c"><span><code>quarto check</code></span></label><label><input type="radio" autocomplete="off" name="62383e8c33edde835e8db5873fa1e51c"><span><code>quarto --version</code></span></label>
+<div id="webex-89cc18c8be764b3e2da70915e3cce58f" class="webex-radiogroup" data-answer="YwhPUx0ITwg/">
+<label><input type="radio" autocomplete="off" name="89cc18c8be764b3e2da70915e3cce58f"><span><code>quarto render name-of-file.qmd</code></span></label><label><input type="radio" autocomplete="off" name="89cc18c8be764b3e2da70915e3cce58f"><span><code>quarto preview name-of-file.qmd</code></span></label><label><input type="radio" autocomplete="off" name="89cc18c8be764b3e2da70915e3cce58f"><span><code>quarto check</code></span></label><label><input type="radio" autocomplete="off" name="89cc18c8be764b3e2da70915e3cce58f"><span><code>quarto --version</code></span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -430,10 +421,10 @@ Read the text transcript: [Text transcript](quarto-positron-transcript.md)
 </div>
 </section>
 <!-- end unit-quiz div -->
-<section id="practice" class="level1 unit-exercise">
-<h1>Practice</h1>
+<section id="practice" class="level2 unit-exercise">
+<h2 class="anchored" data-anchor-id="practice">Practice</h2>
 <ul>
-<li>Find a Quarto file somewhere online. Copy it to your computer, open it in Positron, and render it.</li>
+<li>Find a Quarto example somewhere on the official Quarto website. Copy it to your computer, open it in Positron, and render it.</li>
 <li>Open the Quarto settings and change some of the options. Then create and render a new Quarto document and see if or how the changed settings affect the new document.</li>
 </ul>
 </section>

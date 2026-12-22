@@ -82,9 +82,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-ad6b7f926867330c24d70cc4c20dcef2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-9b57c517a89e5499694f96d9ba74b1f5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-1f0a527ae1b9da51614be4650943c890.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-9b57c517a89e5499694f96d9ba74b1f5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -228,7 +228,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
   <li><a href="#goals" id="toc-goals" class="nav-link" data-scroll-target="#goals">Goals</a></li>
   <li><a href="#reading" id="toc-reading" class="nav-link" data-scroll-target="#reading">Reading</a>
-  <ul class="collapse">
+  <ul>
   <li><a href="#quarto-for-presentations" id="toc-quarto-for-presentations" class="nav-link" data-scroll-target="#quarto-for-presentations">Quarto for presentations</a></li>
   <li><a href="#quarto-for-websites" id="toc-quarto-for-websites" class="nav-link" data-scroll-target="#quarto-for-websites">Quarto for websites</a></li>
   <li><a href="#other-quarto-products" id="toc-other-quarto-products" class="nav-link" data-scroll-target="#other-quarto-products">Other Quarto products</a></li>
@@ -262,22 +262,22 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<section id="overview" class="level1 unit-overview">
-<h1>Overview</h1>
+<section id="overview" class="level2 unit-overview">
+<h2 class="anchored" data-anchor-id="overview">Overview</h2>
 <p>This unit introduces presentations, websites, and other projects you can create with Quarto.</p>
 </section>
 <!-- end unit-overview div -->
-<section id="goals" class="level1 unit-goals">
-<h1>Goals</h1>
+<section id="goals" class="level2 unit-goals">
+<h2 class="anchored" data-anchor-id="goals">Goals</h2>
 <ul>
-<li>Be familiar with Quarto use for presentations.</li>
-<li>Be aware that one can create websites with Quarto.</li>
+<li>Create and render a short Reveal.js presentation.</li>
+<li>Identify the files used to build a Quarto website.</li>
 </ul>
 </section>
 <!-- end unit-goals div -->
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -287,54 +287,56 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 -->
 <!-- end unit-video div -->
 <!--
-::: {.unit-slides}
-# Slides
-
-View the slide deck for this unit: [Slides](quarto-beyond-basics-slides.qmd){target="_blank" rel="noopener"}
-
-:::
--->
-<!-- end unit-slides div -->
-<!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](quarto-beyond-basics-transcript.md)
 
 :::
 -->
 <!-- end unit-transcript div -->
-<section id="reading" class="level1 unit-reading">
-<h1>Reading</h1>
-<section id="quarto-for-presentations" class="level2">
-<h2 class="anchored" data-anchor-id="quarto-for-presentations">Quarto for presentations</h2>
-<p>Quarto can also be used to create presentations. Quarto supports multiple presentation formats, including HTML-based presentations using frameworks like Reveal.js, PowerPoint output, and Beamer for PDF presentations. In general, unless you need a specific format, we recommend using <code>revealjs</code>.</p>
-<p>To create a presentation, you start with a Quarto document (<code>.qmd</code>) and specify the presentation format in the YAML front matter. For a Reveal.js presentation, use this YAML front matter.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="pp">---</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">title</span><span class="kw">:</span><span class="at"> </span><span class="st">"My Presentation"</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">author</span><span class="kw">:</span><span class="at"> </span><span class="st">"Your Name"</span></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="fu">format</span><span class="kw">:</span><span class="at"> revealjs</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="pp">---</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>You can then add content to the slides in basically the same way as you do for other Quarto documents. This allows you to easily reuse materials.</p>
+<section id="reading" class="level2 unit-reading">
+<h2 class="anchored" data-anchor-id="reading">Reading</h2>
+<section id="quarto-for-presentations" class="level3">
+<h3 class="anchored" data-anchor-id="quarto-for-presentations">Quarto for presentations</h3>
+<p>Quarto can create HTML presentations with Reveal.js, PowerPoint presentations, and PDF presentations with Beamer. Try Reveal.js to create slides you can open in a web browser.</p>
+<p>Create a file named <code>first-slides.qmd</code> and paste in the example below. The YAML front matter sets the presentation title and format. Each level-two heading (<code>##</code>) starts a new slide.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "My first Quarto presentation"</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="an">format:</span><span class="co"> revealjs</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="fu">## What is Quarto?</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>Quarto combines text and code in a single source document.</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="fu">## What can Quarto create?</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Documents</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Presentations</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Websites</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Save the file. In the Positron <strong>Terminal</strong>, run this command from the folder where you saved it.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> render first-slides.qmd</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Open <code>first-slides.html</code> in a web browser. You should see the title slide followed by two content slides. Use the arrow keys to move between slides.</p>
 </section>
-<section id="quarto-for-websites" class="level2">
-<h2 class="anchored" data-anchor-id="quarto-for-websites">Quarto for websites</h2>
+<section id="quarto-for-websites" class="level3">
+<h3 class="anchored" data-anchor-id="quarto-for-websites">Quarto for websites</h3>
 <p>Quarto can also be used to create entire websites (such as the one you are currently on). A Quarto website is a collection of Quarto documents organized into a coherent structure, with navigation and theming options.</p>
 <p>To create a Quarto website, you typically start by creating a new Quarto project and specifying the website format in the project configuration file (<code>_quarto.yml</code>). You can then add individual Quarto documents for each page of your website.</p>
 </section>
-<section id="other-quarto-products" class="level2">
-<h2 class="anchored" data-anchor-id="other-quarto-products">Other Quarto products</h2>
+<section id="other-quarto-products" class="level3">
+<h3 class="anchored" data-anchor-id="other-quarto-products">Other Quarto products</h3>
 <p>In addition to documents, presentations, and websites, Quarto also supports other products such as dashboards, books, and manuscripts. These products are built on the same principles as documents and websites but come with additional features tailored to their specific use cases.</p>
 </section>
 </section>
 <!-- end unit-reading div -->
-<section id="summary" class="level1 unit-summary">
-<h1>Summary</h1>
+<section id="summary" class="level2 unit-summary">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
 <p>In this unit, you learned about some additional features and use cases of Quarto, including creating presentations and websites. Quarto’s versatility makes it a powerful tool for various types of scientific and technical communication.</p>
 </section>
 <!-- end unit-summary div -->
-<section id="further-resources" class="level1 unit-resources">
-<h1>Further resources</h1>
+<section id="further-resources" class="level2 unit-resources">
+<h2 class="anchored" data-anchor-id="further-resources">Further resources</h2>
 <ul>
 <li><a href="https://quarto.org/docs/presentations/">Quarto presentations</a></li>
 <li><a href="https://quarto.org/docs/websites/">Quarto websites</a></li>
@@ -342,13 +344,13 @@ Read the text transcript: [Text transcript](quarto-beyond-basics-transcript.md)
 </ul>
 </section>
 <!-- end unit-resources div -->
-<section id="test-yourself" class="level1 unit-quiz">
-<h1>Test yourself</h1>
+<section id="test-yourself" class="level2 unit-quiz">
+<h2 class="anchored" data-anchor-id="test-yourself">Test yourself</h2>
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Which presentation format does the unit recommend as a default choice?</p>
-<div id="webex-ab8e759e41e5b285c3afa32650c9725b" class="webex-radiogroup" data-answer="OlIUVBsFFVVp">
-<label><input type="radio" autocomplete="off" name="ab8e759e41e5b285c3afa32650c9725b"><span><code>beamer</code></span></label><label><input type="radio" autocomplete="off" name="ab8e759e41e5b285c3afa32650c9725b"><span><code>revealjs</code></span></label><label><input type="radio" autocomplete="off" name="ab8e759e41e5b285c3afa32650c9725b"><span><code>docx</code></span></label><label><input type="radio" autocomplete="off" name="ab8e759e41e5b285c3afa32650c9725b"><span><code>pdf</code></span></label>
+<div id="webex-93d4a3f5c043ba1c4bf09efd4c131096" class="webex-radiogroup" data-answer="YgNIBU0DSgU+">
+<label><input type="radio" autocomplete="off" name="93d4a3f5c043ba1c4bf09efd4c131096"><span><code>beamer</code></span></label><label><input type="radio" autocomplete="off" name="93d4a3f5c043ba1c4bf09efd4c131096"><span><code>revealjs</code></span></label><label><input type="radio" autocomplete="off" name="93d4a3f5c043ba1c4bf09efd4c131096"><span><code>docx</code></span></label><label><input type="radio" autocomplete="off" name="93d4a3f5c043ba1c4bf09efd4c131096"><span><code>pdf</code></span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -364,8 +366,8 @@ Read the text transcript: [Text transcript](quarto-beyond-basics-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Which file is used to configure a Quarto website project?</p>
-<div id="webex-ad9bc805b0176478faf19db887b8cc60" class="webex-radiogroup" data-answer="OlQVUk8JHAU/">
-<label><input type="radio" autocomplete="off" name="ad9bc805b0176478faf19db887b8cc60"><span><code>index.qmd</code></span></label><label><input type="radio" autocomplete="off" name="ad9bc805b0176478faf19db887b8cc60"><span><code>quarto.yml</code></span></label><label><input type="radio" autocomplete="off" name="ad9bc805b0176478faf19db887b8cc60"><span><code>_quarto.yml</code></span></label><label><input type="radio" autocomplete="off" name="ad9bc805b0176478faf19db887b8cc60"><span><code>site.json</code></span></label>
+<div id="webex-d369e7047db34a0d84713c28cae72026" class="webex-radiogroup" data-answer="PwMaCUkGHARq">
+<label><input type="radio" autocomplete="off" name="d369e7047db34a0d84713c28cae72026"><span><code>index.qmd</code></span></label><label><input type="radio" autocomplete="off" name="d369e7047db34a0d84713c28cae72026"><span><code>quarto.yml</code></span></label><label><input type="radio" autocomplete="off" name="d369e7047db34a0d84713c28cae72026"><span><code>_quarto.yml</code></span></label><label><input type="radio" autocomplete="off" name="d369e7047db34a0d84713c28cae72026"><span><code>site.json</code></span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -381,8 +383,8 @@ Read the text transcript: [Text transcript](quarto-beyond-basics-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Which option lists other Quarto products mentioned in the unit?</p>
-<div id="webex-4884ef4b4391f8185331ee2461920ae4" class="webex-radiogroup" data-answer="bwgUBElWGFNp">
-<label><input type="radio" autocomplete="off" name="4884ef4b4391f8185331ee2461920ae4"><span>Spreadsheets and databases</span></label><label><input type="radio" autocomplete="off" name="4884ef4b4391f8185331ee2461920ae4"><span>Mobile apps and games</span></label><label><input type="radio" autocomplete="off" name="4884ef4b4391f8185331ee2461920ae4"><span>Audio editors and image filters</span></label><label><input type="radio" autocomplete="off" name="4884ef4b4391f8185331ee2461920ae4"><span>Dashboards, books, and manuscripts</span></label>
+<div id="webex-8289c232a12b9db865684706fa9871d8" class="webex-radiogroup" data-answer="YwIUCU8CHwM8">
+<label><input type="radio" autocomplete="off" name="8289c232a12b9db865684706fa9871d8"><span>Spreadsheets and databases</span></label><label><input type="radio" autocomplete="off" name="8289c232a12b9db865684706fa9871d8"><span>Mobile apps and games</span></label><label><input type="radio" autocomplete="off" name="8289c232a12b9db865684706fa9871d8"><span>Audio editors and image filters</span></label><label><input type="radio" autocomplete="off" name="8289c232a12b9db865684706fa9871d8"><span>Dashboards, books, and manuscripts</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -397,10 +399,10 @@ Read the text transcript: [Text transcript](quarto-beyond-basics-transcript.md)
 </div>
 </section>
 <!-- end unit-quiz div -->
-<section id="practice" class="level1 unit-exercise">
-<h1>Practice</h1>
+<section id="practice" class="level2 unit-exercise">
+<h2 class="anchored" data-anchor-id="practice">Practice</h2>
 <ul>
-<li>Create a simple presentation using Quarto. Experiment with different slide layouts, themes, and transitions. For instructions, see the <a href="https://quarto.org/docs/presentations/">presentation section on the Quarto website</a>.</li>
+<li>Add a third content slide to <code>first-slides.qmd</code>, render it again, and verify that you can advance to the new slide. Then try a different theme from the <a href="https://quarto.org/docs/presentations/revealjs/themes.html">Reveal.js themes guide</a>.</li>
 <li>Follow <a href="https://quarto.org/docs/books/">these instructions on the Quarto website</a> to create a simple book project using Quarto. Add multiple chapters and customize the book’s appearance.</li>
 </ul>
 </section>

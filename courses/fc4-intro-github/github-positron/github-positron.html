@@ -47,9 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-ad6b7f926867330c24d70cc4c20dcef2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-9b57c517a89e5499694f96d9ba74b1f5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-1f0a527ae1b9da51614be4650943c890.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-9b57c517a89e5499694f96d9ba74b1f5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -199,7 +199,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
   <li><a href="#goals" id="toc-goals" class="nav-link" data-scroll-target="#goals">Goals</a></li>
   <li><a href="#reading" id="toc-reading" class="nav-link" data-scroll-target="#reading">Reading</a>
-  <ul class="collapse">
+  <ul>
   <li><a href="#gitgithub-in-positron" id="toc-gitgithub-in-positron" class="nav-link" data-scroll-target="#gitgithub-in-positron">Git/GitHub in Positron</a></li>
   <li><a href="#positron-and-gitgithub-workflow" id="toc-positron-and-gitgithub-workflow" class="nav-link" data-scroll-target="#positron-and-gitgithub-workflow">Positron and Git/GitHub workflow</a></li>
   </ul></li>
@@ -232,19 +232,19 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="overview" class="level1 unit-overview">
-<h1>Overview</h1>
+<section id="overview" class="level2 unit-overview">
+<h2 class="anchored" data-anchor-id="overview">Overview</h2>
 <p>Positron includes Git tooling so you can commit, pull, and push without leaving the IDE. This unit shows a minimal workflow for using GitHub from Positron.</p>
 </section>
 <!-- end unit-overview div -->
-<section id="goals" class="level1 unit-goals">
-<h1>Goals</h1>
+<section id="goals" class="level2 unit-goals">
+<h2 class="anchored" data-anchor-id="goals">Goals</h2>
 <p>Know how to use Git/GitHub within Positron.</p>
 </section>
 <!-- end unit-goals div -->
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -255,7 +255,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 <!-- end unit-video div -->
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](github-positron-slides.qmd){target="_blank" rel="noopener"}
 
@@ -264,25 +264,25 @@ View the slide deck for this unit: [Slides](github-positron-slides.qmd){target="
 <!-- end unit-slides div -->
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](github-positron-transcript.md)
 
 :::
 -->
 <!-- end unit-transcript div -->
-<section id="reading" class="level1 unit-reading">
-<h1>Reading</h1>
+<section id="reading" class="level2 unit-reading">
+<h2 class="anchored" data-anchor-id="reading">Reading</h2>
 <p>So far, we used GitHub Desktop to interact with GitHub. An alternative is to use Positron’s built-in Git support. This allows you to perform common Git tasks without leaving the IDE.</p>
 <p>The GitHub Desktop application is generally a bit more user- and beginner-friendly, but Positron’s Git integration is convenient for day-to-day use. It is ok to use a mix of both tools as needed.</p>
-<section id="gitgithub-in-positron" class="level2">
-<h2 class="anchored" data-anchor-id="gitgithub-in-positron">Git/GitHub in Positron</h2>
+<section id="gitgithub-in-positron" class="level3">
+<h3 class="anchored" data-anchor-id="gitgithub-in-positron">Git/GitHub in Positron</h3>
 <p>Positron has built-in Git support. Select <strong>Source Control</strong> in the <strong>Activity Bar</strong> on the left. Its icon looks like a branch with a dot at each end. If you have a project open that is also a GitHub repository, you will see information in the <strong>Source Control</strong> view that shows you what files have changed (top part) and the history of your project (bottom part).</p>
 <p>Through this panel, you can do the same push/pull/commit workflow as in GitHub Desktop, but without leaving Positron.</p>
 <p>If you configured GitHub Desktop to use your GitHub credentials, Positron should be able to use them as well. If you have not done that yet, you might need to set up Git/GitHub in Positron first by logging into your account. Positron will usually prompt you to do that when you try to push or pull for the first time.</p>
 </section>
-<section id="positron-and-gitgithub-workflow" class="level2">
-<h2 class="anchored" data-anchor-id="positron-and-gitgithub-workflow">Positron and Git/GitHub workflow</h2>
+<section id="positron-and-gitgithub-workflow" class="level3">
+<h3 class="anchored" data-anchor-id="positron-and-gitgithub-workflow">Positron and Git/GitHub workflow</h3>
 <p>Let’s go through a minimal Git workflow in Positron. Open the GitHub repository you created earlier. You might even have it already open if you followed along in previous units.</p>
 <p>If you recently did a push/pull with GitHub Desktop, the panel showing changes should be empty. You will also see in the bottom panel that the <code>main</code> symbol (your local repo) and the <code>origin/main</code> symbol (the remote repo on GitHub) are in sync and on the same line.</p>
 <p>Now edit <code>README.md</code> or another file you created in that repository. After saving the file, go back to the <strong>Source Control</strong> view in Positron. You should see the changed file listed in the top panel.</p>
@@ -292,30 +292,30 @@ Read the text transcript: [Text transcript](github-positron-transcript.md)
 </section>
 </section>
 <!-- end unit-reading div -->
-<section id="summary" class="level1 unit-summary">
-<h1>Summary</h1>
+<section id="summary" class="level2 unit-summary">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
 <p>Positron provides an alternative to GitHub Desktop for performing Git/GitHub tasks. You can use it together with GitHub Desktop.</p>
 </section>
 <!-- end unit-summary div -->
-<section id="further-resources" class="level1 unit-resources">
-<h1>Further resources</h1>
+<section id="further-resources" class="level2 unit-resources">
+<h2 class="anchored" data-anchor-id="further-resources">Further resources</h2>
 <ul>
 <li><a href="https://positron.posit.co/git.html">The Positron documentation</a> provides a few more details for using Git in Positron.</li>
 <li><a href="https://code.visualstudio.com/docs/sourcecontrol/overview">The VS Code documentation</a> has very detailed instructions and explanations of Git functionality in VS Code that also apply to Positron.</li>
 </ul>
 </section>
 <!-- end unit-resources div -->
-<section id="test-yourself" class="level1 unit-quiz">
-<h1>Test yourself</h1>
+<section id="test-yourself" class="level2 unit-quiz">
+<h2 class="anchored" data-anchor-id="test-yourself">Test yourself</h2>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>Where can you find Git controls in Positron?</p>
-<div id="webex-4c6f964df9538f3164f472cc4b8525de" class="webex-radiogroup" data-answer="b1MaVxUGGFQ7">
-<label><input type="radio" autocomplete="off" name="4c6f964df9538f3164f472cc4b8525de"><span>The bottom status bar only</span></label><label><input type="radio" autocomplete="off" name="4c6f964df9538f3164f472cc4b8525de"><span>The left sidebar with the branch icon</span></label><label><input type="radio" autocomplete="off" name="4c6f964df9538f3164f472cc4b8525de"><span>The top menu under Help</span></label><label><input type="radio" autocomplete="off" name="4c6f964df9538f3164f472cc4b8525de"><span>The terminal output panel</span></label>
+<p>You saved a change to README.md in Positron. Where can you see the changed file alongside the Git controls?</p>
+<div id="webex-fca475ae73695e7ed48e4c3d18c18528" class="webex-radiogroup" data-answer="PVNNBRsFTVVq">
+<label><input type="radio" autocomplete="off" name="fca475ae73695e7ed48e4c3d18c18528"><span>Explorer, where Positron lists the files in your workspace.</span></label><label><input type="radio" autocomplete="off" name="fca475ae73695e7ed48e4c3d18c18528"><span>Source Control, where Positron lists changes and provides Git actions.</span></label><label><input type="radio" autocomplete="off" name="fca475ae73695e7ed48e4c3d18c18528"><span>The GitHub repository page, where uncommitted local edits appear.</span></label><label><input type="radio" autocomplete="off" name="fca475ae73695e7ed48e4c3d18c18528"><span>The R Console, where Positron displays the commit history.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>Positron has a Git panel in the left sidebar, shown with a branch-style icon.</p>
+<p>Open <strong>Source Control</strong> from the <strong>Activity Bar</strong>. That view brings together the files you changed, the commit controls, and the repository history.</p>
 <ul>
 <li>False</li>
 <li>True</li>
@@ -326,13 +326,13 @@ Read the text transcript: [Text transcript](github-positron-transcript.md)
 </div>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>After committing in Positron, what indicates your local branch is ahead of the remote?</p>
-<div id="webex-b1b5239647313f11e010e570bb11e2f0" class="webex-radiogroup" data-answer="OQFOBR4CFQZp">
-<label><input type="radio" autocomplete="off" name="b1b5239647313f11e010e570bb11e2f0"><span>The repository disappears from the Git panel</span></label><label><input type="radio" autocomplete="off" name="b1b5239647313f11e010e570bb11e2f0"><span>The <code>main</code> branch is behind <code>origin/main</code> by one commit</span></label><label><input type="radio" autocomplete="off" name="b1b5239647313f11e010e570bb11e2f0"><span>The <code>main</code> branch is ahead of <code>origin/main</code> by one commit</span></label><label><input type="radio" autocomplete="off" name="b1b5239647313f11e010e570bb11e2f0"><span>The README file is locked for editing</span></label>
+<p>Your branches were in sync. After a commit, Positron shows <code>main</code> one commit ahead of <code>origin/main</code>. What does that tell you?</p>
+<div id="webex-8054b60f1b2c335ffb8be03722ffddc6" class="webex-radiogroup" data-answer="YwAZBE4HHFZs">
+<label><input type="radio" autocomplete="off" name="8054b60f1b2c335ffb8be03722ffddc6"><span>GitHub has one new commit that you still need to pull.</span></label><label><input type="radio" autocomplete="off" name="8054b60f1b2c335ffb8be03722ffddc6"><span>The edit is still waiting to be committed.</span></label><label><input type="radio" autocomplete="off" name="8054b60f1b2c335ffb8be03722ffddc6"><span>The local commit is ready to push to GitHub.</span></label><label><input type="radio" autocomplete="off" name="8054b60f1b2c335ffb8be03722ffddc6"><span>The local and remote branches already contain the new commit.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>A local commit puts your local main branch ahead of <code>origin/main</code> until you push.</p>
+<p>The new commit is in your local history. Because you started with the branches in sync and just committed locally, pushing is the next step to share it.</p>
 <ul>
 <li>False</li>
 <li>False</li>
@@ -343,13 +343,13 @@ Read the text transcript: [Text transcript](github-positron-transcript.md)
 </div>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>Can you use both GitHub Desktop and Positron for Git tasks?</p>
-<div id="webex-91c0e599c893dd2b45e6acd300f9bca1" class="webex-radiogroup" data-answer="YgFPAEkFFQg+">
-<label><input type="radio" autocomplete="off" name="91c0e599c893dd2b45e6acd300f9bca1"><span>Only if you never push changes</span></label><label><input type="radio" autocomplete="off" name="91c0e599c893dd2b45e6acd300f9bca1"><span>No, you must pick exactly one tool forever</span></label><label><input type="radio" autocomplete="off" name="91c0e599c893dd2b45e6acd300f9bca1"><span>Only if the repository is private</span></label><label><input type="radio" autocomplete="off" name="91c0e599c893dd2b45e6acd300f9bca1"><span>Yes, you can mix both tools as needed</span></label>
+<p>You commit an edit in Positron, then open the same local repository in GitHub Desktop. How can you send that edit to GitHub?</p>
+<div id="webex-858a2144fc6d7f3e066fbf7212e363b9" class="webex-radiogroup" data-answer="YwUUUR4BGAU7">
+<label><input type="radio" autocomplete="off" name="858a2144fc6d7f3e066fbf7212e363b9"><span>Commit the edit again in GitHub Desktop, then push.</span></label><label><input type="radio" autocomplete="off" name="858a2144fc6d7f3e066fbf7212e363b9"><span>Clone the repository again in GitHub Desktop before pushing.</span></label><label><input type="radio" autocomplete="off" name="858a2144fc6d7f3e066fbf7212e363b9"><span>Copy the edited file into a second local repository and push from there.</span></label><label><input type="radio" autocomplete="off" name="858a2144fc6d7f3e066fbf7212e363b9"><span>Push the existing commit from GitHub Desktop.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>It is fine to use a mix of GitHub Desktop and Positron for the same repository.</p>
+<p>Both apps work with the same local Git repository when you open the same folder. GitHub Desktop can push the commit that Positron already made.</p>
 <ul>
 <li>False</li>
 <li>False</li>
@@ -360,9 +360,9 @@ Read the text transcript: [Text transcript](github-positron-transcript.md)
 </div>
 </section>
 <!-- end unit-quiz div -->
-<section id="practice" class="level1 unit-exercise">
-<h1>Practice</h1>
-<p>Open a GitHub repository in Positron. As needed, find one online and clone it to your computer (with or without forking it). Change a few files in the repo, then commit and push the changes to GitHub using Positron’s <strong>Source Control</strong> view.</p>
+<section id="practice" class="level2 unit-exercise">
+<h2 class="anchored" data-anchor-id="practice">Practice</h2>
+<p>Create another GitHub repository, clone it (if you created it online) and open it in Positron. Edit some files and see how the GitHub integration in Positron works. Commit and push from within Positron. Then make a few more edits and now commit and push through GitHub Desktop. The two approaches are basically the same.</p>
 </section>
 <!-- end unit-exercise div -->
 

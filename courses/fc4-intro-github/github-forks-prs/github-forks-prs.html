@@ -47,9 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-ad6b7f926867330c24d70cc4c20dcef2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-9b57c517a89e5499694f96d9ba74b1f5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-1f0a527ae1b9da51614be4650943c890.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-9b57c517a89e5499694f96d9ba74b1f5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -199,7 +199,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
   <li><a href="#goals" id="toc-goals" class="nav-link" data-scroll-target="#goals">Goals</a></li>
   <li><a href="#reading" id="toc-reading" class="nav-link" data-scroll-target="#reading">Reading</a>
-  <ul class="collapse">
+  <ul>
   <li><a href="#collaborators" id="toc-collaborators" class="nav-link" data-scroll-target="#collaborators">Collaborators</a></li>
   <li><a href="#branches" id="toc-branches" class="nav-link" data-scroll-target="#branches">Branches</a></li>
   <li><a href="#forks" id="toc-forks" class="nav-link" data-scroll-target="#forks">Forks</a></li>
@@ -236,13 +236,13 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="overview" class="level1 unit-overview">
-<h1>Overview</h1>
+<section id="overview" class="level2 unit-overview">
+<h2 class="anchored" data-anchor-id="overview">Overview</h2>
 <p>The workflow we covered so far generally suffices for basic solo work. But if you want to collaborate with others, or want to do more complex projects, GitHub offers additional features. Three important ones are branches, forks, and pull requests.</p>
 </section>
 <!-- end unit-overview div -->
-<section id="goals" class="level1 unit-goals">
-<h1>Goals</h1>
+<section id="goals" class="level2 unit-goals">
+<h2 class="anchored" data-anchor-id="goals">Goals</h2>
 <ul>
 <li>Know ways to collaborate with others on GitHub.</li>
 <li>Know what branches are and when to use them.</li>
@@ -253,7 +253,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- end unit-goals div -->
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -264,7 +264,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 <!-- end unit-video div -->
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](github-forks-prs-slides.qmd){target="_blank" rel="noopener"}
 
@@ -273,39 +273,39 @@ View the slide deck for this unit: [Slides](github-forks-prs-slides.qmd){target=
 <!-- end unit-slides div -->
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](github-forks-prs-transcript.md)
 
 :::
 -->
 <!-- end unit-transcript div -->
-<section id="reading" class="level1 unit-reading">
-<h1>Reading</h1>
-<section id="collaborators" class="level2">
-<h2 class="anchored" data-anchor-id="collaborators">Collaborators</h2>
+<section id="reading" class="level2 unit-reading">
+<h2 class="anchored" data-anchor-id="reading">Reading</h2>
+<section id="collaborators" class="level3">
+<h3 class="anchored" data-anchor-id="collaborators">Collaborators</h3>
 <p>GitHub is great for collaboration. There are two main ways to collaborate on GitHub: as <em>collaborators</em> on the same repository, or via <em>forks</em> and <em>pull requests</em>.</p>
-<p>To add collaborators to your repository, go to the repository on GitHub, click on <strong>Settings → Manage access → Invite collaborators</strong>. You can then search for GitHub usernames or email addresses to invite people. Once they accept the invitation, they can push changes directly to your repository. This is the simplest way to collaborate if you trust the people you are working with.</p>
+<p>To add collaborators to your repository, go to the repository on GitHub, click on <strong>Settings → Collaborators</strong>. You can then search for GitHub usernames or email addresses to invite people. Once they accept the invitation, they can push changes directly to your repository. This is the simplest way to collaborate if you trust the people you are working with.</p>
 <p>A potential problem with this approach is that multiple people might work on the same files at the same time, leading to <em>merge conflicts</em> when changes are pushed. To avoid this, collaborators often create separate <em>branches</em> for their work.</p>
 </section>
-<section id="branches" class="level2">
-<h2 class="anchored" data-anchor-id="branches">Branches</h2>
+<section id="branches" class="level3">
+<h3 class="anchored" data-anchor-id="branches">Branches</h3>
 <p>Each repository can have multiple branches (think of it as alternative versions of all files, allowing different people to work on different aspects of a project with minimal interference).</p>
 <p>Often, using just a single branch is all you need. The name of the main branch can be anything, but these days the default is <code>main</code>. Until not too long ago, the main branch was referred to as <code>master</code>, you might still see that term occasionally.</p>
 <p>As you work on your repository, make commits and push/pull, you are creating a line along the <code>main</code> branch. You can create additional branches to isolate your work. For instance if you want to try out a new feature, you can create a new branch for that feature. This way, your work on the new feature does not affect the <code>main</code> branch until you are sure your new feature works. At this point, you can merge your branch back into the <code>main</code> one.</p>
 <p>Branches are useful for projects with collaborators. Different individuals can work on different parts, and once things work, they can contribute their changes back to the main branch.</p>
 </section>
-<section id="forks" class="level2">
-<h2 class="anchored" data-anchor-id="forks">Forks</h2>
+<section id="forks" class="level3">
+<h3 class="anchored" data-anchor-id="forks">Forks</h3>
 <p>To be able to use branches, you need to be an owner or member of a repository. In contrast, you can fork any public repository. A fork is a personal copy of someone else’s repository. While you can only contribute directly to a repository to which you have been added as a collaborator, you can fork any public repository and make changes to your copy of the repository (your fork) without needing permission from the original owner and without affecting the original repository. Forks are commonly used when you want to contribute to a project that you do not have write access to.</p>
 </section>
-<section id="making-a-fork" class="level2">
-<h2 class="anchored" data-anchor-id="making-a-fork">Making a fork</h2>
+<section id="making-a-fork" class="level3">
+<h3 class="anchored" data-anchor-id="making-a-fork">Making a fork</h3>
 <p>Go to the GitHub page of the repository you want to fork, and click on the <strong>Fork</strong> button at the top right. This creates a copy of the repository under your GitHub account. This is now your repository <em>forever</em>. You can clone it to your computer, make changes, and push them to your fork without affecting the original repository.</p>
 <p>If you plan on working on the fork and later contributing to the original repository with a pull request (see below), you want to make sure you occasionally check to make sure your fork is up to date with the original repository.</p>
 </section>
-<section id="open-a-pull-request-pr" class="level2">
-<h2 class="anchored" data-anchor-id="open-a-pull-request-pr">Open a pull request (PR)</h2>
+<section id="open-a-pull-request-pr" class="level3">
+<h3 class="anchored" data-anchor-id="open-a-pull-request-pr">Open a pull request (PR)</h3>
 <p>Assume that you forked a repository because you wanted to contribute some improvements. You cloned your fork to your computer, made some changes, committed them, and pushed to your fork on GitHub.</p>
 <p>Next, you ask the owner of the original repository to incorporate the updates you made in the fork into their main repository. This last part is called issuing a <strong>pull request</strong>. You are requesting that the other person <em>pull</em> your changes into their repository, hence the at times confusing (at least for us) terminology. Maybe thinking of it as <em>merge</em> requests or <em>sync</em> requests is better, i.e.&nbsp;you are requesting that they merge or sync your changes into their repository. You’ll find the terminology <em>merge request</em> is used at times. If the person who controls the main repository likes your changes, they will <em>merge</em> your fork into the main branch. And just like that, you have contributed to some project becoming better!</p>
 <p>To open a pull request, go to your fork of the repo on GitHub. At the top, you should see something like <code>This branch is N commits ahead of NNN:main.</code> and next to it a <strong>Contribute</strong> button. Click on that button and choose <strong>Open pull request</strong>.</p>
@@ -313,41 +313,41 @@ Read the text transcript: [Text transcript](github-forks-prs-transcript.md)
 <p>Hopefully, you’ll see a green check-mark that says <em>able to merge</em>. If the owner of the original repository made changes to the same files you did, it could have created a merge conflict. Hopefully, this won’t be the case. If it is, you might want to put the file that has been edited by both into a safe location outside of your repository, then pull the latest version of the original repository into your local copy, re-apply your changes, commit and push again.</p>
 <p>In either case (merge conflict or not), you can click the green button and <strong>Create a pull request</strong>. This should send a notification to the owner of the repository that a pull request was created.</p>
 </section>
-<section id="merge-a-pull-request" class="level2">
-<h2 class="anchored" data-anchor-id="merge-a-pull-request">Merge a pull request</h2>
+<section id="merge-a-pull-request" class="level3">
+<h3 class="anchored" data-anchor-id="merge-a-pull-request">Merge a pull request</h3>
 <p>Once you receive the pull request notification, go to the GitHub site for your repository. Click on <em>Pull requests</em>, then click on the request. Take a look. On the first page, it shows you their message and if there are conflicts with your version of the repository. Hopefully, you didn’t change things around while they did, so there shouldn’t be any conflicts. Click on the <em>Files changed</em> button, which will show you an overview of the code they changed. Removals are red, and additions are green.</p>
 <p>On the main pull request site, you can do various things. If you don’t like the suggested edits, you can write a comment and close the pull request without merging their changes into your repository. If you like most of what they did, but there is something they need to adjust, write a comment and let them know. Close the pull request and ask them to send a new one. If you are ok with their changes (hopefully, this is the case here), you can merge the pull request and close it. Their updates are now part of your repository.</p>
 <p>Once you finished the merging of their updates into your repository online, make sure to pull the latest version to your local computer. Make sure everything looks fine and everything runs.</p>
 </section>
 </section>
 <!-- end unit-reading div -->
-<section id="summary" class="level1 unit-summary">
-<h1>Summary</h1>
+<section id="summary" class="level2 unit-summary">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
 <p>We discussed branches, forks, and pull requests. As you continue your GitHub journey, you will likely start using all of them occasionally.</p>
 </section>
 <!-- end unit-summary div -->
-<section id="further-resources" class="level1 unit-resources">
-<h1>Further resources</h1>
+<section id="further-resources" class="level2 unit-resources">
+<h2 class="anchored" data-anchor-id="further-resources">Further resources</h2>
 <ul>
 <li><a href="https://docs.github.com/en/repositories">The Repositories section of the GitHub Docs</a> provides more information on branches.</li>
 <li><a href="https://docs.github.com/en/pull-requests">The Pull Request section of the GitHub Docs</a> provides more information on forks and pull requests.</li>
 </ul>
 </section>
 <!-- end unit-resources div -->
-<section id="test-yourself" class="level1 unit-quiz">
-<h1>Test yourself</h1>
+<section id="test-yourself" class="level2 unit-quiz">
+<h2 class="anchored" data-anchor-id="test-yourself">Test yourself</h2>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>Which statement about forks is correct?</p>
-<div id="webex-0ecdc7837fc5d2588561a551cb5e03ce" class="webex-radiogroup" data-answer="a1VPVU8HFANq">
-<label><input type="radio" autocomplete="off" name="0ecdc7837fc5d2588561a551cb5e03ce"><span>A fork deletes the original repository</span></label><label><input type="radio" autocomplete="off" name="0ecdc7837fc5d2588561a551cb5e03ce"><span>A fork is your personal copy of a public repository</span></label><label><input type="radio" autocomplete="off" name="0ecdc7837fc5d2588561a551cb5e03ce"><span>A fork can only be created by repository owners</span></label><label><input type="radio" autocomplete="off" name="0ecdc7837fc5d2588561a551cb5e03ce"><span>A fork prevents you from making any changes</span></label>
+<p>You want to propose a documentation edit to a public project where you cannot push. Where can you make and push your own version of the change?</p>
+<div id="webex-55b5902e7b8810e10cee40bcf76754e6" class="webex-radiogroup" data-answer="bgROBRUAHlVq">
+<label><input type="radio" autocomplete="off" name="55b5902e7b8810e10cee40bcf76754e6"><span>In a fork under your own GitHub account.</span></label><label><input type="radio" autocomplete="off" name="55b5902e7b8810e10cee40bcf76754e6"><span>In a clone that still pushes directly to the original repository.</span></label><label><input type="radio" autocomplete="off" name="55b5902e7b8810e10cee40bcf76754e6"><span>In a new branch on the original repository created by pushing from your clone.</span></label><label><input type="radio" autocomplete="off" name="55b5902e7b8810e10cee40bcf76754e6"><span>In the original repository after you open a pull request.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>Forks let you create your own copy of a public repository and make changes without permission.</p>
+<p>A fork gives you a GitHub copy you can push to. Your changes stay in that copy until they are proposed and accepted in the original repository.</p>
 <ul>
-<li>False</li>
 <li>True</li>
+<li>False</li>
 <li>False</li>
 <li>False</li>
 </ul>
@@ -355,33 +355,33 @@ Read the text transcript: [Text transcript](github-forks-prs-transcript.md)
 </div>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>Why are branches useful?</p>
-<div id="webex-a9379c47af824401ae18dd601d11b37f" class="webex-radiogroup" data-answer="OgkfBxVTGAY8">
-<label><input type="radio" autocomplete="off" name="a9379c47af824401ae18dd601d11b37f"><span>They permanently delete old commits</span></label><label><input type="radio" autocomplete="off" name="a9379c47af824401ae18dd601d11b37f"><span>They make repositories private</span></label><label><input type="radio" autocomplete="off" name="a9379c47af824401ae18dd601d11b37f"><span>They force everyone to work on the same files</span></label><label><input type="radio" autocomplete="off" name="a9379c47af824401ae18dd601d11b37f"><span>They let you isolate work before merging into <code>main</code></span></label>
+<p>You can push to a shared repository and want to try an experimental change while collaborators keep using <code>main</code>. Where should your experimental commits go?</p>
+<div id="webex-a2e5487a1e113ae0626a46d4cdea3fcc" class="webex-radiogroup" data-answer="OgJJBRgJG1Fs">
+<label><input type="radio" autocomplete="off" name="a2e5487a1e113ae0626a46d4cdea3fcc"><span>On <code>main</code> with a commit message that says the change is experimental.</span></label><label><input type="radio" autocomplete="off" name="a2e5487a1e113ae0626a46d4cdea3fcc"><span>On <code>main</code>, with a separate branch created after the experiment is finished.</span></label><label><input type="radio" autocomplete="off" name="a2e5487a1e113ae0626a46d4cdea3fcc"><span>On a separate branch that you can merge after the experiment is ready.</span></label><label><input type="radio" autocomplete="off" name="a2e5487a1e113ae0626a46d4cdea3fcc"><span>In a second clone, still committing and pushing to the shared <code>main</code> branch.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>Branches allow separate work without affecting the main branch until you merge.</p>
+<p>A separate branch keeps the experiment out of <code>main</code> while you work. When it is ready, you can propose bringing those changes into <code>main</code>.</p>
 <ul>
 <li>False</li>
 <li>False</li>
-<li>False</li>
 <li>True</li>
+<li>False</li>
 </ul>
 </div>
 </div>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>What is a pull request (PR)?</p>
-<div id="webex-4033e54d1434d7904eb6162f153ef587" class="webex-radiogroup" data-answer="bwEfA0kFGFRs">
-<label><input type="radio" autocomplete="off" name="4033e54d1434d7904eb6162f153ef587"><span>A request to merge your changes into another repository or branch</span></label><label><input type="radio" autocomplete="off" name="4033e54d1434d7904eb6162f153ef587"><span>A way to delete a branch remotely</span></label><label><input type="radio" autocomplete="off" name="4033e54d1434d7904eb6162f153ef587"><span>A method for downloading a repository without cloning</span></label><label><input type="radio" autocomplete="off" name="4033e54d1434d7904eb6162f153ef587"><span>A tool for changing GitHub account settings</span></label>
+<p>You pushed a README improvement to your fork. What lets the original project’s maintainers see and decide whether to incorporate the change?</p>
+<div id="webex-876b7d9c3cb2117f10043044c90d884a" class="webex-radiogroup" data-answer="YwcaUxtUFVNu">
+<label><input type="radio" autocomplete="off" name="876b7d9c3cb2117f10043044c90d884a"><span>Clone the original repository again.</span></label><label><input type="radio" autocomplete="off" name="876b7d9c3cb2117f10043044c90d884a"><span>Open a pull request from your fork to the original repository.</span></label><label><input type="radio" autocomplete="off" name="876b7d9c3cb2117f10043044c90d884a"><span>Merge the change into the default branch of your own fork and stop there.</span></label><label><input type="radio" autocomplete="off" name="876b7d9c3cb2117f10043044c90d884a"><span>Pull the latest commits from the original repository into your fork.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>A pull request asks the repository owner to merge your changes.</p>
+<p>A pull request shows your proposed changes to the original project. Maintainers can inspect the files, discuss the changes, and decide whether to merge them.</p>
 <ul>
-<li>True</li>
 <li>False</li>
+<li>True</li>
 <li>False</li>
 <li>False</li>
 </ul>
@@ -389,8 +389,8 @@ Read the text transcript: [Text transcript](github-forks-prs-transcript.md)
 </div>
 </section>
 <!-- end unit-quiz div -->
-<section id="practice" class="level1 unit-exercise">
-<h1>Practice</h1>
+<section id="practice" class="level2 unit-exercise">
+<h2 class="anchored" data-anchor-id="practice">Practice</h2>
 <p>Fork the <a href="https://github.com/andreashandel/mds-tools">repository of the website you are currently on</a>. Clone it and make a change, for instance fix a typo or make any other improvement you can think of. Push the change and initiate a pull request.</p>
 </section>
 <!-- end unit-exercise div -->

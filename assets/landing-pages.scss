@@ -27,12 +27,12 @@
 }
 
 /* Header styling (first heading) */
-.course-overview > h1,
-.course-goals > h1,
-.course-stats > h1,
-.course-prerequisites > h1,
-.course-content > h1,
-.course-getstarted > h1 {
+.course-overview > :is(h1, h2),
+.course-goals > :is(h1, h2),
+.course-stats > :is(h1, h2),
+.course-prerequisites > :is(h1, h2),
+.course-content > :is(h1, h2),
+.course-getstarted > :is(h1, h2) {
   display: flex;
   align-items: center;
   gap: 0.6em;
@@ -44,12 +44,12 @@
 }
 
 /* Icon before header text */
-.course-overview > h1::before,
-.course-goals > h1::before,
-.course-stats > h1::before,
-.course-prerequisites > h1::before,
-.course-content > h1::before,
-.course-getstarted > h1::before {
+.course-overview > :is(h1, h2)::before,
+.course-goals > :is(h1, h2)::before,
+.course-stats > :is(h1, h2)::before,
+.course-prerequisites > :is(h1, h2)::before,
+.course-content > :is(h1, h2)::before,
+.course-getstarted > :is(h1, h2)::before {
   content: "";
   display: inline-block;
   width: 36px;
@@ -60,12 +60,12 @@
 }
 
 /* Content padding */
-.course-overview > :not(h1),
-.course-goals > :not(h1),
-.course-stats > :not(h1),
-.course-prerequisites > :not(h1),
-.course-content > :not(h1),
-.course-getstarted > :not(h1) {
+.course-overview > :not(h1, h2),
+.course-goals > :not(h1, h2),
+.course-stats > :not(h1, h2),
+.course-prerequisites > :not(h1, h2),
+.course-content > :not(h1, h2),
+.course-getstarted > :not(h1, h2) {
   padding: 1em;
 
   &:is(ul, ol) {
@@ -80,7 +80,7 @@
   --content-bg: #e9f2ff;
   --left-border-color: #00509e;
 }
-.course-overview > h1::before {
+.course-overview > :is(h1, h2)::before {
   background-image: url("assets/images/course-overview.png");
 }
 
@@ -89,7 +89,7 @@
   --content-bg: #eaffea;
   --left-border-color: #1b8e0d;
 }
-.course-goals > h1::before {
+.course-goals > :is(h1, h2)::before {
   background-image: url("assets/images/course-goals.png");
 }
 
@@ -98,7 +98,7 @@
   --content-bg: #fff7e6;
   --left-border-color: #b8860b;
 }
-.course-stats > h1::before {
+.course-stats > :is(h1, h2)::before {
   background-image: url("assets/images/course-stats.png");
 }
 
@@ -107,7 +107,7 @@
   --content-bg: #fff7e6;
   --left-border-color:rgb(11, 184, 144);
 }
-.course-prerequisites > h1::before {
+.course-prerequisites > :is(h1, h2)::before {
   background-image: url("assets/images/course-prerequisites.png");
 }
 
@@ -117,7 +117,7 @@
   --content-bg: #fff0f8;
   --left-border-color: #cc3366;
 }
-.course-content > h1::before {
+.course-content > :is(h1, h2)::before {
   background-image: url("assets/images/course-content.png");
 }
 
@@ -126,7 +126,7 @@
   --content-bg: #f0fbff;
   --left-border-color: #0099cc;
 }
-.course-getstarted > h1::before {
+.course-getstarted > :is(h1, h2)::before {
   background-image: url("assets/images/course-getstarted.png");
 }
 

@@ -47,9 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-ad6b7f926867330c24d70cc4c20dcef2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-9b57c517a89e5499694f96d9ba74b1f5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-1f0a527ae1b9da51614be4650943c890.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-9b57c517a89e5499694f96d9ba74b1f5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -205,7 +205,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
   <li><a href="#goals" id="toc-goals" class="nav-link" data-scroll-target="#goals">Goals</a></li>
   <li><a href="#reading" id="toc-reading" class="nav-link" data-scroll-target="#reading">Reading</a>
-  <ul class="collapse">
+  <ul>
   <li><a href="#general-coding-tips" id="toc-general-coding-tips" class="nav-link" data-scroll-target="#general-coding-tips">General coding tips</a></li>
   <li><a href="#r-packages" id="toc-r-packages" class="nav-link" data-scroll-target="#r-packages">R packages</a></li>
   <li><a href="#r-coding" id="toc-r-coding" class="nav-link" data-scroll-target="#r-coding">R coding</a></li>
@@ -239,13 +239,13 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="overview" class="level1 unit-overview">
-<h1>Overview</h1>
+<section id="overview" class="level2 unit-overview">
+<h2 class="anchored" data-anchor-id="overview">Overview</h2>
 <p>This unit offers tips for writing readable R code and troubleshooting package installations.</p>
 </section>
 <!-- end unit-overview div -->
-<section id="goals" class="level1 unit-goals">
-<h1>Goals</h1>
+<section id="goals" class="level2 unit-goals">
+<h2 class="anchored" data-anchor-id="goals">Goals</h2>
 <ul>
 <li>Recognize common coding practices that improve readability.</li>
 <li>Be aware of some pitfalls related to R packages.</li>
@@ -255,7 +255,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- end unit-goals div -->
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -266,7 +266,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 <!-- end unit-video div -->
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](r-coding-tips-slides.qmd){target="_blank" rel="noopener"}
 
@@ -275,18 +275,18 @@ View the slide deck for this unit: [Slides](r-coding-tips-slides.qmd){target="_b
 <!-- end unit-slides div -->
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](r-coding-tips-transcript.md)
 
 :::
 -->
 <!-- end unit-transcript div -->
-<section id="reading" class="level1 unit-reading">
-<h1>Reading</h1>
+<section id="reading" class="level2 unit-reading">
+<h2 class="anchored" data-anchor-id="reading">Reading</h2>
 <p>This is a collection of guides and tips related to getting started and using R.</p>
-<section id="general-coding-tips" class="level2">
-<h2 class="anchored" data-anchor-id="general-coding-tips">General coding tips</h2>
+<section id="general-coding-tips" class="level3">
+<h3 class="anchored" data-anchor-id="general-coding-tips">General coding tips</h3>
 <p>Here are a few brief suggestions for good coding practices in R (and any other language).</p>
 <p><strong>Write modular code.</strong> The idea is that you break things into logical components, and structure your code that way. Code chunks in Quarto or R Markdown are one way to group related steps. Each chunk should do some actions that make sense to be grouped together. For instance one or a few data cleaning steps can be in a code chunk. Then for the next set of actions (e.g.&nbsp;making a plot), you start a new chunk. You should also add comments explaining not only each line of code, but also what those modules do. Structuring your code into sections/modules that do specific things makes it easier to follow what is going on.</p>
 <p><strong>Write DRY code.</strong> DRY stands for <a href="https://en.wikipedia.org/wiki/Don%27t_repeat_yourself">Don’t Repeat Yourself</a>. The idea is that if you have code that does the same thing more than once (or maybe more than a few times), you should rewrite your code in such a way that you write a single bit (module) of code that you call repeatedly. The most natural way this is done is with writing a function.</p>
@@ -294,41 +294,62 @@ Read the text transcript: [Text transcript](r-coding-tips-transcript.md)
 <p><strong>Use a consistent style.</strong> There are often many ways to implement a certain operation with code. There are also many ways how you style your code (e.g., give variables names, use indentation). It’s important to write code that looks consistent and is written in a way that’s easy to read and comprehend by others and your future self. This gets trickier with the use of AI tools that might generate code for you. You should always review and potentially re-style any code generated by AI tools to make sure it fits with your overall coding style.</p>
 <p><strong>Allow your code to fail.</strong> When you write code for scientific projects, you want to make sure it does the right thing. Code that fails if ‘something goes wrong’ is annoying but ok. Code that keeps running and does the wrong thing is bad. For instance, if you want to compute the mean of some numbers and one of them is say a letter, it’s probably a good thing if the code fails, so you can look at the bad data and decide what to do about it. What isn’t good is code that silently removes the letter and computes the mean on the rest of the numbers. Unfortunately, AI, which is trained on lots of code that was written for production purposes (e.g.&nbsp;people typing in a letter by accident), often writes code that tries to work even if something is wrong. Be sure to review AI-generated code and tell your AI (and yourself) that it’s usually better for your code to fail than to silently do the wrong thing.</p>
 </section>
-<section id="r-packages" class="level2">
-<h2 class="anchored" data-anchor-id="r-packages">R packages</h2>
-<ul>
-<li><p>Sometimes when you install or update a package, you might get the message <strong><code>Do you want to install from sources the packages which need compilation?</code></strong> What that means is that there is an R package available that has just been updated and exists as <em>source</em> but not yet turned into what’s called a <em>binary</em> format that’s pre-compiled for whatever operating system you use. There is almost never a reason to get the very latest <em>source</em> version. And if you want to install from source, you might need <a href="https://cran.r-project.org/bin/windows/Rtools/">Rtools</a> to do so. <strong>Therefore, I suggest that when you get this question/message, you check <code>No</code>.</strong></p></li>
-<li><p>Sometimes when installing or updating a package, you might get a <strong><code>package is loaded/in use</code></strong> message. You are usually offered to restart R. Agree to that. It might fix things, but not always. The best way to install new packages if you run into those problems is to completely close Positron/R, then restart. Next, immediately install the needed packages with <code>install.packages('PACKAGENAME')</code> in the console, without doing anything else. That should minimize any potential conflicts.</p></li>
-<li><p>Sometimes when you try to install a package you get the message <strong><code>package ‘PACKAGENAME’ is not available for this version of R.</code></strong> This is a bit confusing, it sounds like you need to upgrade your R version. What really happens most of the time is that you mistyped the package name, and that package just doesn’t exist (for any version of R). So first make sure you are spelling the package name correctly, including all capitalization being correct. That almost always fixes things. It is rare to find an R package you want that is incompatible with your version of R, unless your R installation is several years out of date.</p></li>
-</ul>
+<section id="r-packages" class="level3">
+<h3 class="anchored" data-anchor-id="r-packages">R packages</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>R message</th>
+<th>Likely cause</th>
+<th>First check</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Install from source packages that need compilation?</strong></td>
+<td>R is offering to build the package from source.</td>
+<td>If R offers a suitable binary, choose <strong>No</strong> to use it. Compiling on Windows requires <a href="https://cran.r-project.org/bin/windows/Rtools/">Rtools</a> for your R version.</td>
+</tr>
+<tr class="even">
+<td><code>package is loaded/in use</code></td>
+<td>The current R session is using the package.</td>
+<td>Restart the R session, then retry the installation before loading the package.</td>
+</tr>
+<tr class="odd">
+<td><code>package ‘PACKAGENAME’ is not available for this version of R</code></td>
+<td>R could not find a compatible package in the current repository.</td>
+<td>Check the spelling and capitalization of the package name first.</td>
+</tr>
+</tbody>
+</table>
 </section>
-<section id="r-coding" class="level2">
-<h2 class="anchored" data-anchor-id="r-coding">R coding</h2>
+<section id="r-coding" class="level3">
+<h3 class="anchored" data-anchor-id="r-coding">R coding</h3>
 <p><strong>Vectorize.</strong> In R, most things you do can be vectorized. What that means is that if you have multiple elements in an object, e.g., multiple entries in a vector, or many rows and columns in a data frame, you can use functions that process each entry at once. For instance if you use the <code>filter</code> function from <code>dplyr</code> like this: <code>filter(mydata, age &gt; 50)</code>, the function looks at the age for <strong>each row in the column called age</strong> and keeps those that are larger than 50. If you wanted to do the same in another programming language, like C/C++, you would need to write code that explicitly runs through each row of <code>mydata</code> and looks at <code>age</code> for each row and decides to keep it or not. That would be multiple lines of code. There are other languages that are vectorized like R, so it’s not just R. But it’s an important feature of R and whenever possible, you should try to apply your operations on all elements at the same time instead of writing <code>for</code> loops. (Though sometimes, loops are easier to read and code, so don’t feel like you can’t ever use them again).</p>
 <p><strong>Don’t mix and match too much.</strong> You have already or will likely figure out soon that there are often many ways to do something in R, especially once you start using R packages, such as the <code>tidyverse</code> set of packages. While it is perfectly ok to write some code that uses just the basic R commands, and other code that makes use of packages, you do need to be somewhat careful when you mix and match. As an example, there are the basic R commands <code>cbind</code> and <code>rbind</code> to combine data frames by rows or columns. There are also the commands <code>bind_cols</code> and <code>bind_rows</code> in the <code>dplyr</code> package. They do more or less the same thing, but have slightly different behavior. For example, the functions can return objects of different classes. Combining two matrices with <code>cbind()</code> returns a matrix. Using <code>bind_cols()</code> returns a data frame or tibble. Sometimes, these slight differences do not matter, but other times they might. It is therefore important to pay attention if you switch between different ways of doing things in R, and if possible stick with a given approach (e.g.&nbsp;all/most base R commands or mostly tidyverse).</p>
 </section>
 </section>
 <!-- end unit-reading div -->
-<section id="summary" class="level1 unit-summary">
-<h1>Summary</h1>
+<section id="summary" class="level2 unit-summary">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
 <p>In this unit, we briefly discussed a few general tips and guidelines for writing good R code.</p>
 </section>
 <!-- end unit-summary div -->
-<section id="further-resources" class="level1 unit-resources">
-<h1>Further resources</h1>
+<section id="further-resources" class="level2 unit-resources">
+<h2 class="anchored" data-anchor-id="further-resources">Further resources</h2>
 <ul>
-<li>If you are completely new to functions, you might want to check out the <em>Functions</em> section in <a href="https://rstudio-education.github.io/hopr/">Hands-On Programming with R</a>.</li>
+<li><a href="https://rstudio-education.github.io/hopr/basics.html#functions">Functions in <em>Hands-On Programming with R</em></a> introduces function calls and arguments.</li>
 <li>The tidyverse has a <a href="https://style.tidyverse.org/">style guide</a> which is a good one to use. But you don’t have to follow it, you can have your own style.</li>
 </ul>
 </section>
 <!-- end unit-resources div -->
-<section id="test-yourself" class="level1 unit-quiz">
-<h1>Test yourself</h1>
+<section id="test-yourself" class="level2 unit-quiz">
+<h2 class="anchored" data-anchor-id="test-yourself">Test yourself</h2>
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Which coding practice best helps reduce repeated code when performing the same operation multiple times in R?</p>
-<div id="webex-3bdf032b757c12bb76a84019da165938" class="webex-radiogroup" data-answer="aFNIVhwDHlJq">
-<label><input type="radio" autocomplete="off" name="3bdf032b757c12bb76a84019da165938"><span>Writing a function</span></label><label><input type="radio" autocomplete="off" name="3bdf032b757c12bb76a84019da165938"><span>Adding more comments</span></label><label><input type="radio" autocomplete="off" name="3bdf032b757c12bb76a84019da165938"><span>Using longer variable names</span></label><label><input type="radio" autocomplete="off" name="3bdf032b757c12bb76a84019da165938"><span>Splitting code into more files</span></label>
+<div id="webex-452681388fbcbb7f6204e28ec59bee05" class="webex-radiogroup" data-answer="bwQeBhQBHwhl">
+<label><input type="radio" autocomplete="off" name="452681388fbcbb7f6204e28ec59bee05"><span>Writing a function</span></label><label><input type="radio" autocomplete="off" name="452681388fbcbb7f6204e28ec59bee05"><span>Adding more comments</span></label><label><input type="radio" autocomplete="off" name="452681388fbcbb7f6204e28ec59bee05"><span>Using longer variable names</span></label><label><input type="radio" autocomplete="off" name="452681388fbcbb7f6204e28ec59bee05"><span>Splitting code into more files</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -344,8 +365,8 @@ Read the text transcript: [Text transcript](r-coding-tips-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>You see the message “package ‘PACKAGENAME’ is not available for this version of R” when installing a package. What should you check first?</p>
-<div id="webex-e748d33cf2b32038351cc979851ef98b" class="webex-radiogroup" data-answer="PgcYCEgDH1I7">
-<label><input type="radio" autocomplete="off" name="e748d33cf2b32038351cc979851ef98b"><span>Whether you need to install Rtools</span></label><label><input type="radio" autocomplete="off" name="e748d33cf2b32038351cc979851ef98b"><span>Whether your operating system is unsupported</span></label><label><input type="radio" autocomplete="off" name="e748d33cf2b32038351cc979851ef98b"><span>Whether you must install from source</span></label><label><input type="radio" autocomplete="off" name="e748d33cf2b32038351cc979851ef98b"><span>Whether the package name is spelled correctly</span></label>
+<div id="webex-e64965db54c043ef8342a39810e5ea7e" class="webex-radiogroup" data-answer="PgYYCRoFSFNo">
+<label><input type="radio" autocomplete="off" name="e64965db54c043ef8342a39810e5ea7e"><span>Whether you need to install Rtools</span></label><label><input type="radio" autocomplete="off" name="e64965db54c043ef8342a39810e5ea7e"><span>Whether your operating system is unsupported</span></label><label><input type="radio" autocomplete="off" name="e64965db54c043ef8342a39810e5ea7e"><span>Whether you must install from source</span></label><label><input type="radio" autocomplete="off" name="e64965db54c043ef8342a39810e5ea7e"><span>Whether the package name is spelled correctly</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -361,8 +382,8 @@ Read the text transcript: [Text transcript](r-coding-tips-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Why is vectorized code generally preferred over writing explicit for-loops in R?</p>
-<div id="webex-59e84baab6af904165e87944f0f0e839" class="webex-radiogroup" data-answer="bglJCBhTTVE/">
-<label><input type="radio" autocomplete="off" name="59e84baab6af904165e87944f0f0e839"><span>It requires less memory in all cases</span></label><label><input type="radio" autocomplete="off" name="59e84baab6af904165e87944f0f0e839"><span>It prevents errors automatically</span></label><label><input type="radio" autocomplete="off" name="59e84baab6af904165e87944f0f0e839"><span>It operates on all elements at once and is often more concise</span></label><label><input type="radio" autocomplete="off" name="59e84baab6af904165e87944f0f0e839"><span>It only works with tidyverse packages</span></label>
+<div id="webex-a949c747f6e9725c87fbb1eb4787973e" class="webex-radiogroup" data-answer="OgkYCU8GGAc7">
+<label><input type="radio" autocomplete="off" name="a949c747f6e9725c87fbb1eb4787973e"><span>It requires less memory in all cases</span></label><label><input type="radio" autocomplete="off" name="a949c747f6e9725c87fbb1eb4787973e"><span>It prevents errors automatically</span></label><label><input type="radio" autocomplete="off" name="a949c747f6e9725c87fbb1eb4787973e"><span>It operates on all elements at once and is often more concise</span></label><label><input type="radio" autocomplete="off" name="a949c747f6e9725c87fbb1eb4787973e"><span>It only works with tidyverse packages</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -377,8 +398,8 @@ Read the text transcript: [Text transcript](r-coding-tips-transcript.md)
 </div>
 </section>
 <!-- end unit-quiz div -->
-<section id="practice" class="level1 unit-exercise">
-<h1>Practice</h1>
+<section id="practice" class="level2 unit-exercise">
+<h2 class="anchored" data-anchor-id="practice">Practice</h2>
 <ul>
 <li>Find some code, either online or your own or something AI produced, and see if you can identify ways to make it more modular, DRY, or otherwise improved.</li>
 <li>Find some code, and ask AI to rewrite it in multiple ways. For instance with as many functions as possible, or in a certain style (e.g.&nbsp;tidyverse versus base R), etc.</li>

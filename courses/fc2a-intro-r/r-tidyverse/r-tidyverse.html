@@ -82,9 +82,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-ad6b7f926867330c24d70cc4c20dcef2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-9b57c517a89e5499694f96d9ba74b1f5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-1f0a527ae1b9da51614be4650943c890.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-9b57c517a89e5499694f96d9ba74b1f5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -240,7 +240,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
   <li><a href="#goals" id="toc-goals" class="nav-link" data-scroll-target="#goals">Goals</a></li>
   <li><a href="#reading" id="toc-reading" class="nav-link" data-scroll-target="#reading">Reading</a>
-  <ul class="collapse">
+  <ul>
   <li><a href="#tidyverse-r-packages" id="toc-tidyverse-r-packages" class="nav-link" data-scroll-target="#tidyverse-r-packages">tidyverse R packages</a></li>
   <li><a href="#tidyverse-concepts" id="toc-tidyverse-concepts" class="nav-link" data-scroll-target="#tidyverse-concepts">tidyverse concepts</a></li>
   <li><a href="#tidymodels-r-packages" id="toc-tidymodels-r-packages" class="nav-link" data-scroll-target="#tidymodels-r-packages">tidymodels R packages</a></li>
@@ -276,13 +276,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<section id="overview" class="level1 unit-overview">
-<h1>Overview</h1>
+<section id="overview" class="level2 unit-overview">
+<h2 class="anchored" data-anchor-id="overview">Overview</h2>
 <p>This unit briefly discusses collections of R packages that are especially suitable for modeling and data science work.</p>
 </section>
 <!-- end unit-overview div -->
-<section id="goals" class="level1 unit-goals">
-<h1>Goals</h1>
+<section id="goals" class="level2 unit-goals">
+<h2 class="anchored" data-anchor-id="goals">Goals</h2>
 <ul>
 <li>Be familiar with the <code>tidyverse</code> set of R packages.</li>
 <li>Be familiar with the <code>tidymodels</code> set of R packages.</li>
@@ -292,7 +292,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <!-- end unit-goals div -->
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -303,7 +303,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 <!-- end unit-video div -->
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](r-tidyverse-slides.qmd){target="_blank" rel="noopener"}
 
@@ -312,23 +312,23 @@ View the slide deck for this unit: [Slides](r-tidyverse-slides.qmd){target="_bla
 <!-- end unit-slides div -->
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 
 :::
 -->
 <!-- end unit-transcript div -->
-<section id="reading" class="level1 unit-reading">
-<h1>Reading</h1>
+<section id="reading" class="level2 unit-reading">
+<h2 class="anchored" data-anchor-id="reading">Reading</h2>
 <p>In the prior unit, we discussed R packages, what they are and how to install them. This unit focuses on a few collections of R packages that are widely used for modeling and data science work.</p>
-<section id="tidyverse-r-packages" class="level2">
-<h2 class="anchored" data-anchor-id="tidyverse-r-packages">tidyverse R packages</h2>
+<section id="tidyverse-r-packages" class="level3">
+<h3 class="anchored" data-anchor-id="tidyverse-r-packages">tidyverse R packages</h3>
 <p>Maybe the most widely used collection of R packages is the <a href="https://tidyverse.org/"><code>tidyverse</code></a>. The tidyverse is a collection of R packages that share common design philosophies and are designed to work together seamlessly. If you want to learn more about the principles of those packages, you can read this <a href="https://tidyverse.tidyverse.org/articles/manifesto.html">short manifesto</a> written by Hadley Wickham. Some of what he writes might not be fully understandable to you (e.g., functional programming or pipes), but you should get the overall idea. For our purpose, the important aspects to remember are that the tidyverse is a collection of R packages that are all structured similarly (from a user perspective). They work together to help you turn messy data into data that is ready for analysis. In general, packages inside the tidyverse focus on data cleaning, processing, and visualization.</p>
 <p>To install all the core packages of the tidyverse, you can use the command <code>install.packages("tidyverse")</code>. <strong>We don’t recommend doing this.</strong> The reason we dislike it is that you are automatically installing a lot of packages that you might never use. Instead, we recommend installing only the specific tidyverse packages that you need. This also makes it clearer to you which functionality comes from which package. Keeping package use to a minimum also reduces the chance of package conflicts and improves reproducibility.</p>
 </section>
-<section id="tidyverse-concepts" class="level2">
-<h2 class="anchored" data-anchor-id="tidyverse-concepts">tidyverse concepts</h2>
+<section id="tidyverse-concepts" class="level3">
+<h3 class="anchored" data-anchor-id="tidyverse-concepts">tidyverse concepts</h3>
 <p>As you’ll find out shortly, one feature of R code written in the <code>tidyverse</code> style is the heavy use of the <strong>pipe operator</strong>. The original pipe operator, the <code>%&gt;%</code> symbol, was introduced in the <a href="https://magrittr.tidyverse.org/"><code>magrittr</code> package</a>. Since then, base R got its own pipe operator, which is the symbol <code>|&gt;</code>.</p>
 <p>For instance, this is the kind of code that you might see when doing data wrangling (note that this code doesn’t work since it only shows the chain of functions, for it to work there would need to be arguments provided to each function, i.e.&nbsp;there needs to be something inside the <code>()</code>):</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>data <span class="sc">%&gt;%</span> <span class="fu">filter</span>() <span class="sc">%&gt;%</span></span>
@@ -344,13 +344,13 @@ Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 <p>This code is not quite as easy to read, and it creates all these additional variables that you might not want or need. But at least as you are learning the different <code>tidyverse</code> functions, it often helps to be able to inspect what happens at each step, and thus more easily spot when things go wrong. Once you get more comfortable with cleaning steps and coding in general, and make fewer mistakes, you can start chaining things together, and make your chains longer. But if you start out writing code that way, it can be harder to follow along and find bugs.</p>
 <p>There is a nice project called <a href="https://tidydatatutor.com/">Tidy Data Tutor</a> that allows you to visualize the different steps in a data analysis chain of commands. Once you get used to chaining commands together in a long pipeline, or try to inspect someone else’s code, using that tool to look at each step can be quite useful.</p>
 </section>
-<section id="tidymodels-r-packages" class="level2">
-<h2 class="anchored" data-anchor-id="tidymodels-r-packages">tidymodels R packages</h2>
+<section id="tidymodels-r-packages" class="level3">
+<h3 class="anchored" data-anchor-id="tidymodels-r-packages">tidymodels R packages</h3>
 <p>The <a href="https://www.tidymodels.org/"><code>tidymodels</code></a> collection of R packages is very similar in concept and philosophy to the <code>tidyverse</code> set of packages, but it is designed for modeling and machine learning tasks. Similar to the tidyverse, the packages that make up tidymodels share common design philosophies and are intended to work together seamlessly.</p>
 <p>The same recommendation applies here as for the tidyverse: Instead of installing the full tidymodels collection using <code>install.packages("tidymodels")</code>, we recommend installing only the specific tidymodels packages that you need.</p>
 </section>
-<section id="other-useful-r-packages" class="level2">
-<h2 class="anchored" data-anchor-id="other-useful-r-packages">Other useful R packages</h2>
+<section id="other-useful-r-packages" class="level3">
+<h3 class="anchored" data-anchor-id="other-useful-r-packages">Other useful R packages</h3>
 <p>In addition to the tidyverse and tidymodels packages, there are many other R packages that are useful for modeling and data science work. Some of these include:</p>
 <ul>
 <li><a href="https://r-datatable.com/"><code>data.table</code></a>: A package for fast data manipulation and aggregation.</li>
@@ -359,34 +359,34 @@ Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 </ul>
 <p>In general, it is useful to focus on well-documented and widely used packages, as they are more likely to be reliable and have a strong user community for support.</p>
 </section>
-<section id="coding-style-comment" class="level2">
-<h2 class="anchored" data-anchor-id="coding-style-comment">Coding style comment</h2>
+<section id="coding-style-comment" class="level3">
+<h3 class="anchored" data-anchor-id="coding-style-comment">Coding style comment</h3>
 <p>The <code>tidyverse</code> way of writing code is different from base R coding style in many ways. The good news is that you can mix and match both styles. While it’s generally a good idea to keep a consistent coding style within a project, it is not strictly required and if deviations are necessary, for instance because you want to do something for which you need to use a package with a different coding style philosophy, you can easily switch within the same code.</p>
 <p>If you use AI to write code, it is often useful to specify which packages you want it to use, and if you want to use a specific coding style.</p>
 </section>
 </section>
 <!-- end unit-reading div -->
-<section id="summary" class="level1 unit-summary">
-<h1>Summary</h1>
+<section id="summary" class="level2 unit-summary">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
 <p>In this unit, we briefly discussed the <code>tidyverse</code> and <code>tidymodels</code> collections of R packages, as well as other useful R packages for modeling and data science.</p>
 </section>
 <!-- end unit-summary div -->
-<section id="further-resources" class="level1 unit-resources">
-<h1>Further resources</h1>
+<section id="further-resources" class="level2 unit-resources">
+<h2 class="anchored" data-anchor-id="further-resources">Further resources</h2>
 <ul>
-<li>The book <a href="https://r4ds.had.co.nz/">R for Data Science</a> by Hadley Wickham and Garrett Grolemund provides a comprehensive introduction to the tidyverse and its applications in data science.</li>
-<li>The <a href="https://www.tidyverse.org/learn/">learn section of the tidyverse website</a> lists further useful resources.</li>
+<li><a href="https://r4ds.hadley.nz/"><em>R for Data Science</em>, 2nd edition</a> by Hadley Wickham, Mine Çetinkaya-Rundel, and Garrett Grolemund introduces data import, transformation, and visualization with R.</li>
+<li>The <a href="https://tidyverse.org/learn/">learn section of the tidyverse website</a> lists further useful resources.</li>
 <li>The <a href="https://www.tidymodels.org/">tidymodels website</a> provides extensive documentation and tutorials on using the tidymodels packages for modeling tasks.</li>
 </ul>
 </section>
 <!-- end unit-resources div -->
-<section id="test-yourself" class="level1 unit-quiz">
-<h1>Test yourself</h1>
+<section id="test-yourself" class="level2 unit-quiz">
+<h2 class="anchored" data-anchor-id="test-yourself">Test yourself</h2>
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Why might you install only the specific tidyverse packages you need instead of the full bundle?</p>
-<div id="webex-d47d95e13bf38abd8f4de2467f9c37a9" class="webex-radiogroup" data-answer="PwQbVRUFSQFu">
-<label><input type="radio" autocomplete="off" name="d47d95e13bf38abd8f4de2467f9c37a9"><span>Installing the full tidyverse prevents you from using base R</span></label><label><input type="radio" autocomplete="off" name="d47d95e13bf38abd8f4de2467f9c37a9"><span>Smaller installs can be faster and avoid pulling in packages you won’t use</span></label><label><input type="radio" autocomplete="off" name="d47d95e13bf38abd8f4de2467f9c37a9"><span>The full tidyverse does not work on Windows</span></label><label><input type="radio" autocomplete="off" name="d47d95e13bf38abd8f4de2467f9c37a9"><span>Installing individual packages disables the pipe</span></label>
+<div id="webex-a0a374a8dcd853413483e05266edf237" class="webex-radiogroup" data-answer="OgBNAhsETQg5">
+<label><input type="radio" autocomplete="off" name="a0a374a8dcd853413483e05266edf237"><span>Installing the full tidyverse prevents you from using base R</span></label><label><input type="radio" autocomplete="off" name="a0a374a8dcd853413483e05266edf237"><span>Smaller installs can be faster and avoid pulling in packages you won’t use</span></label><label><input type="radio" autocomplete="off" name="a0a374a8dcd853413483e05266edf237"><span>The full tidyverse does not work on Windows</span></label><label><input type="radio" autocomplete="off" name="a0a374a8dcd853413483e05266edf237"><span>Installing individual packages disables the pipe</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -402,8 +402,8 @@ Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>How does the base pipe <code>|&gt;</code> relate to the magrittr pipe <code>%&gt;%</code>?</p>
-<div id="webex-4a6abd848d2e5cf53521d72e56467aba" class="webex-radiogroup" data-answer="b1EaUU5VFARl">
-<label><input type="radio" autocomplete="off" name="4a6abd848d2e5cf53521d72e56467aba"><span>They are unrelated and can’t be used for the same tasks</span></label><label><input type="radio" autocomplete="off" name="4a6abd848d2e5cf53521d72e56467aba"><span><code>%&gt;%</code> works only in Python, while <code>|&gt;</code> is for R</span></label><label><input type="radio" autocomplete="off" name="4a6abd848d2e5cf53521d72e56467aba"><span>Both pipes pass the left-hand value forward; <code>|&gt;</code> is built into base R</span></label><label><input type="radio" autocomplete="off" name="4a6abd848d2e5cf53521d72e56467aba"><span><code>|&gt;</code> automatically loads all tidyverse packages</span></label>
+<div id="webex-be3fccd41a7ab39e2d93bbe3efe46c1e" class="webex-radiogroup" data-answer="OVUfVk9SSARs">
+<label><input type="radio" autocomplete="off" name="be3fccd41a7ab39e2d93bbe3efe46c1e"><span>They are unrelated and can’t be used for the same tasks</span></label><label><input type="radio" autocomplete="off" name="be3fccd41a7ab39e2d93bbe3efe46c1e"><span><code>%&gt;%</code> works only in Python, while <code>|&gt;</code> is for R</span></label><label><input type="radio" autocomplete="off" name="be3fccd41a7ab39e2d93bbe3efe46c1e"><span>Both pipes pass the left-hand value forward; <code>|&gt;</code> is built into base R</span></label><label><input type="radio" autocomplete="off" name="be3fccd41a7ab39e2d93bbe3efe46c1e"><span><code>|&gt;</code> automatically loads all tidyverse packages</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -419,8 +419,8 @@ Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What is the focus of the tidymodels collection?</p>
-<div id="webex-b852c1ac0152f343bd6a0a0774a143c5" class="webex-radiogroup" data-answer="OQgZAk8ATVNt">
-<label><input type="radio" autocomplete="off" name="b852c1ac0152f343bd6a0a0774a143c5"><span>Building interactive web apps</span></label><label><input type="radio" autocomplete="off" name="b852c1ac0152f343bd6a0a0774a143c5"><span>Writing low-level C extensions</span></label><label><input type="radio" autocomplete="off" name="b852c1ac0152f343bd6a0a0774a143c5"><span>Modeling and machine learning workflows that fit well with tidyverse style</span></label><label><input type="radio" autocomplete="off" name="b852c1ac0152f343bd6a0a0774a143c5"><span>Replacing base R plotting functions</span></label>
+<div id="webex-0a4c83be47b1f1fc57897fdad55bf347" class="webex-radiogroup" data-answer="a1EYUxQCTlVp">
+<label><input type="radio" autocomplete="off" name="0a4c83be47b1f1fc57897fdad55bf347"><span>Building interactive web apps</span></label><label><input type="radio" autocomplete="off" name="0a4c83be47b1f1fc57897fdad55bf347"><span>Writing low-level C extensions</span></label><label><input type="radio" autocomplete="off" name="0a4c83be47b1f1fc57897fdad55bf347"><span>Modeling and machine learning workflows that fit well with tidyverse style</span></label><label><input type="radio" autocomplete="off" name="0a4c83be47b1f1fc57897fdad55bf347"><span>Replacing base R plotting functions</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -435,8 +435,8 @@ Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 </div>
 </section>
 <!-- end unit-quiz div -->
-<section id="practice" class="level1 unit-exercise">
-<h1>Practice</h1>
+<section id="practice" class="level2 unit-exercise">
+<h2 class="anchored" data-anchor-id="practice">Practice</h2>
 <ul>
 <li>Install and load one tidyverse package you need (e.g., <code>dplyr</code>), then run <code>?mutate</code> and try the first example.</li>
 <li>Rewrite a simple data transformation twice: once with base R and once with the base pipe <code>|&gt;</code> and tidyverse verbs; compare readability.</li>

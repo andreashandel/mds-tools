@@ -47,9 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-ad6b7f926867330c24d70cc4c20dcef2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-500c2469b388f9536d7ba3fc80cfd8ae.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-9b57c517a89e5499694f96d9ba74b1f5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-1f0a527ae1b9da51614be4650943c890.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-9b57c517a89e5499694f96d9ba74b1f5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -199,7 +199,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
   <li><a href="#goals" id="toc-goals" class="nav-link" data-scroll-target="#goals">Goals</a></li>
   <li><a href="#reading" id="toc-reading" class="nav-link" data-scroll-target="#reading">Reading</a>
-  <ul class="collapse">
+  <ul>
   <li><a href="#merge-conflicts" id="toc-merge-conflicts" class="nav-link" data-scroll-target="#merge-conflicts">Merge conflicts</a>
   <ul class="collapse">
   <li><a href="#force-push" id="toc-force-push" class="nav-link" data-scroll-target="#force-push">Force push</a></li>
@@ -250,13 +250,13 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="overview" class="level1 unit-overview">
-<h1>Overview</h1>
+<section id="overview" class="level2 unit-overview">
+<h2 class="anchored" data-anchor-id="overview">Overview</h2>
 <p>In this unit, we discuss a few additional topics related to Git/GitHub that come up in modeling and data science projects.</p>
 </section>
 <!-- end unit-overview div -->
-<section id="goals" class="level1 unit-goals">
-<h1>Goals</h1>
+<section id="goals" class="level2 unit-goals">
+<h2 class="anchored" data-anchor-id="goals">Goals</h2>
 <ul>
 <li>Be aware of the concept of merge conflicts and how to handle them.</li>
 <li>Know how to deal with potential confidentiality issues when using Git/GitHub.</li>
@@ -265,7 +265,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- end unit-goals div -->
 <!--
 ::: {.unit-video}
-# Video
+## Video
 
 Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v=VIDEO_ID)
 
@@ -276,7 +276,7 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 <!-- end unit-video div -->
 <!--
 ::: {.unit-slides}
-# Slides
+## Slides
 
 View the slide deck for this unit: [Slides](github-additional-topics-slides.qmd){target="_blank" rel="noopener"}
 
@@ -285,51 +285,51 @@ View the slide deck for this unit: [Slides](github-additional-topics-slides.qmd)
 <!-- end unit-slides div -->
 <!--
 ::: {.unit-transcript}
-# Text and audio transcripts
+## Text and audio transcripts
 
 Read the text transcript: [Text transcript](github-additional-topics-transcript.md)
 
 :::
 -->
 <!-- end unit-transcript div -->
-<section id="reading" class="level1 unit-reading">
-<h1>Reading</h1>
+<section id="reading" class="level2 unit-reading">
+<h2 class="anchored" data-anchor-id="reading">Reading</h2>
 <p>The sections below cover a few additional topics that are relevant when working with Git and GitHub in the context of modeling and data science work.</p>
-<section id="merge-conflicts" class="level2">
-<h2 class="anchored" data-anchor-id="merge-conflicts">Merge conflicts</h2>
+<section id="merge-conflicts" class="level3">
+<h3 class="anchored" data-anchor-id="merge-conflicts">Merge conflicts</h3>
 <p>Sooner or later, as you work with GitHub, you will encounter a dreaded merge conflict. This happens if the same file has been changed by multiple individuals - or yourself on multiple computers if you forgot to properly do your push/pull before and after each work session. A merge conflict happens when Git cannot automatically figure out how to combine the changes made in the different versions of a file. When this happens, Git will mark the file as having a conflict and will not allow you to push/pull/merge your changes until the conflict is resolved.</p>
 <p>In general, to minimize conflicts, it is good to regularly create issues and push/pull. You should definitely do that any time you stop working on a project. But sometimes doing updates in-between is also good. It is better to change a few files and work on just one topic, then commit and push. After that, start the next topic.</p>
 <p>This is also true if you work with someone else and send them your updates as pull requests. By breaking them up into smaller units, it is more likely that conflicts are avoided or localized.</p>
 <p>If you do end up with merge conflicts – we have all been there – here are a few ways of dealing with them.</p>
-<section id="force-push" class="level3">
-<h3 class="anchored" data-anchor-id="force-push">Force push</h3>
+<section id="force-push" class="level4">
+<h4 class="anchored" data-anchor-id="force-push">Force push</h4>
 <p>If you are sure your local version is the correct one, you can perform a <strong>force push</strong>. A force push overwrites the remote repository with the local version. This means that the remote will be updated with any changes that exist on your local computer. If any changes have been made to the code since you began editing (i.e.&nbsp;someone else has made a commit to the repo while you were working on it) they will be <strong>destroyed</strong> by the force push since they are not on your local repo. Use with care.</p>
 </section>
-<section id="discard-changes" class="level3">
-<h3 class="anchored" data-anchor-id="discard-changes">Discard changes</h3>
+<section id="discard-changes" class="level4">
+<h4 class="anchored" data-anchor-id="discard-changes">Discard changes</h4>
 <p>If you decide that the remote version is more up-to-date and what you did locally can be discarded, you can simply discard your local changes and pull the remote version again. This will overwrite your local files with the remote version, effectively discarding any local changes you made.</p>
 <p>One option is to copy the parts you changed to a safe location outside the repository, then discard your local changes, pull the remote, and then re-apply your changes manually. This way, you don’t lose your work, but you can still get the remote version and resolve the merge conflict without much hassle.</p>
 </section>
-<section id="manually-resolving-the-conflict" class="level3">
-<h3 class="anchored" data-anchor-id="manually-resolving-the-conflict">Manually resolving the conflict</h3>
+<section id="manually-resolving-the-conflict" class="level4">
+<h4 class="anchored" data-anchor-id="manually-resolving-the-conflict">Manually resolving the conflict</h4>
 <p>If you want to keep updates from both your local and the remote repository, you have to resolve the merge conflict.</p>
 <p>GitHub Desktop and Positron provide tools to help you resolve conflicts, they basically show you the two versions of the document and you can decide which parts you want. This works well for text files (code, Rmd, md, etc.). However, it doesn’t work well for other files (Word, Excel, images, <code>.rds</code> files, etc.).</p>
 </section>
 </section>
-<section id="confidentiality" class="level2">
-<h2 class="anchored" data-anchor-id="confidentiality">Confidentiality</h2>
+<section id="confidentiality" class="level3">
+<h3 class="anchored" data-anchor-id="confidentiality">Confidentiality</h3>
 <p>The main principle when working with GitHub is that by default <strong>everything you put in a Git repository is public and permanent</strong>. This can cause a problem for confidential or sensitive data. The next sections discuss best practices for dealing with confidential information while using GitHub.</p>
-<section id="anonymizing-data" class="level3">
-<h3 class="anchored" data-anchor-id="anonymizing-data">Anonymizing data</h3>
+<section id="anonymizing-data" class="level4">
+<h4 class="anchored" data-anchor-id="anonymizing-data">Anonymizing data</h4>
 <p>Often, the parts of the data you need for modeling and analysis don’t need to contain confidential or identifying information, like names or dates of birth. It is often a good idea to process your raw data to remove or anonymize such information before putting it into a Git repository. Once you have done that, you can put the anonymized data into a repository. If you want to be extra safe, you might want to opt for a private repository (see next section). If you put it in a public repository, be <strong>very careful</strong> that you only make things public that are ok to be made public.</p>
 </section>
-<section id="using-a-private-repo" class="level3">
-<h3 class="anchored" data-anchor-id="using-a-private-repo">Using a private repo</h3>
-<p>As mentioned, the default for GitHub is to have repositories that are publicly viewable by anyone. However, it is easy to set up a private repository. Private repositories are only viewable by you and people you explicitly give access to. This is a good option if you need to work with sensitive data that cannot be anonymized. Note that private repositories are not free unless you have a GitHub Pro account (which is free for students via the GitHub Student Developer Pack). If you are working in an organization (e.g., your university or company), they might have a GitHub Enterprise account that allows for private repositories.</p>
-<p>You can switch repositories from public to private and vice versa in the repository settings on GitHub. However, be careful when switching from private to public. Make sure that no sensitive data is in the repository before making it public.</p>
+<section id="using-a-private-repo" class="level4">
+<h4 class="anchored" data-anchor-id="using-a-private-repo">Using a private repo</h4>
+<p>As mentioned, the default for GitHub is to have repositories that are publicly viewable by anyone. However, it is easy to set up a private repository. Private repositories are only viewable by you and people you explicitly give access to. This is a good option if you need to work with sensitive data that cannot be anonymized.</p>
+<p>You can switch repositories from public to private and vice versa in the repository settings on GitHub. However, be careful when switching from private to public. Make sure that no sensitive data is <strong>or ever was - since everything is tracked</strong> in the repository before making it public. Sometimes it’s a better idea to make a new public repository of materials you want to share, and only copy the content you want to share into that new repository. This way, you don’t risk accidentally making sensitive data public.</p>
 </section>
-<section id="keeping-files-local" class="level3">
-<h3 class="anchored" data-anchor-id="keeping-files-local">Keeping sensitive files local</h3>
+<section id="keeping-files-local" class="level4">
+<h4 class="anchored" data-anchor-id="keeping-files-local">Keeping sensitive files local</h4>
 <p>It might be that you do need to work with data that cannot be anonymized and that you cannot or don’t want to put into a private repository. In that case, you should keep such data files outside of your Git repository. You can still use GitHub for your code and non-sensitive files, but keep the sensitive files on your local machine only. You can then load the sensitive data from your local machine when running your code. This way, the sensitive data never enters the Git repository.</p>
 <p>Git allows you to specify certain files and folders that are not being tracked, and thus not being pushed to your repository on GitHub. This is done via a special file called <code>.gitignore</code> placed in the root of your repository. You can add patterns to this file to exclude files or directories that contain sensitive information. For instance, if you have a raw data folder that you want to not track with Git/GitHub, you would place this into your <code>.gitignore</code> file:</p>
 <pre><code>data/raw/</code></pre>
@@ -341,31 +341,31 @@ Read the text transcript: [Text transcript](github-additional-topics-transcript.
 </div>
 </section>
 </section>
-<section id="large-files" class="level2">
-<h2 class="anchored" data-anchor-id="large-files">Large files</h2>
+<section id="large-files" class="level3">
+<h3 class="anchored" data-anchor-id="large-files">Large files</h3>
 <p>GitHub is not suited for tracking large files. If you try to push/pull files larger than say 50MB, things might not work right, and will definitely fail at files &gt;100MB. Therefore, <strong>don’t try to track large files with GitHub!</strong> Large files are a major reason newbies have problems with their GitHub repository!</p>
 <p>If you need to work with large files, there are a few options.</p>
-<section id="git-lfs" class="level3">
-<h3 class="anchored" data-anchor-id="git-lfs">Git LFS</h3>
+<section id="git-lfs" class="level4">
+<h4 class="anchored" data-anchor-id="git-lfs">Git LFS</h4>
 <p>One option is to use <strong>Git LFS (Large File Storage)</strong>. Git LFS is an extension to Git that allows you to track large files without bloating your repository. Instead of storing the actual file in the repository, Git LFS stores a pointer file that references the large file stored elsewhere. When you clone the repository, Git LFS automatically downloads the large files for you.</p>
 <p>Git LFS requires some effort at setting it up. It is only worth it if you know you’ll be regularly dealing with large files.</p>
 </section>
-<section id="reduce-files" class="level3">
-<h3 class="anchored" data-anchor-id="reduce-files">Reduce files</h3>
+<section id="reduce-files" class="level4">
+<h4 class="anchored" data-anchor-id="reduce-files">Reduce files</h4>
 <p>If you have large raw data files but won’t need all of the content for your project, try to reduce their size before putting them into the GitHub repository. You basically perform some cleaning and processing outside the repo, with the aim of getting the data you need for your project into a smaller size. Then copy that reduced dataset into your repo and use it as a starting point. You might also want to change the format of the data to something that is compressed/optimized. For instance if you have raw data in <code>CSV</code> format, you can remove parts you don’t need for your project and save the rest as an <code>.rds</code> file or other compressed format. That file might be small enough to be tracked by GitHub.</p>
 </section>
-<section id="prevent-large-intermediate-files" class="level3">
-<h3 class="anchored" data-anchor-id="prevent-large-intermediate-files">Prevent large intermediate files</h3>
+<section id="prevent-large-intermediate-files" class="level4">
+<h4 class="anchored" data-anchor-id="prevent-large-intermediate-files">Prevent large intermediate files</h4>
 <p>Some modeling workflows create large intermediate files (e.g., model output files). If these files are not needed for further analysis, make sure to keep them out of the Git repository by adding them to the <code>.gitignore</code> file. The only drawback is that if you need these files later, you’ll have to re-generate them from scratch, which could involve running the model again. Based on model complexity, this could be time-consuming.</p>
 </section>
-<section id="keeping-files-local-1" class="level3">
-<h3 class="anchored" data-anchor-id="keeping-files-local-1">Keeping large files local</h3>
+<section id="keeping-files-local-1" class="level4">
+<h4 class="anchored" data-anchor-id="keeping-files-local-1">Keeping large files local</h4>
 <p>You can also follow the steps in <a href="#confidentiality">Confidentiality</a> to keep some files out of the GitHub workflow.</p>
 <p>For instance, you can place large files into a special folder in your GitHub repository (e.g.&nbsp;one called <code>largefiles</code>) and then add an entry to the <code>.gitignore</code> file to tell GitHub to ignore this folder. The problem is of course the same as mentioned above: if someone else wants to work on your project, they won’t automatically have those large files. If the files are generated by your code (e.g., they are the result of running a simulation), they can just re-run your code and get themselves a local copy of these files. If that’s not possible, either because the files are input (such as data) or it takes too long to re-run the code, you will have to manually share these files/folder with them.</p>
 </section>
 </section>
-<section id="starting-over" class="level2">
-<h2 class="anchored" data-anchor-id="starting-over">Starting over</h2>
+<section id="starting-over" class="level3">
+<h3 class="anchored" data-anchor-id="starting-over">Starting over</h3>
 <p>Sometimes, you might have gotten yourself into a deep GitHub mess. For instance you just can’t properly resolve your merge conflicts. Or you tried to track large files, even though you were told not to do so. Or you accidentally placed a confidential file into a public repo and pushed it online.</p>
 <p>Fear not, there is always an option to start over. Here is how you can do that.</p>
 <p>First, move the local main repo folder and its contents to a safe location on your computer, and maybe rename it to be safe, e.g.&nbsp;call it <code>myrepo-local-old</code>. Then re-clone the repo from GitHub to your local computer and also move it to a safe location, again maybe renaming it to <code>myrepo-remote-old</code>. You now have local copies of all content in a safe location.</p>
@@ -376,27 +376,44 @@ Read the text transcript: [Text transcript](github-additional-topics-transcript.
 </section>
 </section>
 <!-- end unit-reading div -->
-<section id="summary" class="level1 unit-summary">
-<h1>Summary</h1>
+<section id="summary" class="level2 unit-summary">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
 <p>Using GitHub requires paying attention to common pitfalls like merge conflicts and confidentiality issues. As long as you have a plan for those, you can usually work around those issues and still use GitHub for your work.</p>
 </section>
 <!-- end unit-summary div -->
-<section id="further-resources" class="level1 unit-resources">
-<h1>Further resources</h1>
+<section id="further-resources" class="level2 unit-resources">
+<h2 class="anchored" data-anchor-id="further-resources">Further resources</h2>
 <p><a href="https://git-lfs.com/">Git LFS documentation</a> provides more information on setting up and using Git LFS.</p>
 </section>
 <!-- end unit-resources div -->
-<section id="test-yourself" class="level1 unit-quiz">
-<h1>Test yourself</h1>
+<section id="test-yourself" class="level2 unit-quiz">
+<h2 class="anchored" data-anchor-id="test-yourself">Test yourself</h2>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>What does a force push do?</p>
-<div id="webex-19f778ce7662e7832631e81c17c424e8" class="webex-radiogroup" data-answer="aglKBhsIT1Vq">
-<label><input type="radio" autocomplete="off" name="19f778ce7662e7832631e81c17c424e8"><span>Adds a new collaborator to the repository</span></label><label><input type="radio" autocomplete="off" name="19f778ce7662e7832631e81c17c424e8"><span>Overwrites the remote repository with your local version</span></label><label><input type="radio" autocomplete="off" name="19f778ce7662e7832631e81c17c424e8"><span>Creates a new branch for you automatically</span></label><label><input type="radio" autocomplete="off" name="19f778ce7662e7832631e81c17c424e8"><span>Fixes merge conflicts without changes</span></label>
+<p>You and a collaborator edited the same sentence differently. You get a merge conflict and want to retain useful parts of both edits. What should you do?</p>
+<div id="webex-2c281f868f4d3352dc337ac48e20e3a6" class="webex-radiogroup" data-answer="aVMeCB1WFAdl">
+<label><input type="radio" autocomplete="off" name="2c281f868f4d3352dc337ac48e20e3a6"><span>Discard your local edit and keep only the remote sentence.</span></label><label><input type="radio" autocomplete="off" name="2c281f868f4d3352dc337ac48e20e3a6"><span>Accept your local sentence as the only version.</span></label><label><input type="radio" autocomplete="off" name="2c281f868f4d3352dc337ac48e20e3a6"><span>Push your local commit again and expect the conflict to clear.</span></label><label><input type="radio" autocomplete="off" name="2c281f868f4d3352dc337ac48e20e3a6"><span>Compare the two versions and edit the sentence to keep the intended parts of both.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>Force push replaces the remote state with your local state and can destroy others’ changes.</p>
+<p>Resolving a conflict manually lets you decide what the combined result should say. Review both versions, then save the final wording that preserves the changes you want.</p>
+<ul>
+<li>False</li>
+<li>False</li>
+<li>False</li>
+<li>True</li>
+</ul>
+</div>
+</div>
+<div class="webex-question">
+<div class="webex-check webex-box">
+<p>You want to share analysis scripts while keeping a new confidential input file out of the repository. Which setup supports that workflow?</p>
+<div id="webex-6495f2772bf182bd439445342f459f6b" class="webex-radiogroup" data-answer="bQQVBEoCGwdv">
+<label><input type="radio" autocomplete="off" name="6495f2772bf182bd439445342f459f6b"><span>Commit the input and delete it just before sharing.</span></label><label><input type="radio" autocomplete="off" name="6495f2772bf182bd439445342f459f6b"><span>Keep the input outside the repository and have the scripts read it from there.</span></label><label><input type="radio" autocomplete="off" name="6495f2772bf182bd439445342f459f6b"><span>Store the input alongside the scripts and rely on the README to tell people it is confidential.</span></label><label><input type="radio" autocomplete="off" name="6495f2772bf182bd439445342f459f6b"><span>Stage the input now and add an ignore rule after the first commit.</span></label>
+</div>
+</div>
+<div class="webex-solution">
+<p>The scripts can still use a file kept outside the repository. Keeping the input out from the start prevents it from becoming part of the project’s Git history.</p>
 <ul>
 <li>False</li>
 <li>True</li>
@@ -407,42 +424,25 @@ Read the text transcript: [Text transcript](github-additional-topics-transcript.
 </div>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>How can you keep sensitive files out of a GitHub repository?</p>
-<div id="webex-340b3fe5a90162180511f920fa6e407d" class="webex-radiogroup" data-answer="aAQcUh9XSQU8">
-<label><input type="radio" autocomplete="off" name="340b3fe5a90162180511f920fa6e407d"><span>Store them in the <code>docs</code> folder</span></label><label><input type="radio" autocomplete="off" name="340b3fe5a90162180511f920fa6e407d"><span>Rename the files to start with a dot</span></label><label><input type="radio" autocomplete="off" name="340b3fe5a90162180511f920fa6e407d"><span>Keep them outside the repo and add patterns to <code>.gitignore</code></span></label><label><input type="radio" autocomplete="off" name="340b3fe5a90162180511f920fa6e407d"><span>Push them once, then delete them</span></label>
+<p>Before making a repository public, you notice that a sensitive file was deleted from the latest version. What else do you need to check?</p>
+<div id="webex-353e29d2e75d8278079470ed0f570b1a" class="webex-radiogroup" data-answer="aAQfVR4JSAI4">
+<label><input type="radio" autocomplete="off" name="353e29d2e75d8278079470ed0f570b1a"><span>Whether earlier commits still contain the file.</span></label><label><input type="radio" autocomplete="off" name="353e29d2e75d8278079470ed0f570b1a"><span>Whether the file name still appears in the current README.</span></label><label><input type="radio" autocomplete="off" name="353e29d2e75d8278079470ed0f570b1a"><span>Whether a new collaborator can see only the current folder layout.</span></label><label><input type="radio" autocomplete="off" name="353e29d2e75d8278079470ed0f570b1a"><span>Whether the repository description lists the file.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>Sensitive files should stay outside the repo, and <code>.gitignore</code> prevents tracking.</p>
+<p>Commits retain earlier snapshots. Deleting the file from the latest version leaves earlier commits in place, so check the history before making the repository public.</p>
 <ul>
-<li>False</li>
-<li>False</li>
 <li>True</li>
 <li>False</li>
-</ul>
-</div>
-</div>
-<div class="webex-question">
-<div class="webex-check webex-box">
-<p>What is a key risk if you ever commit sensitive data to a public repository?</p>
-<div id="webex-75b8e800a0402f2c546cf7293dca91ad" class="webex-radiogroup" data-answer="bAVOCEkIHAE8">
-<label><input type="radio" autocomplete="off" name="75b8e800a0402f2c546cf7293dca91ad"><span>Git automatically anonymizes sensitive fields</span></label><label><input type="radio" autocomplete="off" name="75b8e800a0402f2c546cf7293dca91ad"><span>Deleting the file removes it from the full history</span></label><label><input type="radio" autocomplete="off" name="75b8e800a0402f2c546cf7293dca91ad"><span>The file becomes private after 24 hours</span></label><label><input type="radio" autocomplete="off" name="75b8e800a0402f2c546cf7293dca91ad"><span>The data remains in history unless you start over with a new repo</span></label>
-</div>
-</div>
-<div class="webex-solution">
-<p>Git keeps full history, so sensitive data can persist even if you delete the file later.</p>
-<ul>
 <li>False</li>
 <li>False</li>
-<li>False</li>
-<li>True</li>
 </ul>
 </div>
 </div>
 </section>
 <!-- end unit-quiz div -->
-<section id="practice" class="level1 unit-exercise">
-<h1>Practice</h1>
+<section id="practice" class="level2 unit-exercise">
+<h2 class="anchored" data-anchor-id="practice">Practice</h2>
 <ul>
 <li>Create a <code>.gitignore</code> file for one of your repositories. Add entries to exclude files or folders that should not be tracked (e.g., large data files, temporary files, or sensitive information).</li>
 <li>Intentionally create a merge conflict by editing the same file in two different locations (e.g., on GitHub and on your local machine). Then practice resolving the conflict.</li>
