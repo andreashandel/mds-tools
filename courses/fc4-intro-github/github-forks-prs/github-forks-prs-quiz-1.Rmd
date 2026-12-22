@@ -1,22 +1,22 @@
 Question
 ========
-Which statement about forks is correct?
+You want to propose a documentation edit to a public project where you cannot push. Where can you make and push your own version of the change?
 
 Answerlist
 ----------
-* A fork deletes the original repository
-* A fork is your personal copy of a public repository
-* A fork can only be created by repository owners
-* A fork prevents you from making any changes
+* In a fork under your own GitHub account.
+* In a clone that still pushes directly to the original repository.
+* In a new branch on the original repository created by pushing from your clone.
+* In the original repository after you open a pull request.
 
 Solution
 ========
-Forks let you create your own copy of a public repository and make changes without permission.
+A fork gives you a GitHub copy you can push to. Your changes stay in that copy until they are proposed and accepted in the original repository.
 
 Answerlist
 ----------
-* False
 * True
+* False
 * False
 * False
 
@@ -24,4 +24,4 @@ Meta-information
 ================
 exname: Fork definition
 extype: schoice
-exsolution: 0100
+exsolution: 1000

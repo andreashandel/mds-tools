@@ -1,27 +1,27 @@
 Question
 ========
-Where is the official GitHub documentation hosted?
+You want to look up a feature on the GitHub website. Which resource from the reading would you start with for the official explanation?
 
 Answerlist
 ----------
-* docs.github.com
-* git-scm.com/learn
-* github.com/community
-* ohmygit.org
+* Oh My Git!, to see the feature explained in the game.
+* GitHub Community, to see how other users have handled it.
+* GitHub Docs, to read GitHub's explanation of the feature.
+* The Git Learn section, to read about the underlying Git tool.
 
 Solution
 ========
-The official GitHub Docs live at docs.github.com.
+GitHub Docs is the official source for GitHub features. Git Learn covers Git itself, while GitHub Community is useful when you want to ask a question or compare experiences.
 
 Answerlist
 ----------
+* False
+* False
 * True
-* False
-* False
 * False
 
 Meta-information
 ================
-exname: github-docs-host
+exname: GitHub Docs use
 extype: schoice
-exsolution: 1000
+exsolution: 0010

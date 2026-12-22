@@ -1,27 +1,27 @@
 Question
 ========
-What is the recommended approach for large files in GitHub repositories?
+Your project has several small analysis scripts and a 150 MB input file. How could you organize it for the workflow in the reading?
 
 Answerlist
 ----------
-* Keep all large files in the repository so the full history is preserved
-* Zip large files and commit them regularly
-* Push files larger than 100 MB and let GitHub handle them
-* Keep large files out of the repository and store them elsewhere
+* Track the scripts with Git and keep the input file in separate storage.
+* Keep the scripts and input together in Git so they can be pushed at the same time.
+* Keep the input in Git and share each revision of the scripts as a separate file.
+* Keep the whole project inside a cloud-synced folder and use both sync tools on it.
 
 Solution
 ========
-Large files slow down or break GitHub workflows, so keep them out of the repository and use other storage.
+Use Git for the small text files that benefit from version history. Keep the large input outside the repository and have the analysis read it from that location.
 
 Answerlist
 ----------
-* False
-* False
-* False
 * True
+* False
+* False
+* False
 
 Meta-information
 ================
 exname: Large files
 extype: schoice
-exsolution: 0001
+exsolution: 1000

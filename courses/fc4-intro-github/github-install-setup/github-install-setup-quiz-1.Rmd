@@ -1,27 +1,27 @@
 Question
 ========
-Where should you install Git from?
+You need to set up a new computer for the course. Which description helps you distinguish the three parts of the setup?
 
 Answerlist
 ----------
-* The GitHub Desktop app
-* The GitHub Docs website
-* The official Git website at git-scm.com
-* The R package repository on CRAN
+* Git hosts repositories online, the GitHub account tracks local edits, and GitHub Desktop connects them.
+* GitHub Desktop hosts the online repository, and the GitHub account records changes on your computer.
+* The GitHub account installs Git, and GitHub Desktop stores your account settings.
+* Git provides local version control, the GitHub account gives you access to the hosting service, and GitHub Desktop gives you a graphical interface.
 
 Solution
 ========
-Git is installed from the official Git website at git-scm.com.
+The three parts have different jobs. Git is the version control tool, GitHub hosts repositories, and GitHub Desktop gives you an interface for working with them.
 
 Answerlist
 ----------
 * False
 * False
-* True
 * False
+* True
 
 Meta-information
 ================
-exname: Install Git source
+exname: Setup components
 extype: schoice
-exsolution: 0010
+exsolution: 0001

@@ -1,27 +1,27 @@
 Question
 ========
-Why should you choose a professional, future-proof GitHub username?
+A classmate wants future collaborators to recognize their GitHub account. What is worth considering when they pick a username?
 
 Answerlist
 ----------
-* GitHub requires it for student accounts only
-* It makes your local Git installation faster
-* It is needed to access private repositories
-* GitHub is used professionally and your profile is publicly visible
+* Choose a name that will still make sense when the current class or project ends.
+* Choose the name of their current repository so Git can find their files.
+* Choose a new username for each repository they work on.
+* Choose a name that matches the folder where they installed Git.
 
 Solution
 ========
-Your GitHub profile can be part of your professional presence, so choose a solid, public-facing username.
+The username identifies the account to other people and can be part of a public profile. A name that makes sense beyond one class or repository can be easier for future collaborators to recognize.
 
 Answerlist
 ----------
-* False
-* False
-* False
 * True
+* False
+* False
+* False
 
 Meta-information
 ================
 exname: Username choice
 extype: schoice
-exsolution: 0001
+exsolution: 1000

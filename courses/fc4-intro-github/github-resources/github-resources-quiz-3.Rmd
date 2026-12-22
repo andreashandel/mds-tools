@@ -1,27 +1,27 @@
 Question
 ========
-Which resource is described as a game to help you learn Git?
+You have read the documentation and would like to ask other users about a GitHub workflow. Which resource is designed for that kind of question?
 
 Answerlist
 ----------
-* Oh My Git!
-* GitHub Community
-* GitHub Desktop
-* Git LFS
+* The Git Learn section.
+* The Oh My Git! game.
+* The GitHub Desktop application.
+* GitHub Community.
 
 Solution
 ========
-Oh My Git! is a game designed to teach Git concepts.
+GitHub Community gives you a place to ask questions and look for answers from other users. The documentation and the game serve different learning needs.
 
 Answerlist
 ----------
+* False
+* False
+* False
 * True
-* False
-* False
-* False
 
 Meta-information
 ================
-exname: oh-my-git-game
+exname: Community support
 extype: schoice
-exsolution: 1000
+exsolution: 0001

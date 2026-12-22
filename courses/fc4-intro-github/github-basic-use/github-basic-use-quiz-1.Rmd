@@ -1,17 +1,17 @@
 Question
 ========
-What does it mean to clone a repository?
+You created a repository on GitHub and want to edit its README on this computer for the first time. Which action gives you a local copy to work on?
 
 Answerlist
 ----------
-* Delete a repository and start over
-* Copy a repository from GitHub to your local machine for the first time
-* Upload local changes to GitHub
-* Rename a repository on GitHub
+* Pull the repository before you have a local copy.
+* Clone the repository to a local folder.
+* Commit the README from your computer before getting a local copy.
+* Create another repository on GitHub with the same README.
 
 Solution
 ========
-Cloning creates a local copy of a repository you do not yet have on your computer.
+Cloning creates the first local copy you can edit on this computer. Pulling brings updates into a local copy you already have.
 
 Answerlist
 ----------

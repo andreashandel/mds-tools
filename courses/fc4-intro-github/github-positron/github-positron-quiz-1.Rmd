@@ -1,17 +1,17 @@
 Question
 ========
-Where can you find Git controls in Positron?
+You saved a change to README.md in Positron. Where can you see the changed file alongside the Git controls?
 
 Answerlist
 ----------
-* The bottom status bar only
-* The left sidebar with the branch icon
-* The top menu under Help
-* The terminal output panel
+* Explorer, where Positron lists the files in your workspace.
+* Source Control, where Positron lists changes and provides Git actions.
+* The GitHub repository page, where uncommitted local edits appear.
+* The R Console, where Positron displays the commit history.
 
 Solution
 ========
-Positron has a Git panel in the left sidebar, shown with a branch-style icon.
+Open **Source Control** from the **Activity Bar**. That view brings together the files you changed, the commit controls, and the repository history.
 
 Answerlist
 ----------

@@ -4,14 +4,14 @@ subtitle: ""
 ---
 
 ::: {.course-overview}
-# Course overview
+## Course overview
 
 This course helps you get started with Positron, Git/GitHub and Quarto to set up a website that will be your portfolio for exercises and projects.
 :::
 
 
 ::: {.course-goals}
-# Course goals
+## Course goals
 
 * Know why having a public portfolio is a good idea.
 * Be able to create a portfolio website using Positron, Git/GitHub and Quarto.
@@ -22,7 +22,7 @@ This course helps you get started with Positron, Git/GitHub and Quarto to set up
 
 <!--
 ::: {.course-stats}
-# Course stats
+## Course stats
 
 - N videos (X minutes)
 - N modules, M units
@@ -34,7 +34,7 @@ This course helps you get started with Positron, Git/GitHub and Quarto to set up
 
 
 ::: {.course-prerequisites}
-# Course prerequisites
+## Course prerequisites
 
 * We assume you have Positron up and running and can use it at the level covered in *A brief introduction to Positron*.
 * We further assume that you have R installed and can use it at the level covered in *A brief introduction to R*.
@@ -45,7 +45,7 @@ This course helps you get started with Positron, Git/GitHub and Quarto to set up
 
 
 ::: {.course-content}
-# Course content
+## Course content
 
 - Introduction to online portfolios
 - Building a portfolio website
@@ -56,7 +56,7 @@ This course helps you get started with Positron, Git/GitHub and Quarto to set up
 
 
 ::: {.course-getstarted}
-# Get started
+## Get started
 
 [Click here to start this course.](/courses/fc6-portfolio-creation/portfolio-creation-toc.qmd)
 

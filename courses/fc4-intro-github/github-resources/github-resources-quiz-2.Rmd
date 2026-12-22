@@ -1,17 +1,17 @@
 Question
 ========
-Where should you go to learn Git basics via the "Learn" section referenced in the unit?
+You want a tutorial on Git itself that you can use away from the GitHub website. Where does the reading suggest looking?
 
 Answerlist
 ----------
-* docs.github.com/learn
-* git-scm.com/learn
-* github.com/learn
-* git-lfs.github.com/learn
+* GitHub Community, to start a discussion about the GitHub website.
+* The Git Learn section, to explore documentation and tutorials about Git.
+* GitHub Desktop, to find the controls for a specific repository.
+* GitHub Docs, to look up a setting on the GitHub website.
 
 Solution
 ========
-The unit points to the Git website's Learn section at git-scm.com/learn.
+The Learn section on the Git website gives you a starting point for the underlying version control tool. That is useful whether you host your repository on GitHub or somewhere else.
 
 Answerlist
 ----------
@@ -22,6 +22,6 @@ Answerlist
 
 Meta-information
 ================
-exname: git-learn-section
+exname: Git Learn use
 extype: schoice
 exsolution: 0100

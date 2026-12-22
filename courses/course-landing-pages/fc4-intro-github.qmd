@@ -4,7 +4,7 @@ subtitle: ""
 ---
 
 ::: {.course-overview}
-# Course overview
+## Course overview
 
 This course provides a brief introduction to Git and GitHub.
 
@@ -16,7 +16,7 @@ This course focuses on how to use Git and GitHub and briefly discusses why you m
 
 
 ::: {.course-goals}
-# Course goals
+## Course goals
 * Understand what Git and GitHub are and what they are good for.
 * Install Git and create and set up a GitHub account.
 * Be able to perform basic Git/GitHub operations. 
@@ -29,7 +29,7 @@ This course focuses on how to use Git and GitHub and briefly discusses why you m
 
 <!--
 ::: {.course-stats}
-# Course stats
+## Course stats
 
 - N videos (X minutes)
 - N modules, M units
@@ -42,7 +42,7 @@ This course focuses on how to use Git and GitHub and briefly discusses why you m
 
 
 ::: {.course-prerequisites}
-# Course prerequisites
+## Course prerequisites
 
 We show how to use Git/GitHub with Positron. For that, you should be familiar with Positron at least at the level covered in *A brief introduction to Positron*.
 
@@ -54,7 +54,7 @@ If you don't want to use Git/GitHub through Positron, you can skip that part of 
 
 
 ::: {.course-content}
-# Course content
+## Course content
 
 - Introduction to Git/GitHub
 - Git and GitHub installation and setup
@@ -69,7 +69,7 @@ If you don't want to use Git/GitHub through Positron, you can skip that part of 
 
 
 ::: {.course-getstarted}
-# Get started
+## Get started
 
 [View the course units](/courses/fc4-intro-github/intro-github-toc.qmd)
 

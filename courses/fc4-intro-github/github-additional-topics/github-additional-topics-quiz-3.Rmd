@@ -1,27 +1,27 @@
 Question
 ========
-What is a key risk if you ever commit sensitive data to a public repository?
+Before making a repository public, you notice that a sensitive file was deleted from the latest version. What else do you need to check?
 
 Answerlist
 ----------
-* Git automatically anonymizes sensitive fields
-* Deleting the file removes it from the full history
-* The file becomes private after 24 hours
-* The data remains in history unless you start over with a new repo
+* Whether earlier commits still contain the file.
+* Whether the file name still appears in the current README.
+* Whether a new collaborator can see only the current folder layout.
+* Whether the repository description lists the file.
 
 Solution
 ========
-Git keeps full history, so sensitive data can persist even if you delete the file later.
+Commits retain earlier snapshots. Deleting the file from the latest version leaves earlier commits in place, so check the history before making the repository public.
 
 Answerlist
 ----------
-* False
-* False
-* False
 * True
+* False
+* False
+* False
 
 Meta-information
 ================
 exname: Sensitive history risk
 extype: schoice
-exsolution: 0001
+exsolution: 1000

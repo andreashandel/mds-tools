@@ -3,7 +3,7 @@ title: A brief introduction to Python
 ---
 
 ::: {.course-overview}
-# Course overview
+## Course overview
 
 This course provides a very brief introduction to the Python programming language. We cover install, setup and first steps. This course is not meant to teach you how to code in Python, only to get you started with using it.
 
@@ -13,7 +13,7 @@ This course provides a very brief introduction to the Python programming languag
 
 
 ::: {.course-goals}
-# Course goals
+## Course goals
 
 -   Know what Python is.
 * Have Python successfully installed and set up.
@@ -24,7 +24,7 @@ This course provides a very brief introduction to the Python programming languag
 
 <!--
 ::: {.course-stats}
-# Course stats
+## Course stats
 
 - N videos (X minutes)
 - N modules, M units
@@ -37,7 +37,7 @@ This course provides a very brief introduction to the Python programming languag
 
 
 ::: {.course-prerequisites}
-# Course prerequisites
+## Course prerequisites
 
 We assume you have Positron up and running and can use it at the level covered in *A brief introduction to Positron*.
 
@@ -46,7 +46,7 @@ We assume you have Positron up and running and can use it at the level covered i
 
 
 ::: {.course-content}
-# Course content
+## Course content
 
 The course covers these topics (and more):
 
@@ -59,7 +59,7 @@ The course covers these topics (and more):
 
 
 ::: {.course-getstarted}
-# Get started
+## Get started
 
 [Click here to start this course.](/courses/fc2c-intro-python/intro-python-toc.qmd)
 

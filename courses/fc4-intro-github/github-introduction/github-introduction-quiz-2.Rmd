@@ -1,17 +1,17 @@
 Question
 ========
-Which project is the best fit for using GitHub?
+Two collaborators are choosing how to work together. Which setup makes the best use of Git and GitHub?
 
 Answerlist
 ----------
-* A single large video file edited by one person
-* A shared Word document edited at the same time by many people
-* A project with many small text files where collaborators work on different parts
-* A folder of scanned PDFs that need to be edited in place
+* They need to type into the same Word document at the same time.
+* They need to edit a large video together.
+* They want to compare changes to scripts and Markdown files over time.
+* They need to co-edit a single slide deck in real time.
 
 Solution
 ========
-GitHub works best for many small text files and collaboration across different parts of a project.
+Git works well with text files such as scripts and Markdown. Collaborators can see what changed and share their work through GitHub. A live editing tool is better suited to simultaneous edits in a single Word document or slide deck.
 
 Answerlist
 ----------

@@ -1,17 +1,17 @@
 Question
 ========
-After committing in Positron, what indicates your local branch is ahead of the remote?
+Your branches were in sync. After a commit, Positron shows `main` one commit ahead of `origin/main`. What does that tell you?
 
 Answerlist
 ----------
-* The repository disappears from the Git panel
-* The `main` branch is behind `origin/main` by one commit
-* The `main` branch is ahead of `origin/main` by one commit
-* The README file is locked for editing
+* GitHub has one new commit that you still need to pull.
+* The edit is still waiting to be committed.
+* The local commit is ready to push to GitHub.
+* The local and remote branches already contain the new commit.
 
 Solution
 ========
-A local commit puts your local main branch ahead of `origin/main` until you push.
+The new commit is in your local history. Because you started with the branches in sync and just committed locally, pushing is the next step to share it.
 
 Answerlist
 ----------

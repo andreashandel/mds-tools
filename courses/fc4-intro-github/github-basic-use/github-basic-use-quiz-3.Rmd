@@ -1,27 +1,27 @@
 Question
 ========
-What is the recommended step before you start working on a repository locally?
+A collaborator pushed updates while you were away. You have a local clone and are about to start editing. How do you bring their updates into your working copy?
 
 Answerlist
 ----------
-* Delete the local repository and re-clone it
-* Push your local changes immediately
-* Create a new branch every time
-* Pull the latest changes from GitHub
+* Pull the updates into the existing clone.
+* Fetch the updates and assume the working files changed.
+* Clone another copy every time someone pushes a change.
+* Push your current copy before pulling the collaborator's updates.
 
 Solution
 ========
-Pulling first ensures your local copy is up to date and avoids conflicts.
+Pulling integrates the remote updates into your local copy. Fetching checks for remote updates without integrating them into your working files. Your existing clone is where you can continue working.
 
 Answerlist
 ----------
-* False
-* False
-* False
 * True
+* False
+* False
+* False
 
 Meta-information
 ================
 exname: Pull before work
 extype: schoice
-exsolution: 0001
+exsolution: 1000

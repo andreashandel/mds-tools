@@ -4,7 +4,7 @@ title: A brief introduction to Positron
 
 
 ::: {.course-content}
-# Course content
+## Course content
 
 - [Introduction to IDEs and Positron](positron-introduction/positron-introduction.qmd)
 - [Positron installation and setup](positron-install-setup/positron-install-setup.qmd)

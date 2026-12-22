@@ -1,27 +1,27 @@
 Question
 ========
-Why are branches useful?
+You can push to a shared repository and want to try an experimental change while collaborators keep using `main`. Where should your experimental commits go?
 
 Answerlist
 ----------
-* They permanently delete old commits
-* They make repositories private
-* They force everyone to work on the same files
-* They let you isolate work before merging into `main`
+* On `main` with a commit message that says the change is experimental.
+* On `main`, with a separate branch created after the experiment is finished.
+* On a separate branch that you can merge after the experiment is ready.
+* In a second clone, still committing and pushing to the shared `main` branch.
 
 Solution
 ========
-Branches allow separate work without affecting the main branch until you merge.
+A separate branch keeps the experiment out of `main` while you work. When it is ready, you can propose bringing those changes into `main`.
 
 Answerlist
 ----------
 * False
 * False
-* False
 * True
+* False
 
 Meta-information
 ================
 exname: Branch purpose
 extype: schoice
-exsolution: 0001
+exsolution: 0010

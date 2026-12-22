@@ -4,7 +4,7 @@ title: A brief introduction to Git/GitHub
 
 
 ::: {.course-content}
-# Course content
+## Course content
 
 - [Introduction to Git/GitHub](github-introduction/github-introduction.qmd)
 - [Git and GitHub installation and setup](github-install-setup/github-install-setup.qmd)

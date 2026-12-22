@@ -4,7 +4,7 @@ title: A brief introduction to R
 
 
 ::: {.course-content}
-# Course content
+## Course content
 
 - [Introduction to R](r-introduction/r-introduction.qmd)
 - [R installation and setup](r-install-setup/r-install-setup.qmd)

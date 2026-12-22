@@ -1,17 +1,17 @@
 Question
 ========
-Can you use both GitHub Desktop and Positron for Git tasks?
+You commit an edit in Positron, then open the same local repository in GitHub Desktop. How can you send that edit to GitHub?
 
 Answerlist
 ----------
-* Only if you never push changes
-* No, you must pick exactly one tool forever
-* Only if the repository is private
-* Yes, you can mix both tools as needed
+* Commit the edit again in GitHub Desktop, then push.
+* Clone the repository again in GitHub Desktop before pushing.
+* Copy the edited file into a second local repository and push from there.
+* Push the existing commit from GitHub Desktop.
 
 Solution
 ========
-It is fine to use a mix of GitHub Desktop and Positron for the same repository.
+Both apps work with the same local Git repository when you open the same folder. GitHub Desktop can push the commit that Positron already made.
 
 Answerlist
 ----------

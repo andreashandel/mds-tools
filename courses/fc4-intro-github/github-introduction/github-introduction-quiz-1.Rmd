@@ -1,17 +1,17 @@
 Question
 ========
-What is the difference between Git and GitHub?
+You make several commits on your laptop while offline. Later you share them through an online repository. Which tool handles each part?
 
 Answerlist
 ----------
-* Git is an online hosting service, and GitHub is a local version control tool
-* Git is a version control system, and GitHub is an online hosting platform for Git repositories
-* Git is a text editor, and GitHub is a file syncing app
-* Git is for website publishing only, and GitHub is for data storage only
+* GitHub records the commits locally, and Git publishes them online.
+* Git records the commits locally, and GitHub hosts the repository you share.
+* GitHub records and hosts the commits once you reconnect.
+* Git records the commits only after GitHub has created them online.
 
 Solution
 ========
-Git tracks changes locally, while GitHub hosts repositories online for sharing and collaboration.
+Git keeps the version history on your computer, so you can commit while offline. When you later push, GitHub hosts the commits you share.
 
 Answerlist
 ----------

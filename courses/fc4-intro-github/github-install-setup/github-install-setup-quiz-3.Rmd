@@ -1,27 +1,27 @@
 Question
 ========
-What is GitHub Desktop used for?
+You already created a GitHub account and installed GitHub Desktop. What connects the app to the account you will use for the course?
 
 Answerlist
 ----------
-* Hosting repositories in the cloud
-* A graphical client to work with Git and GitHub
-* Writing and running R code
-* Automatically syncing files without commits
+* Sign in to GitHub only in a browser, then leave GitHub Desktop signed out.
+* Create a second account for GitHub Desktop.
+* Open GitHub Desktop and sign in with the GitHub account you created.
+* Install Git again after creating your account.
 
 Solution
 ========
-GitHub Desktop is a graphical client that lets you commit, pull, and push without the command line.
+Sign in from GitHub Desktop using your existing GitHub account. This connects the app to that account so you can work with its repositories.
 
 Answerlist
 ----------
 * False
-* True
 * False
+* True
 * False
 
 Meta-information
 ================
 exname: GitHub Desktop
 extype: schoice
-exsolution: 0100
+exsolution: 0010

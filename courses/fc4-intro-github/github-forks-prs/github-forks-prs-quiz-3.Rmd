@@ -1,22 +1,22 @@
 Question
 ========
-What is a pull request (PR)?
+You pushed a README improvement to your fork. What lets the original project's maintainers see and decide whether to incorporate the change?
 
 Answerlist
 ----------
-* A request to merge your changes into another repository or branch
-* A way to delete a branch remotely
-* A method for downloading a repository without cloning
-* A tool for changing GitHub account settings
+* Clone the original repository again.
+* Open a pull request from your fork to the original repository.
+* Merge the change into the default branch of your own fork and stop there.
+* Pull the latest commits from the original repository into your fork.
 
 Solution
 ========
-A pull request asks the repository owner to merge your changes.
+A pull request shows your proposed changes to the original project. Maintainers can inspect the files, discuss the changes, and decide whether to merge them.
 
 Answerlist
 ----------
-* True
 * False
+* True
 * False
 * False
 
@@ -24,4 +24,4 @@ Meta-information
 ================
 exname: Pull request
 extype: schoice
-exsolution: 1000
+exsolution: 0100

@@ -5,7 +5,7 @@ subtitle: ""
 
 
 ::: {.course-content}
-# Course content
+## Course content
 
 - [Introduction to AI tools](./ai-llm-introduction/ai-llm-introduction.qmd)
 - [Setting up AI tools](./ai-tools-setup/ai-tools-setup.qmd)

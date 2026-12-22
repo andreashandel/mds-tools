@@ -1,27 +1,27 @@
 Question
 ========
-What must happen before you can push changes to GitHub?
+You edited and saved your README. GitHub Desktop shows the file under Changes. How do you make that edit appear on GitHub?
 
 Answerlist
 ----------
-* You must open a pull request
-* You must rename the repository
-* You must commit your changes locally
-* You must fork the repository
+* Click Push before making a commit.
+* Fetch and wait for the saved file to appear online.
+* Make a local commit and refresh the GitHub page without pushing.
+* Include the change in a commit, then push that commit.
 
 Solution
 ========
-Pushing sends committed changes to GitHub, so you need a local commit first.
+Saving updates the file on your computer. A commit records the selected change in the local repository. Pushing sends that commit to GitHub.
 
 Answerlist
 ----------
 * False
 * False
-* True
 * False
+* True
 
 Meta-information
 ================
 exname: Commit before push
 extype: schoice
-exsolution: 0010
+exsolution: 0001

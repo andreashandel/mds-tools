@@ -1,27 +1,27 @@
 Question
 ========
-What does a force push do?
+You and a collaborator edited the same sentence differently. You get a merge conflict and want to retain useful parts of both edits. What should you do?
 
 Answerlist
 ----------
-* Adds a new collaborator to the repository
-* Overwrites the remote repository with your local version
-* Creates a new branch for you automatically
-* Fixes merge conflicts without changes
+* Discard your local edit and keep only the remote sentence.
+* Accept your local sentence as the only version.
+* Push your local commit again and expect the conflict to clear.
+* Compare the two versions and edit the sentence to keep the intended parts of both.
 
 Solution
 ========
-Force push replaces the remote state with your local state and can destroy others' changes.
+Resolving a conflict manually lets you decide what the combined result should say. Review both versions, then save the final wording that preserves the changes you want.
 
 Answerlist
 ----------
 * False
+* False
+* False
 * True
-* False
-* False
 
 Meta-information
 ================
-exname: Force push
+exname: Merge conflict
 extype: schoice
-exsolution: 0100
+exsolution: 0001
