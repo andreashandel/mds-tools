@@ -32,16 +32,6 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 <!-- end unit-video div -->
 
 <!--
-::: {.unit-slides}
-## Slides
-
-View the slide deck for this unit: [Slides](quarto-install-setup-slides.qmd){target="_blank" rel="noopener"}
-
-:::
--->
-<!-- end unit-slides div -->
-
-<!--
 ::: {.unit-transcript}
 ## Text and audio transcripts
 
@@ -66,7 +56,7 @@ Positron comes with a built-in version of Quarto. It's still a good idea to inst
 
 ### Testing Quarto {#testingusing-quarto}
 
-Quarto has a command-line interface. In this course, you will mostly use Quarto from inside Positron, either by clicking buttons or using the built-in terminal.
+Quarto has a command-line interface. In this course, you will mostly use Quarto from inside Positron, either by clicking buttons or using the built-in **Terminal**.
 
 But it's good to know that you can get to and use Quarto outside of Positron. To test it, open Command Prompt or Terminal on Windows, or Terminal on a Mac. Type the following command at the prompt.
 
@@ -74,7 +64,7 @@ But it's good to know that you can get to and use Quarto outside of Positron. To
 quarto --version
 ```
 
-The command prints the Quarto version that the terminal is using.
+The command prints the Quarto version that the **Terminal** is using.
 
 To list the available commands, enter the following.
 
@@ -87,13 +77,13 @@ Though to be honest, what you get is not that informative. It's just a quick way
 
 ### Quarto configuration
 
-Quarto interacts with a lot of other tools. Not all are needed, depending on what you want to do. To check which tools are available, run this command in the terminal.
+Quarto interacts with a lot of other tools. Not all are needed, depending on what you want to do. To check which tools are available, run this command in the **Terminal**.
 
 ```bash
 quarto check
 ```
 
-You will likely want to turn some Quarto documents into `pdf` files at some point. To create PDF documents, you will need a TeX distribution. Quarto recommends TinyTeX. You can install it by typing the following command in the terminal.
+You will likely want to turn some Quarto documents into `pdf` files at some point. To create PDF documents, you will need a TeX distribution. Quarto recommends TinyTeX. You can install it by typing the following command in the **Terminal**.
 
 ```bash
 quarto install tinytex
@@ -117,7 +107,7 @@ In this unit, you learned how to install Quarto and perform initial setup tasks.
 ::: {.unit-resources}
 ## Further resources
 
-The [Official Quarto website](https://quarto.org) has extensive documentation and tutorials.
+The [Quarto website](https://quarto.org) has extensive documentation and tutorials.
 
 ::: 
 <!-- end unit-resources div -->

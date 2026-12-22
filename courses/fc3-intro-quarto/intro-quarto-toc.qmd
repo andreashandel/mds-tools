@@ -5,7 +5,7 @@ subtitle: ""
 
 
 ::: {.course-content}
-# Course content
+## Course content
 
 - [Quarto overview](quarto-introduction/quarto-introduction.qmd)
 - [Quarto installation and setup](quarto-install-setup/quarto-install-setup.qmd)

@@ -13,8 +13,8 @@ This unit introduces presentations, websites, and other projects you can create 
 ::: {.unit-goals}
 ## Goals
 
-- Be familiar with Quarto use for presentations.
-- Be aware that one can create websites with Quarto.
+- Create and render a short Reveal.js presentation.
+- Identify the files used to build a Quarto website.
 
 ::: 
 <!-- end unit-goals div -->
@@ -32,16 +32,6 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 <!-- end unit-video div -->
 
 <!--
-::: {.unit-slides}
-## Slides
-
-View the slide deck for this unit: [Slides](quarto-beyond-basics-slides.qmd){target="_blank" rel="noopener"}
-
-:::
--->
-<!-- end unit-slides div -->
-
-<!--
 ::: {.unit-transcript}
 ## Text and audio transcripts
 
@@ -56,22 +46,34 @@ Read the text transcript: [Text transcript](quarto-beyond-basics-transcript.md)
 
 ### Quarto for presentations
 
-Quarto can also be used to create presentations. Quarto supports multiple presentation formats, including HTML-based presentations using frameworks like Reveal.js, PowerPoint output, and Beamer for PDF presentations. In general, unless you need a specific format, we recommend using `revealjs`.
+Quarto can create HTML presentations with Reveal.js, PowerPoint presentations, and PDF presentations with Beamer. Try Reveal.js to create slides you can open in a web browser.
 
-To create a presentation, you start with a Quarto document (`.qmd`) and specify the presentation format in the YAML front matter. For a Reveal.js presentation, use this YAML front matter.
+Create a file named `first-slides.qmd` and paste in the example below. The YAML front matter sets the presentation title and format. Each level-two heading (`##`) starts a new slide.
 
-```yaml
+```markdown
 ---
-title: "My Presentation"
-author: "Your Name"
+title: "My first Quarto presentation"
 format: revealjs
 ---
+
+## What is Quarto?
+
+Quarto combines text and code in a single source document.
+
+## What can Quarto create?
+
+- Documents
+- Presentations
+- Websites
 ```
 
+Save the file. In the Positron **Terminal**, run this command from the folder where you saved it.
 
-You can then add content to the slides in basically the same way as you do for other Quarto documents. This allows you to easily reuse materials.
+```bash
+quarto render first-slides.qmd
+```
 
-
+Open `first-slides.html` in a web browser. You should see the title slide followed by two content slides. Use the arrow keys to move between slides.
 
 
 ### Quarto for websites
@@ -124,7 +126,7 @@ exams2forms::exams2forms(file = quizzes, title = 'quarto-beyond-basics-quiz')
 
 ::: {.unit-exercise}
 ## Practice
-* Create a simple presentation using Quarto. Experiment with different slide layouts, themes, and transitions. For instructions, see the [presentation section on the Quarto website](https://quarto.org/docs/presentations/).
+* Add a third content slide to `first-slides.qmd`, render it again, and verify that you can advance to the new slide. Then try a different theme from the [Reveal.js themes guide](https://quarto.org/docs/presentations/revealjs/themes.html).
 * Follow [these instructions on the Quarto website](https://quarto.org/docs/books/) to create a simple book project using Quarto. Add multiple chapters and customize the book's appearance.
 
 ::: 

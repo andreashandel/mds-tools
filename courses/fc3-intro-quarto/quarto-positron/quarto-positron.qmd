@@ -31,16 +31,6 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 <!-- end unit-video div -->
 
 <!--
-::: {.unit-slides}
-## Slides
-
-View the slide deck for this unit: [Slides](quarto-positron-slides.qmd){target="_blank" rel="noopener"}
-
-:::
--->
-<!-- end unit-slides div -->
-
-<!--
 ::: {.unit-transcript}
 ## Text and audio transcripts
 
@@ -101,7 +91,7 @@ If you do switch back and forth, you might notice that sometimes the formatting 
 
 ### Rendering
 
-Once you have written your document and want to see the result, you can render it. Rendering is the name used by Quarto for turning your source document(s) (your `.qmd` files) into some other output, such as HTML, PDF, or Word. The easiest way to do this is to click the **Preview** button at the top left of the editor window. Positron will execute the `quarto preview` command in the terminal (go there to see it). This both renders the document and opens the resulting file either in Positron’s **Viewer** or in your default software (e.g. a browser for HTML output or Microsoft Word for Word documents).
+Once you have written your document and want to see the result, you can render it. Rendering is the name used by Quarto for turning your source document(s) (your `.qmd` files) into some other output, such as HTML, PDF, or Word. The easiest way to do this is to click the **Preview** button at the top left of the editor window. Positron will execute the `quarto preview` command in the **Terminal**. This both renders the document and opens the resulting file either in Positron’s **Viewer** or in your default software (e.g. a browser for HTML output or Microsoft Word for Word documents).
 
 Try this now. Click the **Preview** button. You should see the rendered document appear either in the **Viewer** or in your web browser.
 
@@ -111,7 +101,7 @@ During rendering, the R code will be executed. You therefore need to have R inst
 
 While it is convenient to press the **Preview** button in Positron, it's good to know and be able to run Quarto directly. Let's say you don't want the preview and instead just render the file, i.e. create the output file (here HTML) without opening it.
 
-You can do this by running Quarto through the terminal. Go to the terminal. It might still be busy from showing the preview. If the terminal still shows `Listening on …`, press **Ctrl+C** to stop it. You should then see the prompt, which ends with the `>` symbol. Now type the following command:
+You can do this by running Quarto in the **Terminal**. It might still be busy from showing the preview. If the **Terminal** still shows `Listening on …`, press **Ctrl+C** to stop it. You should then see the prompt, which ends with the `>` symbol. Now type the following command:
 
 ```bash
 quarto render name-of-file.qmd
@@ -128,7 +118,7 @@ Positron comes with the Quarto extension pre-installed, providing seamless integ
 
 ### Debugging and troubleshooting
 
-If you encounter issues when using Quarto, you will usually see an error message in the **Terminal** pane that explains what might be going wrong. Quite often, rendering fails if links are broken, code doesn't run properly, or the YAML block is not properly formatted.
+If you encounter issues when using Quarto, you will usually see an error message in the **Terminal** pane that explains what might be going wrong. Quite often, rendering fails if links are broken, code doesn't run properly, or the YAML front matter is not properly formatted.
 
 ::: 
 <!-- end unit-reading div -->

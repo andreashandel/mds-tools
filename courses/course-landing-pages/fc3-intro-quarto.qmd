@@ -4,20 +4,20 @@ subtitle: ""
 ---
 
 ::: {.course-overview}
-# Course overview
+## Course overview
 
-This short course provides a basic introduction to Quarto. The goal is to get up and running, so that you can create simple Quarto documents. More on-the-fly learning will be needed as you start using Quarto more intensively.
+Learn to create and render Quarto documents that combine text and R code. You will also see how Quarto can create presentations and websites.
 
 
 :::
 
 
 ::: {.course-goals}
-# Course goals
+## Course goals
 
-* Understand what Quarto is.
-* Be able to create basic documents using Quarto.
-* Be familiar with sources that you can use to learn more.
+* Identify the parts of a Quarto document.
+* Create a document with Markdown and R code and render it to HTML or Word.
+* Find Quarto examples and documentation for your next project.
 
 
 
@@ -27,7 +27,7 @@ This short course provides a basic introduction to Quarto. The goal is to get up
 
 <!--
 ::: {.course-stats}
-# Course stats
+## Course stats
 
 - N videos (X minutes)
 - N modules, M units
@@ -39,7 +39,7 @@ This short course provides a basic introduction to Quarto. The goal is to get up
 
 
 ::: {.course-prerequisites}
-# Course prerequisites
+## Course prerequisites
 
 * We assume you have Positron up and running and can use it at the level covered in *A brief introduction to Positron*.
 * We further assume that you have R installed and can use it at the level covered in *A brief introduction to R*.
@@ -49,7 +49,7 @@ This short course provides a basic introduction to Quarto. The goal is to get up
 
 
 ::: {.course-content}
-# Course content
+## Course content
 
 - Quarto overview
 - Quarto installation and setup
@@ -63,7 +63,7 @@ This short course provides a basic introduction to Quarto. The goal is to get up
 
 
 ::: {.course-getstarted}
-# Get started
+## Get started
 
 [View the course units](/courses/fc3-intro-quarto/intro-quarto-toc.qmd)
 

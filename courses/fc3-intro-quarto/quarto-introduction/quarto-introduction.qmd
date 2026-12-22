@@ -34,16 +34,6 @@ Watch the unit video on YouTube: [YouTube video](https://www.youtube.com/watch?v
 <!-- end unit-video div -->
 
 <!--
-::: {.unit-slides}
-## Slides
-
-View the slide deck for this unit: [Slides](quarto-introduction-slides.qmd){target="_blank" rel="noopener"}
-
-:::
--->
-<!-- end unit-slides div -->
-
-<!--
 ::: {.unit-transcript}
 ## Text and audio transcripts
 
