@@ -129,17 +129,15 @@ Save the file and select **Source R File**. The **Console** reports a syntax err
 Restore the opening parenthesis, save the script, and run it again. The line plot should appear in **Plots**.
 
 
-### Code formatting
+### Syntax highlighting and code formatting
 
-Positron gives you syntax highlighting, which is very useful for reading and writing code. For instance it makes it much easier to ensure that for every open `(` or `{` you have a matching `)` or `}`. Another nice feature of Positron is that it comes pre-configured with the Air formatter which automatically formats code in a way that makes it easier to read. In general, whenever you save your file, it will reformat whatever you wrote to make it follow a certain structure. If you are an advanced coder and/or have your own style, maybe you don't want this extra help. But it's very useful for novice coders, it really makes code easier to read.
+Positron gives you syntax highlighting, which is very useful for reading and writing code. For instance it makes it much easier to see that for every open `(` or `{` you have a matching `)` or `}`. Another nice feature of Positron is that it comes with the Air formatter which can format your code in a way that makes it easier to read.
+
 
 
 ### More features
 
 There are a lot more features built into Positron that make working with R easier. If you are an RStudio user, you might likely find most - but not all - of the features you are used to. Positron is still fairly new, so not all features are there yet. 
-
-
-
 
 
 

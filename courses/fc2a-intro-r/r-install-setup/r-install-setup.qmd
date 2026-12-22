@@ -58,10 +58,6 @@ Download R for free from the [R website](https://www.r-project.org/). Choose the
 
 You might be asked some questions during the install process. It is safe to always go with the defaults, unless you know you need something different. 
 
-::: {.note}
-While Positron comes with R included, it's still a good idea to install a separate version of R on your system. This allows you to use R outside of Positron as well, and it also allows AI tools to access R. If the version of R included with Positron does not fully match your stand-alone one, that's generally not a problem. It can become an issue with packages, you might have to install them for each R session. It's generally best to point Positron to your stand-alone R installation.
-:::
-
 
 ### Setup
 

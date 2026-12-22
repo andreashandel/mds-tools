@@ -64,9 +64,6 @@ Several programming languages are popular in data science, including R, Python, 
 
 R is a programming language and software environment specifically designed for statistical computing and graphics. It was created in the early 1990s by Ross Ihaka and Robert Gentleman at the University of Auckland in New Zealand. R has since become one of the most widely used languages for data analysis, statistical modeling, and data visualization.
 
-
-### R strengths and weaknesses
-
 Like every programming language, R has its advantages and disadvantages. Feel free to do a web search on that topic, and you will encounter tons of people with tons of opinions. Some of the features that are useful to us are:
 
 -   R is free, open source, and cross-platform.

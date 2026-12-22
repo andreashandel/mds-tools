@@ -71,44 +71,43 @@ You will always use packages when you do modeling and data science work in R, th
 
 ### Installing and loading R packages
 
-There are tens of thousands of packages available, some big, some small, some well documented, some not. We'll be using many different packages in this course. Of course, you are free to install and use any package you come across for any of the assignments.
-
-The "official" place for packages is the [CRAN website](https://cran.r-project.org/web/packages/available_packages_by_name.html). To install a package from CRAN, go to the `>` prompt in the R Console and type `install.packages("PACKAGENAME")`. Often, a package needs other packages to work (called dependencies), and they are installed automatically. It usually doesn't matter if you use a single or double quotation mark around the name of the package. Note that R cares about capitalization, so you need to get the upper and lower case exactly right. Otherwise, it won't work.
-
+There are tens of thousands of packages available, some big, some small, some well documented, some not. The "official" place for packages is the [CRAN website](https://cran.r-project.org/web/packages/available_packages_by_name.html). To install a package from CRAN, go to the `>` prompt in the R Console and type `install.packages("PACKAGENAME")`. Often, a package needs other packages to work (called dependencies), and they are installed automatically. It usually doesn't matter if you use a single or double quotation mark around the name of the package. Note that R cares about capitalization, so you need to get the upper and lower case exactly right. Otherwise, it won't work.
 
 Try installing a package yourself. Open a workspace/project in Positron. Then run the following at the `>` prompt.
 
 **R Console**
 
 ```r
-install.packages("DSAIRM")
+install.packages("dplyr")
 ```
 
-This installs a package that gives you access to various infectious disease within-host simulation/QSP models. We won't do anything with that package, we just installed it for practice. If you want to learn more, take a look at the [package website](https://ahgroup.github.io/DSAIRM/).
+This installs one of the core packages of the `tidyverse` which you'll likely be using a lot to process data. Notice that this will also install other packages that are being used by `dplyr`. 
 
 If this is the first time you are installing packages, you'll see that a lot of other packages are installed, too. You might get a message about *Installing from source packages that need compilation*. You should generally say **No** to this. If you are on a Windows computer, compilation requires you to have [Rtools installed](https://cran.r-project.org/bin/windows/Rtools/). It's not a bad idea to install Rtools (if you do, make sure you pick the version that matches your `R` version.) But even then, or if you use a Mac or Linux (which have the equivalent of Rtools already pre-installed) sometimes the compilation doesn't work. So if you have a choice, say **No**. (On some Mac/Linux setups, things happen automatically, then just let it run.)
 
-To see which packages are needed by a specific package, e.g. `DSAIRM`, and thus are being installed if not present, type `tools::package_dependencies("DSAIRM")` into the R console. Of course it can be that those packages depend on other packages, so you end up installing even more. At some point, you'll have the most common packages all installed and installing new packages will lead to less overall installing. The package install process generally works well.
+To see which packages are needed by a specific package, e.g. `dplyr`, and thus are being installed if not present, type `tools::package_dependencies("dplyr")` into the R console. Of course it can be that those packages depend on other packages, so you end up installing even more. At some point, you'll have the most common packages all installed and installing new packages will lead to less overall installing. The package install process generally works well.
 
-It is very common these days for packages to be developed on GitHub. It is possible to install packages from GitHub directly. Those usually contain the latest version of the package, with features that might not be available yet on the CRAN website. Sometimes, in early development stages, a package is only on GitHub until the developer(s) feel it's good enough for CRAN submission. So installing from GitHub gives you the latest. The downside is that packages under development can often be buggy and not working right. To install packages from GitHub, you need to install the `remotes` package and then use the `install_github` function. You don't need to do that now, but you will be asked to do it in the exercise.
+It is very common these days for packages to be developed on GitHub. It is possible to install packages from GitHub directly. Those usually contain the latest version of the package, with features that might not be available yet on the CRAN website. Sometimes, in early development stages, a package is only on GitHub until the developer(s) feel it's good enough for CRAN submission. So installing from GitHub gives you the latest. The downside is that packages under development can often be buggy and not working right. To install packages from GitHub, you need to install the `remotes` package and then use the `install_github` function. 
 
-You only need to install a package once, unless you upgrade/re-install R. Once installed, you still need to load the package before you can use it. That has to happen every time you start a new R session. You do that using the `library()` command (an alternative is `require()` but `library()` is recommended). For instance to load the package you just installed, type
+
+### Using R packages
+
+You only need to install a package once, unless you upgrade/re-install R. Once installed, you can use the functions inside the package. There are two main ways of doing so. In the first way, you can use the `::` operator to access a function inside a package. For instance, the `dplyr` package contains a function called `filter()`. To use it, you can type 
+
+```r
+dplyr::filter()
+```
+This is a good approach for coding since it shows explicitly that you are using the function from the `dplyr` package. It also avoids potential conflicts with functions of the same name in other packages. However, it can be cumbersome to type the package name every time you want to use a function from that package.
+
+An alternative is to load the package into your R session. Then you can use the functions inside the package without having to type the package name every time. The best idea is to load the packages you need for your project in a single place at the beginning of your coding pipeline. This way, it is easily obvious which packages someone needs to use your code. Package loading has to happen every time you start a new R session. You do that using the `library()` command (an alternative is `require()` but `library()` is recommended). For instance to load the package you just installed, type
 
 **R Console**
 
 ```r
-library(DSAIRM)
+library(dplyr)
 ```
 
-You should see a short message on the screen. Some packages show messages when you load them, and others don't. In this case, the package tells you how to start it. Try it briefly, by typing the code below into the R console
-
-**R Console**
-
-```r
-dsairmmenu()
-```
-
-Hopefully, a menu should open either inside Positron or an external browser. If the former happens, you can open it in your browser by clicking the pop-out symbol in the upper right corner that says "Open the current URL in the default browser". You can use this R package to explore different infectious disease models/apps. Explore for as long or as short as you like, then exit the app. You will have to go back to the R console to see a goodbye message from the package.
+You will see a few messages show up, including telling you that the `filter` function from the stats package (one of the core packages that comes with base R) is being masked by the `filter` function from the `dplyr` package. This means when you now type `filter()`, it will use the one from `dplyr` instead of the one from `stats`. To get the function `filter()` from the sdtats package, you would now need to use the colon notation `stats::filter()`. This is a good example of why it is often better to use the `::` notation instead of loading packages. But in practice, you will often load packages and then just use the functions without the package name.
 
 
 And this concludes our very quick introduction to R packages. You'll use a lot of them, so you'll get used to them rather quickly.
@@ -160,7 +159,7 @@ exams2forms::exams2forms(file = quizzes, title = 'r-packages-quiz')
 * Install a small package from CRAN (e.g., `glue`) with `install.packages()` and load it with `library()`.
 * Read the help page for one function in that package and run its simplest example.
 * Uninstall a package you no longer need with `remove.packages()` to see the full install/remove cycle.
-* Find a package on GitHub, read its README to assess quality/maintenance, and decide whether you would trust it for a project.
+* Find a package on GitHub, read its README to assess quality/maintenance, and decide whether you would trust it for a project. Then install the package from GitHub.
 
 :::
 <!-- end unit-exercise div -->
