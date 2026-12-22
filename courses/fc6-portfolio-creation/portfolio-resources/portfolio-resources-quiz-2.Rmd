@@ -1,27 +1,27 @@
 Question
 ========
-Which hosting alternative to GitHub Pages is mentioned?
+You want to keep using Quarto but explore hosting the portfolio outside GitHub Pages. Which resource in the reading would you use to learn that workflow?
 
 Answerlist
 ----------
-* Netlify
-* Heroku
-* AWS Elastic Beanstalk
-* Azure App Service
+* The Quarto Gallery, to compare layouts.
+* The *R for Data Science* book, to learn how to write analyses.
+* The Quarto guide to publishing on Netlify.
+* The GitHub repository for a portfolio, to inspect its source pages.
 
 Solution
 ========
-Netlify is mentioned as an alternative hosting option.
+The Quarto Netlify guide explains how to publish a Quarto site to that alternative host. The other resources help with design, content, or understanding source files.
 
 Answerlist
 ----------
+* False
+* False
 * True
-* False
-* False
 * False
 
 Meta-information
 ================
-exname: Netlify hosting
+exname: Explore another host
 extype: schoice
-exsolution: 1000
+exsolution: 0010

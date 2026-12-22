@@ -1,11 +1,11 @@
 ---
 title: Creating an online portfolio
 subtitle: ""
+toc: false
 ---
 
 ::: {.course-content}
 ## Course content
-
 
 - [Introduction to online portfolios](./portfolio-introduction/portfolio-introduction.qmd)
 - [Building a portfolio website](./portfolio-creation/portfolio-creation.qmd)

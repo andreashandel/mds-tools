@@ -1,17 +1,17 @@
 Question
 ========
-What is an online portfolio in this course?
+A job application mentions that you can use R for data visualization. What could a portfolio add?
 
 Answerlist
 ----------
-* A private backup of your files stored on a hard drive
-* An organized collection of work that showcases your skills and experience
-* A list of websites you like to read
-* A single résumé file uploaded to GitHub
+* A second copy of the résumé with the same list of skills.
+* A link to a visualization you created, with enough context to show what you did.
+* A general list of tools that does not link to your work.
+* A link to a visualization tutorial written by someone else.
 
 Solution
 ========
-A portfolio is a curated collection of work that demonstrates skills and experience.
+A portfolio gives the reader an example of your work. It can show what you did with a skill that you had room to name only briefly in the application.
 
 Answerlist
 ----------
@@ -22,6 +22,6 @@ Answerlist
 
 Meta-information
 ================
-exname: Portfolio definition
+exname: Show evidence of a skill
 extype: schoice
 exsolution: 0100

@@ -1,27 +1,27 @@
 Question
 ========
-Why include a portfolio link in job applications?
+A colleague wants to recommend you as a speaker and asks whether you have worked on a particular topic. What purpose could your portfolio serve?
 
 Answerlist
 ----------
-* It replaces the need for a résumé
-* It guarantees a job offer
-* It lets you demonstrate skills beyond short application materials
-* It automatically verifies your credentials
+* Provide a page with your contact details and leave the question about your experience unanswered.
+* Store your project files privately as a backup.
+* Repeat your job titles without showing anything about the topic.
+* Give the colleague examples of your work to share with the organizer.
 
 Solution
 ========
-A portfolio provides detailed evidence of skills that a short résumé cannot show.
+A public portfolio makes relevant work easier to find and share. It can help people see what you know even when you are not applying for a job.
 
 Answerlist
 ----------
 * False
 * False
-* True
 * False
+* True
 
 Meta-information
 ================
-exname: Portfolio for jobs
+exname: Share work beyond a job search
 extype: schoice
-exsolution: 0010
+exsolution: 0001

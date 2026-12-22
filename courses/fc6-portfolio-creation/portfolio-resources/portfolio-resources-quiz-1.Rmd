@@ -1,17 +1,17 @@
 Question
 ========
-Where can you browse examples of Quarto websites for inspiration?
+You want to compare how several people organize project pages before revising your own portfolio. Which resource from the reading best fits that goal?
 
 Answerlist
 ----------
-* The GitHub Marketplace
-* The Quarto Gallery
-* The CRAN Task Views
-* The Git documentation site
+* The Quarto books reference, which explains how to structure a book.
+* The Quarto Gallery, where you can browse finished examples.
+* The Quarto Netlify guide, which explains how to configure a deployment.
+* A single publishing walkthrough, which shows the steps for one site.
 
 Solution
 ========
-The Quarto Gallery showcases example sites created with Quarto.
+The Quarto Gallery lets you compare actual sites and collect ideas about how they present their content.
 
 Answerlist
 ----------
@@ -22,6 +22,6 @@ Answerlist
 
 Meta-information
 ================
-exname: Quarto Gallery
+exname: Find design examples
 extype: schoice
 exsolution: 0100

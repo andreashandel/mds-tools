@@ -1,27 +1,27 @@
 Question
 ========
-How do you publish the Quarto site with GitHub Pages in this setup?
+Your Pages site publishes from `main` and `/docs`. You pushed a change to `aboutme.qmd`, but you never rendered it. What should you do to publish the new text?
 
 Answerlist
 ----------
-* Enable Pages from the `gh-pages` branch only
-* Set Pages to serve from the `main` branch and `/docs` folder
-* Upload the site manually to github.io
-* Add a Netlify config file only
+* Render the site locally, then commit and push the updated files in `docs/`.
+* Refresh the browser and wait for Pages to render the source file.
+* Commit and push the same source change again without rendering.
+* Change the repository README to include the new text.
 
 Solution
 ========
-The site is published by serving the `/docs` folder from the main branch in GitHub Pages.
+In this setup, Quarto renders the site locally and GitHub Pages serves the output from `docs/`. The updated HTML has to reach GitHub before the published page can change.
 
 Answerlist
 ----------
-* False
 * True
+* False
 * False
 * False
 
 Meta-information
 ================
-exname: GitHub Pages setup
+exname: Publish a rendered update
 extype: schoice
-exsolution: 0100
+exsolution: 1000

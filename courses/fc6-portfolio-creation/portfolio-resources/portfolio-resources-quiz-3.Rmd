@@ -1,27 +1,27 @@
 Question
 ========
-What is one other portfolio-type product you can build with Quarto?
+You want a portfolio page that a reader can scan quickly, while still giving interested readers access to the code behind your results. Which arrangement fits the reading's suggestion?
 
 Answerlist
 ----------
-* A real-time multiplayer game
-* A desktop operating system
-* A book
-* A hardware device driver
+* Show the main results on a portfolio page and link to the project's GitHub repository.
+* Make the repository the entire portfolio and give readers no summary.
+* Display every script on the portfolio homepage.
+* Link to a general R reference without linking to the code for the project.
 
 Solution
 ========
-Quarto supports books, which can be another way to showcase work.
+A portfolio page can summarize what you did and what you found. A link to the project repository lets readers go deeper into the code and supporting materials.
 
 Answerlist
 ----------
-* False
-* False
 * True
+* False
+* False
 * False
 
 Meta-information
 ================
-exname: Quarto books
+exname: Combine portfolio and source
 extype: schoice
-exsolution: 0010
+exsolution: 1000

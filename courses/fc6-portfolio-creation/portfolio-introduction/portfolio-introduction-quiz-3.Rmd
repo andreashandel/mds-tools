@@ -1,27 +1,27 @@
 Question
 ========
-How can an online portfolio help even if you are not job hunting?
+You already have a personal website. How could you use it to showcase several projects?
 
 Answerlist
 ----------
-* It automatically files your taxes
-* It prevents all future merge conflicts
-* It gives you free GitHub Pro
-* It makes it easier for others to discover your work and contact you
+* Add a portfolio section that brings together examples of your work.
+* Add a single résumé PDF and rely on its list of skills alone.
+* Put a list of other people's project sites under your About page.
+* Create a second copy of your biography under a new domain.
 
 Solution
 ========
-A public portfolio helps others find your work and reach out about opportunities.
+A portfolio can be a section within a larger website. Its purpose is to organize examples that demonstrate your skills and experience.
 
 Answerlist
 ----------
-* False
-* False
-* False
 * True
+* False
+* False
+* False
 
 Meta-information
 ================
-exname: Portfolio visibility
+exname: Portfolio organization
 extype: schoice
-exsolution: 0001
+exsolution: 1000

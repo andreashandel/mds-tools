@@ -1,17 +1,17 @@
 Question
 ========
-Which repository template is used to start the portfolio project?
+You want to revise the welcome text on your portfolio homepage. Where should you make the change before rendering again?
 
 Answerlist
 ----------
-* A random empty repository
-* The Quarto source code repository
-* The `online-portfolio-template` on GitHub
-* A private template created on your local machine
+* In `docs/index.html`, the generated homepage.
+* In `README.md`, the introduction on the GitHub repository page.
+* In `index.qmd`, the Quarto source for the homepage.
+* In `_quarto.yml`, the project configuration file.
 
 Solution
 ========
-The unit uses the `online-portfolio-template` repository on GitHub.
+Quarto builds the homepage from `index.qmd`. Edit the source so the next render carries the change into `docs/index.html`.
 
 Answerlist
 ----------
@@ -22,6 +22,6 @@ Answerlist
 
 Meta-information
 ================
-exname: Portfolio template
+exname: Edit the source page
 extype: schoice
 exsolution: 0010

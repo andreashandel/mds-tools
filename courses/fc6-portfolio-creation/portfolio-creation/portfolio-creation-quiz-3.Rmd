@@ -1,17 +1,17 @@
 Question
 ========
-Where do you update the website title and repository URL for a Quarto site?
+Your homepage text is correct, but the website title in the navigation bar and the GitHub icon link still use the template values. Which file should you edit?
 
 Answerlist
 ----------
-* In the `README.md` file only
-* In a file named `aboutme.qmd`
-* In `styles.css`
-* In the `_quarto.yml` configuration file
+* `index.qmd`, because it contains the homepage text.
+* `README.md`, because GitHub shows it on the repository page.
+* `styles.css`, because it controls the site's appearance.
+* `_quarto.yml`, because it controls the website title and navigation links.
 
 Solution
 ========
-The site title and repository URL are configured in _quarto.yml.
+The website title and navbar link are site-wide settings. Edit them in `_quarto.yml` and render the site to apply them to the pages.
 
 Answerlist
 ----------
@@ -22,6 +22,6 @@ Answerlist
 
 Meta-information
 ================
-exname: Quarto config file
+exname: Site configuration
 extype: schoice
 exsolution: 0001

@@ -53,26 +53,26 @@ Read the text transcript: [Text transcript](portfolio-introduction-transcript.md
 
 ### Introduction
 
-In our context, a portfolio is an organized collection of work that showcases skills and experience. Since the work is generally code, text and other digital content, you can easily place your portfolio online.
+In our context, a portfolio is an organized collection of work that showcases skills and experience. Since the work is generally code, text, and other digital content, you can easily place your portfolio online.
 
 
 
-### Why have a portfolio
+### Why have a portfolio?
 
 It is useful to showcase your skills for several reasons.
 
 If you are looking for a new job, the application materials you submit, such as a cover letter and a CV or résumé, generally need to be fairly short. You can mention specific skills in those documents, but you can't really demonstrate them. Add a link to your portfolio in your application materials so interested readers can see examples of your work.
 
-Even if you are not looking for a new job, having your work and skills out there is a good way of having potential opportunities come your way. Say someone is looking for a speaker/presenter for an event who could talk about a particular topic. They might ask colleagues for recommendations, or search online. If you have work online that shows that you are proficient in that topic, you might be contacted.
+Even if you are not looking for a new job, having your work and skills out there is a good way of having potential opportunities come your way. Say someone is looking for a speaker for an event who could talk about a particular topic. They might ask colleagues for recommendations, or search online. If you have work online that shows that you are proficient in that topic, you might be contacted.
 
 A more altruistic reason is that if you have knowledge in a certain area, sharing it publicly can potentially help others learn from you. Just think of the many times you looked for and found some useful information online. You can be the provider of such information too!
 
 
 ### How to make a portfolio
 
-An online portfolio is basically a website. This could be a stand-alone page, or it could be part of your main site (if you have a personal website). Any tool that allows you to make online content and place it on a server can work. There are many free tools. WordPress is a very common platform. 
+An online portfolio is basically a website. This could be a standalone page, or it could be part of your main site (if you have a personal website). Any tool that allows you to make online content and place it on a server can work. There are many free tools. WordPress is a very common platform.
 
-We like using Quarto and Git/GitHub. In the following unit, we will show you how to create a portfolio using these tools.
+We like using Quarto, Git, and GitHub. In the following unit, we will show you how to create a portfolio using these tools.
 
 ::: 
 <!-- end unit-reading div -->
@@ -88,7 +88,7 @@ In this unit, we covered the basics of a portfolio, what it is and why you shoul
 ::: {.unit-resources}
 ## Further resources
 
-* [The Tufts University Career Center on Portfolios](https://careers.tufts.edu/resources/what-is-an-online-portfolio/) has a few more thoughts on why having a portfolio is a good idea and some tips to consider.
+* [The Tufts University Career Center’s guide to portfolios](https://careers.tufts.edu/resources/what-is-an-online-portfolio/) has a few more thoughts on why having a portfolio is a good idea and some tips to consider.
 
 * [This GitHub repository and presentation](https://github.com/deepshamenghani/Portfolio_with_Quarto_ppt) by Deepsha Menghani provides a nice overview of creating a portfolio with Quarto.
 
@@ -114,7 +114,7 @@ exams2forms::exams2forms(file = quizzes, title = 'portfolio-introduction-quiz')
 
 ## Practice
 * Look around online to find a few personal webpages that showcase products a person created.
-* For a very nice example - just don't get intimidated by it 😁 - check out [Andrew Heiss](https://www.andrewheiss.com/).
+* For a more extensive example, explore [Andrew Heiss’s website](https://www.andrewheiss.com/).
 
 :::
 <!-- end unit-exercise div -->

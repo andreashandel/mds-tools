@@ -82,7 +82,7 @@ You will likely get an error message during rendering, telling you about missing
 
 The `index.qmd` file is the main landing page for your website. Change the text however you want to. What you are writing here is Markdown, so now would be a good time to check out some of the Markdown resources and play with them. The [Markdown basics](https://quarto.org/docs/authoring/markdown-basics.html) section of the Quarto guide might be helpful - or any of the other many Markdown resources available online.
 
-Also recall that you can switch between **Source** and **Visual** view in the editor by clicking on those buttons at the top of the editor window. It’s a good idea to switch back and forth to learn how certain graphical elements look in plain text formatting. You’ll likely be using a mix of visual and source view a lot.
+Also recall that you can switch between **Source** and **Visual** modes in the editor by clicking on those buttons at the top of the editor window. It’s a good idea to switch back and forth to learn how certain graphical elements look in plain text formatting. You’ll likely be using a mix of **Visual** and **Source** modes a lot.
 
 Next, open `aboutme.qmd` and write some text introducing yourself, as follows:
 
@@ -102,7 +102,7 @@ This portfolio website and everything you put on it is public. So don’t put an
 
 ### Website configuration
 
-For Quarto, a lot of the look/feel and structure of a website is controlled in what's called a YAML file (it has the ending `.yml`). YAML stands for "YAML Ain't Markup Language". Now that you learned this, you can immediately forget it again since it's not important 😁.
+For Quarto, a lot of the appearance and structure of a website is controlled in what's called a YAML file (it has the ending `.yml`). YAML stands for "YAML Ain't Markup Language". Now that you learned this, you can immediately forget it again since it's not important 😁.
 
 YAML is a text-based format that is used to store configuration information. The main one for a Quarto project like a website is called `_quarto.yml`. It's just a text file that is formatted in a specific way. Open it. You'll see that it contains a bunch of information about the website, including the title, the menu structure, and some styling information.
 
@@ -112,7 +112,7 @@ Make the following changes:
 
 -   Replace the `URL-TO-THIS-REPOSITORY-HERE` placeholder text with the GitHub URL of the repository you created (it should be something like `https://github.com/githubusername/FirstnameLastname-portfolio`).
 
--   It is possible to change the look of your website. Full styling requires some knowledge of CSS/HTML. We won't get into this. But we'll explore a quick way to change the look. Replace `theme` with a different one. [Many themes are available](https://quarto.org/docs/output-formats/html-themes.html). Try some, see how things change. You can also change the highlight scheme. For further styling, you can put custom CSS code into the `styles.css` file. We won't do this here, but feel free to explore on your own. There are lots of examples available online that you can use as a starting point.
+-   It is possible to change the look of your website. Full styling requires some knowledge of CSS/HTML. We won't get into this. But we'll explore a quick way to change the look. Change the value of `theme` to try one of the [available themes](https://quarto.org/docs/output-formats/html-themes.html). Use `highlight-style` to change syntax highlighting for code blocks. For further styling, you can put custom CSS code into the `styles.css` file. We won't do this here, but feel free to explore on your own. There are lots of examples available online that you can use as a starting point.
 
 ::: warning
 YAML (which is the format of `_quarto.yml`) is VERY finicky when it comes to formatting. You need to have the correct indentation. If you ever change a YAML file and you get a weird error message when trying to rebuild your website, it's likely because some minor formatting is wrong, e.g. a line is indented by too few or too many spaces. Just keep that in mind. Positron usually gives you a warning in the **Problems** tab.
@@ -121,20 +121,27 @@ YAML (which is the format of `_quarto.yml`) is VERY finicky when it comes to for
 
 ### Sending updates to GitHub
 
-Once you are happy with your updates, or if you want to take a break, make sure to commit and push your updates to your remote repository on GitHub.
+To publish your changes, follow this sequence from the portfolio project folder.
+
+1. Save your edits to the source files.
+2. Run `quarto render` in the Positron **Terminal** to rebuild `docs/`.
+3. In GitHub Desktop, review the changes to the source files and the generated files in `docs/`.
+4. Commit both sets of changes and click **Push origin**. Then check that `docs/index.html` and `docs/.nojekyll` are present on GitHub on the `main` branch.
+
+GitHub Pages serves the rendered files from `docs/` in this setup. Follow the same sequence each time you update the site.
 
 
 ### Making the website public
 
-So far, we just have a GitHub repository on your computer and on GitHub that contains the files for your website. When you render the website locally, it is created by Quarto and placed into the `docs` folder. This is what you see when you do the preview in the Viewer window or the browser.
+So far, we just have a GitHub repository on your computer and on GitHub that contains the files for your website. When you render the website locally, it is created by Quarto and placed into the `docs` folder. The **Viewer** and browser previews show the rendered site.
 
 But the website itself is not yet publicly hosted. This is where GitHub has a very convenient feature that makes this very easy. It allows you to turn your repository into a public website with its **GitHub Pages** feature. To turn on GitHub Pages, go to your repository on GitHub. At the top of the website for your repository, you should see **Settings**. Choose **Settings → Pages**. Under **Branch**, select `main` and `/docs`, then click **Save**.
 
-This should now have turned on your website. GitHub is now taking everything inside the `docs` folder, which was created by Quarto when you rendered the website, and is now hosting it as a public website.
+This should now have turned on your website. GitHub Pages serves the generated files from `docs/` as a public website.
 
 To see your public website, go to its URL, which has the form `https://username.github.io/FirstnameLastname-portfolio/`. It might take several seconds before the page is available. If you see a “not found” error, wait a bit and try again. If everything works, your website is now public!
 
-You might have noticed that all the files that contain the content of your new website live on the domain `github.com`, while your shiny new website lives at the domain `github.io`. This is how GitHub Pages works. It takes files from your repository and turns them into a website with a distinct URL. Those files can either be in the main repository folder or in a subfolder (`/docs` for our setup). Your website URL and your repository URL are distinct. All GitHub actions, like pushing, pulling, cloning, etc. are done with **the repository** on the `github.com` domain. The `github.io` domain is only there to display websites.
+You might have noticed that all the files that contain the content of your new website live on the domain `github.com`, while your published website lives at the domain `github.io`. This is how GitHub Pages works. It takes files from your repository and turns them into a website with a distinct URL. Those files can either be in the main repository folder or in a subfolder (`/docs` for our setup). Your website URL and your repository URL are distinct. All GitHub actions, like pushing, pulling, cloning, etc. are done with **the repository** on the `github.com` domain. The `github.io` domain is only there to display websites.
 
 
 ### Update your repository's `README.md` file {#update-your-repository-readme-file}
@@ -151,7 +158,7 @@ Make any other edits to `README.md` you like. Once done with edits, remember to 
 
 Visit your GitHub repository page to see your updated `README.md` file and test that the link works. Also check that the link in the top right corner of your website (the GitHub icon) takes you back to your repository.
 
-If you find anything not yet working, make edits, re-render the website with Quarto, then commit and push everything.
+If a link or page needs a correction, edit the source, render again, then commit and push the source and generated changes.
 
 
 :::
@@ -170,7 +177,8 @@ You created a portfolio repository, customized Quarto content, and published the
 ::: {.unit-resources}
 ## Further resources
 
-[A beginner’s guide to building a simple website with Quarto & Netlify](https://jadeyryan.com/blog/2024-02-19_beginner-quarto-netlify/) by Jadey Ryan is a potentially good resource. Her instructions are very detailed. She uses RStudio instead of Positron, and doesn't use GitHub but instead uses Netlify for hosting. Still, a lot of the information is relevant and possibly useful.
+* [Creating a website with Quarto](https://quarto.org/docs/websites/) covers project setup, navigation, and previewing.
+* [Publishing to GitHub Pages from `docs/`](https://quarto.org/docs/publishing/github-pages.html#render-to-docs) documents the workflow used in this unit.
 
 
 

@@ -16,7 +16,7 @@ This unit lists a few resources to help you build and improve your portfolio web
 
 * Understand what kind of (portfolio) websites you can build.
 * Know about other options to host your portfolio website.
-* Be familiar with other portfolio type products.
+* Be familiar with other kinds of portfolio materials.
 
 :::
 <!-- end unit-goals div -->
@@ -78,11 +78,11 @@ Another good resource is the [Netlify section of the Quarto documentation websit
 [Dissemination using Quarto and GitHub Pages](https://bartlettje.github.io/dissemination_quarto/) is an online book by James Bartlett which contains a lot of information about using Quarto and GitHub Pages, not just for websites but also other output formats.
 
 
-### Other portfolio-type products
+### Other ways to showcase your work
 
-In addition to a website that showcases some of your work, you can create other products that demonstrate your skills. For instance, you could write a book with Quarto, which is very nicely supported. See the [Quarto book documentation](https://quarto.org/docs/books/) for more information. As an example [The R for Data Science book](https://r4ds.had.co.nz/) by Hadley Wickham and Garrett Grolemund is written with Quarto/bookdown.
+In addition to a website that showcases some of your work, you can create other products that demonstrate your skills. For instance, you could write a book with Quarto, which is very nicely supported. See the [Quarto book documentation](https://quarto.org/docs/books/) for more information. The [second edition of *R for Data Science*](https://r4ds.hadley.nz/) by Hadley Wickham, Mine Çetinkaya-Rundel, and Garrett Grolemund is an example of a Quarto book.
 
-It is often also useful to combine different products. For instance, you could have a portfolio website that links to one of your GitHub repositories which contain data, code, and everything else for a project you want to showcase. The portfolio website might feature a single page showing the main results, and then you link to the GitHub repository to allow interested readers to explore everything you did. 
+It is often also useful to combine different products. For instance, you could have a portfolio website that links to a GitHub repository containing data, code, and everything else for a project you want to showcase. The portfolio website might feature a single page showing the main results, and then you link to the GitHub repository to allow interested readers to explore everything you did.
 
 :::
 <!-- end unit-reading div -->
@@ -100,7 +100,8 @@ We briefly discussed resources and examples to further help you extend your onli
 ::: {.unit-resources}
 ## Further resources
 
-See above.
+* The [Quarto Gallery](https://quarto.org/docs/gallery/) shows examples of websites and books.
+* The [Netlify publishing guide](https://quarto.org/docs/publishing/netlify.html) shows how to deploy a Quarto site to an alternative host.
 
 :::
 <!-- end unit-resources div -->
@@ -122,9 +123,9 @@ exams2forms::exams2forms(file = quizzes, title = 'portfolio-resources-quiz')
 ::: {.unit-exercise}
 ## Practice
 
-* Check out at least 3 of the examples in the [Quarto Gallery](https://quarto.org/docs/gallery/) and note down what you like about each of them. If available, go to the GitHub repository for each example and see how they were built.
+* Browse at least three examples in the [Quarto Gallery](https://quarto.org/docs/gallery/) and note down what you like about each of them. If available, go to the GitHub repository for each example and see how they were built.
 
-* Visit [Andrew Heiss's website](https://www.andrewheiss.com/) and explore how he has organized his online presence. Make sure to visit at least one of his teaching/course pages -- which are stand-alone pages, but everything is built with Quarto. Also go to his GitHub profile to look 'behind the scenes' and see the code and content underlying his website(s).
+* Visit [Andrew Heiss’s teaching page](https://www.andrewheiss.com/teaching/) and follow a link to one of his course sites. Then open the [source repository for his personal website](https://github.com/andrewheiss/ath-quarto) and find the files behind one feature you saw on that site.
 
 
 :::
