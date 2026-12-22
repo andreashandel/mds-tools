@@ -101,9 +101,9 @@ Often, the parts of the data you need for modeling and analysis don't need to co
 
 #### Using a private repo
 
-As mentioned, the default for GitHub is to have repositories that are publicly viewable by anyone. However, it is easy to set up a private repository. Private repositories are only viewable by you and people you explicitly give access to. This is a good option if you need to work with sensitive data that cannot be anonymized. Note that private repositories are not free unless you have a GitHub Pro account (which is free for students via the GitHub Student Developer Pack). If you are working in an organization (e.g., your university or company), they might have a GitHub Enterprise account that allows for private repositories.
+As mentioned, the default for GitHub is to have repositories that are publicly viewable by anyone. However, it is easy to set up a private repository. Private repositories are only viewable by you and people you explicitly give access to. This is a good option if you need to work with sensitive data that cannot be anonymized. 
 
-You can switch repositories from public to private and vice versa in the repository settings on GitHub. However, be careful when switching from private to public. Make sure that no sensitive data is in the repository before making it public.
+You can switch repositories from public to private and vice versa in the repository settings on GitHub. However, be careful when switching from private to public. Make sure that no sensitive data is **or ever was - since everything is tracked** in the repository before making it public. Sometimes it's a better idea to make a new public repository of materials you want to share, and only copy the content you want to share into that new repository. This way, you don't risk accidentally making sensitive data public.
 
 
 #### Keeping sensitive files local {#keeping-files-local}

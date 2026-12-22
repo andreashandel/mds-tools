@@ -61,7 +61,7 @@ Read the text transcript: [Text transcript](github-forks-prs-transcript.md)
 
 GitHub is great for collaboration. There are two main ways to collaborate on GitHub: as *collaborators* on the same repository, or via *forks* and *pull requests*. 
 
-To add collaborators to your repository, go to the repository on GitHub, click on **Settings → Manage access → Invite collaborators**. You can then search for GitHub usernames or email addresses to invite people. Once they accept the invitation, they can push changes directly to your repository. This is the simplest way to collaborate if you trust the people you are working with.
+To add collaborators to your repository, go to the repository on GitHub, click on **Settings → Collaborators**. You can then search for GitHub usernames or email addresses to invite people. Once they accept the invitation, they can push changes directly to your repository. This is the simplest way to collaborate if you trust the people you are working with.
 
 A potential problem with this approach is that multiple people might work on the same files at the same time, leading to *merge conflicts* when changes are pushed. To avoid this, collaborators often create separate *branches* for their work.
 

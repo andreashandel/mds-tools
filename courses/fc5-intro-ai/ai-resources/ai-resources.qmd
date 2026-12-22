@@ -133,6 +133,7 @@ exams2forms::exams2forms(file = quizzes, title = 'ai-resources-quiz')
 ## Practice
 
 * Read one of Ethan Mollick's recent [One Useful Thing](https://www.oneusefulthing.org/) posts.
+* Install `ellmer` and try using it to interact with an AI tool from within R.
 * Pick one other resource from each section and check it out.
 
 :::

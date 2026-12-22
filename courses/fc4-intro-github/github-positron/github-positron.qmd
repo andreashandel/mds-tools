@@ -123,7 +123,7 @@ exams2forms::exams2forms(file = quizzes, title = 'github-positron-quiz')
 ::: {.unit-exercise}
 ## Practice
 
-Open a GitHub repository in Positron. As needed, find one online and clone it to your computer (with or without forking it). Change a few files in the repo, then commit and push the changes to GitHub using Positron's **Source Control** view.
+Create another GitHub repository, clone it (if you created it online) and open it in Positron. Edit some files and see how the GitHub integration in Positron works. Commit and push from within Positron. Then make a few more edits and now commit and push through GitHub Desktop. The two approaches are basically the same.
 
 
 :::

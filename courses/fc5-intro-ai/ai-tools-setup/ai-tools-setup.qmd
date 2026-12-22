@@ -145,8 +145,7 @@ exams2forms::exams2forms(file = quizzes, title = 'ai-tools-quiz')
 
 ::: {.unit-exercise}
 ## Practice
-* Explore Posit Assistant and try using it to help with a coding or data analysis task.
-* Install `ellmer` and try using it to interact with an AI tool from within R.
+Explore Posit Assistant and try using it to help with a coding or data analysis task.
 
 :::
 <!-- end unit-exercise div -->

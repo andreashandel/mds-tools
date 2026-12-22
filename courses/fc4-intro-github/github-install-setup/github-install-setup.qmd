@@ -72,7 +72,7 @@ Since you are doing a lot of GitHub work out in the open, it is a good idea to a
 
 ### GitHub Student Developer Pack {#github-developer-pack}
 
-If you are a student, you can get a lot of nice free goodies through the [GitHub Student Developer Pack](https://education.github.com/pack). You will get GitHub Pro for free, which gives you access to the GitHub Copilot AI assistant and private repositories. Many other perks are also included. If you are eligible, I highly recommend signing up for the student developer pack.
+If you are a student, you can get a lot of nice free goodies through the [GitHub Student Developer Pack](https://education.github.com/pack). You will get GitHub Pro for free, which gives you access to the GitHub Copilot AI assistant and other perks. If you are eligible, I highly recommend signing up for the student developer pack.
 
 
 
