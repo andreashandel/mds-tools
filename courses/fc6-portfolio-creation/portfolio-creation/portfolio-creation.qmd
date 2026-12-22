@@ -71,11 +71,11 @@ Next, use GitHub Desktop or any other tool you prefer and **clone** the reposito
 
 ### Quick initial check
 
-Open the repository folder on your computer as a project/workspace in Positron. Then open the main `index.qmd` file in the editor. You should see the **Preview** button in the upper left corner of the editor. Click it to render **the website**. Alternatively, you can type `quarto render` into the terminal.
+Open the repository folder on your computer as a project/workspace in Positron. Then open the main `index.qmd` file in the editor. You should see the **Preview** button in the upper left corner of the editor. Click it to render the website. Alternatively, you can type `quarto render` into the terminal. Preview and render are similar, but preview will automatically update the website when you make changes to the Quarto files, while render will only update the website when you explicitly run the command.
 
 You should see in the terminal window what Quarto is doing. It is not only rendering the current open `.qmd` file, but instead all files that are part of this project - which is a Quarto website. 
 
-You will likely get an error message during rendering, telling you about missing R packages. Install those packages as needed. Once rendering works without errors and is complete, you should see the website preview in the Viewer pane, or your browser (depending on your settings). If it is in the Viewer pane and you want to see it in your browser, click the **Open in Browser** button (the box with an arrow pointing out of it, in the upper right of the Viewer pane).
+You might get an error message during rendering, telling you about missing R packages. Install those packages as needed. Once rendering works without errors and is complete, you should see the website preview in the Viewer pane, or your browser (depending on your settings). If it is in the Viewer pane and you want to see it in your browser, click the **Open in Browser** button (the box with an arrow pointing out of it, in the upper right of the Viewer pane).
 
 
 ### Quarto content creation
