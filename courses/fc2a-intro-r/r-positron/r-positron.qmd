@@ -65,7 +65,9 @@ Once you have your workspace/project open, you can start creating R code. Save y
 
 Choose **File → New File → R File** to open a blank file in the Editor.
 
-Type the following code into the Editor.
+Type the following code into the **Editor**. You will save it as `test-script.R`.
+
+**`test-script.R`**
 
 ```r
 # This is a test script
@@ -79,15 +81,39 @@ Note that you should always add a lot of explanation as comments (any text after
 
 ### Running R code in Positron
 
-R gives you two main options for running code. One is interactively, line by line. That is useful for quick testing and exploring. The other option is to fully run scripts. This is the preferred way for any real project and coding work. It is good to get used to this way of executing code right away. The next step before running the small R script you just created is to save it. Choose **File → Save As** and save it in your workspace with a `.R` extension, for example `test-script.R`.
+Save your script in your workspace using **File → Save As** and name it `test-script.R`. Use **Source R File** in the **Editor** action bar to run the entire script.
 
-If Positron was 'just an editor', we would now have to switch over to R and run the code there. But with an IDE, we can do it all in one place. You should see a small triangle symbol in the top right corner of the editor. Press it to run the code. This will open the R console in the bottom window, execute the 'source' command to run the code, and show the resulting plot in the bottom right window. In the top right window, you can also see the variables that were generated. Look in the **Console** below the Editor for the command Positron ran, such as `source("path/to/your/test-script.R")`. As a general rule, anything you can do by pressing buttons inside Positron is also possible by typing commands into the R session console or the terminal.
+**Expected result**
 
-Let's say you want to have a line instead of circles for the plot but don't remember the command. In the R console, you can type `?plot` to call the help file for the `plot` function, which will show in a separate pane.
+The **Console** shows the command Positron ran, such as `source("path/to/test-script.R")`. Look for `x` and `y` in **Variables** and the scatterplot in **Plots**.
 
-Once you have found what you need, change your code so it says `plot(x,y,type='l')` and run again. This time, instead of pressing the 'run' button, try to execute the code one line at a time. You can do that by starting in the first line and pressing **Ctrl+Enter** on Windows or Linux or **Cmd+Enter** on macOS. You should see the code execute in the R Console below the Editor. Try that with each of the lines of code in your script. Note that you usually need to execute code in order. Try that. Go to the R console and hit that circle icon that says **Restart R**. This clears out the previously created `x` and `y` objects. Now go into the second line of your code `y <- x^2` and try to run it with **Ctrl+Enter** or **Cmd+Enter**. You should see an error message in the R console, because `x` does not exist yet. Go back to the first line and run it, then go back to the second line and run it again. This time it should work.
+To change the scatterplot to a line plot, check the help for `plot()`.
 
-Once you ran your new code, you will see the new plot show up. You should also see that the old plot is still there, you can go back to it with the arrows above the plot. The menu above the plot also allows you to save any of them, and do other things.
+**R Console**
+
+```r
+?plot
+```
+
+In `test-script.R`, replace the last line with the following.
+
+**`test-script.R`**
+
+```r
+plot(x, y, type = "l")
+```
+
+To run one line at a time, place the cursor on the first line. Press **Ctrl+Enter** on Windows or Linux or **Cmd+Enter** on macOS. Continue until you have run all three executable lines. **Plots** now shows a line plot. Use the arrows above the plot to revisit the earlier scatterplot.
+
+Try **Restart R** in the **Console**. Then run only `y <- x^2` from the **Editor**.
+
+**Expected output**
+
+```text
+Error: object 'x' not found
+```
+
+Restarting R cleared the objects created by the script. Run the assignment to `x` before running the assignments and plot that depend on it.
 
 It is generally not advised to run code manually/interactively, or save plots through the GUI. For any real project work, you should always run full scripts. That way, you ensure that everything is executed in the right order and that all dependencies are met. This also makes your project reproducible. You should get used to the approach of running your code with the `source()` command.  
 
@@ -96,11 +122,11 @@ That said, for exploring and testing, these iterative and manual steps are often
 
 ### Debugging R code in Positron
 
-As you just saw, if something went wrong running the script, you would see an error message in that console. Positron is trying to help you avoid bugs. Let's look at a few features. Replace one of the round parentheses `(` with a square bracket `[`. As you do so, you should see the **Problems** tab go from _No problems detected_ to a statement about what is wrong. Sometimes these statements are more informative, sometimes less. But it does tell you where in your code something looks off, so you can inspect and fix. You will also notice that the syntax highlighting of the code changed to show where the mistake is.
+Temporarily replace the opening parenthesis in `plot(x, y, type = "l")` with a square bracket. Check **Problems** for the location of the syntax error.
 
-Let's for now ignore the warning. Save the file again and try to run it. You can run it again as before by clicking the triangle button. Or you can go into the R console, use the arrow up button to pull up the last command, which should be the `source...` statement, and hit enter to re-execute. You should see an error message appear in the console. You will also see a `Show Traceback` option. Click on it, and something maybe not too informative will show. What traceback means is it tries to figure out where exactly the error happened. For a simple script like the one we are running, this doesn't provide more information than the error message itself. But once you start writing more complex code, it is quite often the case that your script calls some function which calls another function,... And then it's often tricky to figure out where the error occurred and how it got triggered. The `Traceback` information is often helpful.
+Save the file and select **Source R File**. The **Console** reports a syntax error. If Positron offers **Show Traceback**, you can inspect the calls leading up to the error. For this short script, the error message and line location are enough to find the problem.
 
-If you haven't done so yet, fix the error and run the script again to make sure it works.
+Restore the opening parenthesis, save the script, and run it again. The line plot should appear in **Plots**.
 
 
 ### Code formatting
@@ -153,7 +179,7 @@ exams2forms::exams2forms(file = quizzes, title = 'r-positron-quiz')
 
 ::: {.unit-exercise}
 ## Practice
-* Create a short script in Positron, save it, and run it with **Source R File**, then rerun it from the Console with `source("your-script.R")` to compare.
+* Create a short script in Positron, save it, and run it with **Source R File**, then rerun it from the **Console** with `source("your-script.R")` to compare.
 * Intentionally introduce an error in your script, watch how the **Problems** tab and syntax highlighting change, then fix it.
 
 

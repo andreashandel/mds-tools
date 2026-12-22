@@ -163,8 +163,8 @@ In this unit, we briefly discussed the `tidyverse` and `tidymodels` collections 
 ::: {.unit-resources}
 ## Further resources
 
-* The book [R for Data Science](https://r4ds.had.co.nz/) by Hadley Wickham and Garrett Grolemund provides a comprehensive introduction to the tidyverse and its applications in data science.
-* The [learn section of the tidyverse website](https://www.tidyverse.org/learn/) lists further useful resources.
+* [*R for Data Science*, 2nd edition](https://r4ds.hadley.nz/) by Hadley Wickham, Mine Çetinkaya-Rundel, and Garrett Grolemund introduces data import, transformation, and visualization with R.
+* The [learn section of the tidyverse website](https://tidyverse.org/learn/) lists further useful resources.
 * The [tidymodels website](https://www.tidymodels.org/) provides extensive documentation and tutorials on using the tidymodels packages for modeling tasks.
 
 :::

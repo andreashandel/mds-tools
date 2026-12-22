@@ -63,28 +63,20 @@ The most challenging part about using AI tools for coding is learning how to ask
 ### Selected learning resources
 
 
--   The [Posit Recipes](https://posit.cloud/learn/recipes) collection of tutorials covers many coding topics that are relevant for modeling and data science tasks.
--   The [R Primers](https://r-primers.andrewheiss.com/) collection of tutorials introduces basic R coding concepts through interactive exercises.
--   [Ready for R](https://ready4r.netlify.app/) - materials for a basic
-    introductory online R course taught by [Ted
-    Laderas](https://laderast.github.io/).
--   [*Modern R with the tidyverse*](https://modern-rstats.eu/) - online
-    book that provides a very nice introduction to important concepts of
-    R coding with a focus on data analysis.
--   [Intro to Programming for Analytics](https://p4a.seas.gwu.edu/) -
-    materials for an online course teaching intro to programming with R,
-    taught by [John Paul Helveston](https://www.jhelvy.com/).
--   [*Efficient R programming*](https://csgillespie.github.io/efficientR/) contains a
-    lot of good tips and tricks towards writing better code.
--   [*Tidy Modeling with R*](https://www.tmwr.org/) is a book that describes
-    analysis/modeling using the `tidymodels` set of packages.
--   [R Programming 101](https://www.youtube.com/@RProgramming101) is a YouTube channel with R tutorials that students have found useful.
--   [YaRrr! The Pirate's Guide to R:](https://bookdown.org/ndphillips/YaRrr/) A nice R introduction with a piratey bend
--   ['Use R' series of books](http://www.springer.com/series/6991) - A long and growing series of books on a lot of different R topics. From beginner to advanced. Many university libraries have a subscription to Springer Online, which allows you to get the books for free.
--   [Posit Cheatsheets](https://opensource.posit.co/resources/cheatsheets/) provide quick references for R topics and packages.
--   ["Advanced R" by Hadley Wickham for more advanced R coding](http://adv-r.had.co.nz/)
--   ["R packages" by Hadley Wickham and Jennifer Bryan](https://r-pkgs.org/). This (free online) book alone is enough to get a package done. Should definitely be the first (and maybe even only) source to read/use.
--   [CRAN Task Views](https://cran.r-project.org/web/views/) group R packages by topic.
+- [Posit Recipes](https://posit.cloud/learn/recipes) covers practical R tasks for modeling and data science.
+- [R Primers](https://r-primers.andrewheiss.com/) teaches foundational R concepts through interactive exercises.
+- [Ready for R](https://ready4r.netlify.app/) provides introductory course materials by Ted Laderas.
+- [*Modern R with the tidyverse*](https://modern-rstats.eu/) introduces R programming for data analysis.
+- [Intro to Programming for Analytics](https://p4a.seas.gwu.edu/) provides online course materials by John Paul Helveston.
+- [*Efficient R Programming*](https://csgillespie.github.io/efficientR/) offers techniques for writing and running R code more efficiently.
+- [*Tidy Modeling with R*](https://www.tmwr.org/) introduces modeling workflows using tidymodels.
+- [R Programming 101](https://www.youtube.com/@RProgramming101) provides video tutorials on R.
+- [*YaRrr! The Pirate’s Guide to R*](https://nathanieldphillips-yarrr.share.connect.posit.cloud/) teaches R from the ground up using pirate-themed examples.
+- [*Use R!*](https://link.springer.com/series/6991) is a book series covering R applications and techniques. Your library may provide access.
+- [Posit cheatsheets](https://opensource.posit.co/resources/cheatsheets/) provide quick references for R topics and packages.
+- [*Advanced R*, 2nd edition](https://adv-r.hadley.nz/) explains how R works and covers more advanced programming techniques.
+- [*R Packages*](https://r-pkgs.org/) explains how to develop and maintain an R package.
+- [CRAN Task Views](https://cran.r-project.org/web/views/) group R packages by topic.
 
 
 

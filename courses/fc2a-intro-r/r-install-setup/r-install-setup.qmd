@@ -69,9 +69,21 @@ Once R is installed, you can open it. The graphical interface you see will look 
 
 ### Quick spin
 
-To check that R is running, type `2 + 2` at the `>` prompt in the Console and press Enter. You should see `[1] 4`.
+To check that R is running, enter this calculation at the `>` prompt.
 
-Most of the power of R comes from add-ons called packages, which we'll cover shortly. For now, you can try to install one. Type `install.packages('dplyr')` into the console. You might be asked to select a CRAN mirror. Just pick the first one (Cloud) - or really any. This will download and install the `dplyr` package, which is a very useful package for data manipulation. To check if it worked, type `library(dplyr)`. You'll see some messages, maybe even a warning message about the package having been built under a different version of R. That's ok for now, as long as you don't get any error messages. 
+**R Console**
+
+```r
+2 + 2
+```
+
+**Expected output**
+
+```text
+[1] 4
+```
+
+Most of the power of R comes from add-ons called packages, which we'll cover shortly. For now, you can try to install one. Type `install.packages("dplyr")` into the **R Console**. You might be asked to select a CRAN mirror. Just pick the first one (Cloud) - or really any. This will download and install the `dplyr` package, which is a very useful package for data manipulation. To check if it worked, type `library(dplyr)`. You'll see some messages, maybe even a warning message about the package having been built under a different version of R. That's ok for now, as long as you don't get any error messages.
 
 R should be working and ready to use. You can close it.
 
@@ -128,6 +140,8 @@ exams2forms::exams2forms(file = quizzes, title = 'r-install-setup-quiz')
 
 * Open R and run `sessionInfo()` to check your installation details.
 * Install a small package, load it, and run an example from its help page. For instance, you can use `palmerpenguins`.
+
+    **R Console**
 
     ```r
     install.packages("palmerpenguins")

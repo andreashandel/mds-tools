@@ -5,7 +5,7 @@ After restarting R, you run `y <- x^2` before defining `x` and get an error. Wha
 Answerlist
 ----------
 * It will still work because R fills in missing objects automatically
-* It only fails when you use `Source R File` instead of the console
+* It only fails when you use **Source R File** instead of the **R Console**
 * It means the workspace keeps old objects even after a restart
 * You need to run code in order; define `x` before using it in `y <- x^2`
 

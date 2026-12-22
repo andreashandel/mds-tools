@@ -1,6 +1,6 @@
 Question
 ========
-When a mismatched bracket triggers a message in the `Problems` tab and changes the syntax highlighting, what should you do?
+When a mismatched bracket triggers a message in the **Problems** tab and changes the syntax highlighting, what should you do?
 
 Answerlist
 ----------
@@ -11,7 +11,7 @@ Answerlist
 
 Solution
 ========
-Use the feedback from the `Problems` tab and the highlighting to find the mismatch, correct the syntax, and then re-run the script.
+Use the feedback from the **Problems** tab and the highlighting to find the mismatch, correct the syntax, and then re-run the script.
 
 Answerlist
 ----------

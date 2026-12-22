@@ -11,7 +11,7 @@ Answerlist
 
 Solution
 ========
-Running a simple calculation like `2 + 2` at the R console prompt should return `4`, confirming R is working.
+Running a simple calculation like `2 + 2` at the **R Console** prompt should return `4`, confirming R is working.
 
 Answerlist
 ----------
