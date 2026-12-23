@@ -65,6 +65,6 @@ We assume you have the following tools up and running at the level covered in ou
 
 <!-- **This course is undergoing updates and will be available shortly.** -->
 
-[Click here to start this course.](/courses/fc5-intro-ai/intro-ai-toc.qmd)
+[View the course units](/courses/fc5-intro-ai/intro-ai-toc.qmd)
 
 :::

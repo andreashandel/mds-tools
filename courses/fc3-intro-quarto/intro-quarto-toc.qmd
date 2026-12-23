@@ -1,6 +1,7 @@
 ---
 title: A brief introduction to Quarto
 subtitle: ""
+toc: false
 ---
 
 

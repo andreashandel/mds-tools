@@ -1,6 +1,7 @@
 ---
 title: A brief introduction to AI tools
 subtitle: ""
+toc: false
 ---
 
 

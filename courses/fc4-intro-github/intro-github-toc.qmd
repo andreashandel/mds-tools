@@ -1,5 +1,6 @@
 ---
 title: A brief introduction to Git/GitHub
+toc: false
 ---
 
 
