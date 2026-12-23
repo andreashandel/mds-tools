@@ -333,8 +333,7 @@ Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 <p>For instance, this is the kind of code that you might see when doing data wrangling (note that this code doesn’t work since it only shows the chain of functions, for it to work there would need to be arguments provided to each function, i.e.&nbsp;there needs to be something inside the <code>()</code>):</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>data <span class="sc">%&gt;%</span> <span class="fu">filter</span>() <span class="sc">%&gt;%</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>         <span class="fu">select</span>() <span class="sc">%&gt;%</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>         <span class="fu">fct_lump</span>() <span class="sc">%&gt;%</span></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>         <span class="fu">mutate</span>() <span class="sc">%&gt;%</span> ...</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>         <span class="fu">mutate</span>() <span class="sc">%&gt;%</span> ...</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>The idea is that you pipe the results from one operation into the next, and thus potentially build a long chain of commands. That style of coding makes it often quite easy to understand what the code is doing. For instance in the example code above, you first filter the data based on some row values, then select some columns, then combine some factor variable, then mutate a variable into a new one, and so on.</p>
 <p>The problem, especially when you start out, is that things can (and will) go wrong at some of those steps, and it’s difficult to figure out where the problem is. At least when starting out, it is in my opinion often better to save the result of some cleaning operation as a new intermediate variable. That makes it easier to check for bugs and see how the data changed from step to step and whether each step did what you expected. So instead of using a long chain of pipes, you can write the code like so:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>dat_small1 <span class="ot">&lt;-</span> data <span class="sc">%&gt;%</span> <span class="fu">filter</span>()</span>
@@ -385,8 +384,8 @@ Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Why might you install only the specific tidyverse packages you need instead of the full bundle?</p>
-<div id="webex-a0a374a8dcd853413483e05266edf237" class="webex-radiogroup" data-answer="OgBNAhsETQg5">
-<label><input type="radio" autocomplete="off" name="a0a374a8dcd853413483e05266edf237"><span>Installing the full tidyverse prevents you from using base R</span></label><label><input type="radio" autocomplete="off" name="a0a374a8dcd853413483e05266edf237"><span>Smaller installs can be faster and avoid pulling in packages you won’t use</span></label><label><input type="radio" autocomplete="off" name="a0a374a8dcd853413483e05266edf237"><span>The full tidyverse does not work on Windows</span></label><label><input type="radio" autocomplete="off" name="a0a374a8dcd853413483e05266edf237"><span>Installing individual packages disables the pipe</span></label>
+<div id="webex-69182cbd2e33285e12e1d2d2d332efeb" class="webex-radiogroup" data-answer="bQkdCR5TTlRv">
+<label><input type="radio" autocomplete="off" name="69182cbd2e33285e12e1d2d2d332efeb"><span>Installing the full tidyverse prevents you from using base R</span></label><label><input type="radio" autocomplete="off" name="69182cbd2e33285e12e1d2d2d332efeb"><span>Smaller installs can be faster and avoid pulling in packages you won’t use</span></label><label><input type="radio" autocomplete="off" name="69182cbd2e33285e12e1d2d2d332efeb"><span>The full tidyverse does not work on Windows</span></label><label><input type="radio" autocomplete="off" name="69182cbd2e33285e12e1d2d2d332efeb"><span>Installing individual packages disables the pipe</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -402,8 +401,8 @@ Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>How does the base pipe <code>|&gt;</code> relate to the magrittr pipe <code>%&gt;%</code>?</p>
-<div id="webex-be3fccd41a7ab39e2d93bbe3efe46c1e" class="webex-radiogroup" data-answer="OVUfVk9SSARs">
-<label><input type="radio" autocomplete="off" name="be3fccd41a7ab39e2d93bbe3efe46c1e"><span>They are unrelated and can’t be used for the same tasks</span></label><label><input type="radio" autocomplete="off" name="be3fccd41a7ab39e2d93bbe3efe46c1e"><span><code>%&gt;%</code> works only in Python, while <code>|&gt;</code> is for R</span></label><label><input type="radio" autocomplete="off" name="be3fccd41a7ab39e2d93bbe3efe46c1e"><span>Both pipes pass the left-hand value forward; <code>|&gt;</code> is built into base R</span></label><label><input type="radio" autocomplete="off" name="be3fccd41a7ab39e2d93bbe3efe46c1e"><span><code>|&gt;</code> automatically loads all tidyverse packages</span></label>
+<div id="webex-0d024d76caa712b6dee6b0828786acb0" class="webex-radiogroup" data-answer="a1QcAhhVGwY+">
+<label><input type="radio" autocomplete="off" name="0d024d76caa712b6dee6b0828786acb0"><span>They are unrelated and can’t be used for the same tasks</span></label><label><input type="radio" autocomplete="off" name="0d024d76caa712b6dee6b0828786acb0"><span><code>%&gt;%</code> works only in Python, while <code>|&gt;</code> is for R</span></label><label><input type="radio" autocomplete="off" name="0d024d76caa712b6dee6b0828786acb0"><span>Both pipes pass the left-hand value forward; <code>|&gt;</code> is built into base R</span></label><label><input type="radio" autocomplete="off" name="0d024d76caa712b6dee6b0828786acb0"><span><code>|&gt;</code> automatically loads all tidyverse packages</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -419,8 +418,8 @@ Read the text transcript: [Text transcript](r-tidyverse-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What is the focus of the tidymodels collection?</p>
-<div id="webex-0a4c83be47b1f1fc57897fdad55bf347" class="webex-radiogroup" data-answer="a1EYUxQCTlVp">
-<label><input type="radio" autocomplete="off" name="0a4c83be47b1f1fc57897fdad55bf347"><span>Building interactive web apps</span></label><label><input type="radio" autocomplete="off" name="0a4c83be47b1f1fc57897fdad55bf347"><span>Writing low-level C extensions</span></label><label><input type="radio" autocomplete="off" name="0a4c83be47b1f1fc57897fdad55bf347"><span>Modeling and machine learning workflows that fit well with tidyverse style</span></label><label><input type="radio" autocomplete="off" name="0a4c83be47b1f1fc57897fdad55bf347"><span>Replacing base R plotting functions</span></label>
+<div id="webex-e317b5e5844fe80ef5db31fbb71c60d0" class="webex-radiogroup" data-answer="PgMdB04ESQVl">
+<label><input type="radio" autocomplete="off" name="e317b5e5844fe80ef5db31fbb71c60d0"><span>Building interactive web apps</span></label><label><input type="radio" autocomplete="off" name="e317b5e5844fe80ef5db31fbb71c60d0"><span>Writing low-level C extensions</span></label><label><input type="radio" autocomplete="off" name="e317b5e5844fe80ef5db31fbb71c60d0"><span>Modeling and machine learning workflows that fit well with tidyverse style</span></label><label><input type="radio" autocomplete="off" name="e317b5e5844fe80ef5db31fbb71c60d0"><span>Replacing base R plotting functions</span></label>
 </div>
 </div>
 <div class="webex-solution">

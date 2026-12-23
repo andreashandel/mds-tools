@@ -344,7 +344,7 @@ Read the text transcript: [Text transcript](r-packages-transcript.md)
 <p>An alternative is to load the package into your R session. Then you can use the functions inside the package without having to type the package name every time. The best idea is to load the packages you need for your project in a single place at the beginning of your coding pipeline. This way, it is easily obvious which packages someone needs to use your code. Package loading has to happen every time you start a new R session. You do that using the <code>library()</code> command (an alternative is <code>require()</code> but <code>library()</code> is recommended). For instance to load the package you just installed, type</p>
 <p><strong>R Console</strong></p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>You will see a few messages show up, including telling you that the <code>filter</code> function from the stats package (one of the core packages that comes with base R) is being masked by the <code>filter</code> function from the <code>dplyr</code> package. This means when you now type <code>filter()</code>, it will use the one from <code>dplyr</code> instead of the one from <code>stats</code>. To get the function <code>filter()</code> from the sdtats package, you would now need to use the colon notation <code>stats::filter()</code>. This is a good example of why it is often better to use the <code>::</code> notation instead of loading packages. But in practice, you will often load packages and then just use the functions without the package name.</p>
+<p>You will see a few messages show up, including telling you that the <code>filter</code> function from the stats package (one of the core packages that comes with base R) is being masked by the <code>filter</code> function from the <code>dplyr</code> package. This means when you now type <code>filter()</code>, it will use the one from <code>dplyr</code> instead of the one from <code>stats</code>. To get the function <code>filter()</code> from the stats package, you would now need to use the double-colon notation <code>stats::filter()</code>. This is a good example of why it is often better to use the <code>::</code> notation instead of loading packages. But in practice, you will often load packages and then just use the functions without the package name.</p>
 <p>And this concludes our very quick introduction to R packages. You’ll use a lot of them, so you’ll get used to them rather quickly.</p>
 </section>
 <section id="note-about-r-packages" class="level3">
@@ -369,8 +369,8 @@ Read the text transcript: [Text transcript](r-packages-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>What does <code>install.packages("dplyr")</code> do?</p>
-<div id="webex-af8e96af82267a40727a0093f9c3fd01" class="webex-radiogroup" data-answer="OlYUVBUGTVZl">
-<label><input type="radio" autocomplete="off" name="af8e96af82267a40727a0093f9c3fd01"><span>Loads <code>dplyr</code> into your current R session</span></label><label><input type="radio" autocomplete="off" name="af8e96af82267a40727a0093f9c3fd01"><span>Downloads and installs <code>dplyr</code> so it can be used later</span></label><label><input type="radio" autocomplete="off" name="af8e96af82267a40727a0093f9c3fd01"><span>Updates R itself to the latest version</span></label><label><input type="radio" autocomplete="off" name="af8e96af82267a40727a0093f9c3fd01"><span>Removes all other packages from your library</span></label>
+<div id="webex-2843fa7b6c3d17ed5dda4f782d65753d" class="webex-radiogroup" data-answer="aQgYAkpRG1Jr">
+<label><input type="radio" autocomplete="off" name="2843fa7b6c3d17ed5dda4f782d65753d"><span>Loads <code>dplyr</code> into your current R session</span></label><label><input type="radio" autocomplete="off" name="2843fa7b6c3d17ed5dda4f782d65753d"><span>Downloads and installs <code>dplyr</code> so it can be used later</span></label><label><input type="radio" autocomplete="off" name="2843fa7b6c3d17ed5dda4f782d65753d"><span>Updates R itself to the latest version</span></label><label><input type="radio" autocomplete="off" name="2843fa7b6c3d17ed5dda4f782d65753d"><span>Removes all other packages from your library</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -386,8 +386,8 @@ Read the text transcript: [Text transcript](r-packages-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>How should you think about package quality on CRAN or Bioconductor?</p>
-<div id="webex-6c38580189cd0108080260dba881a837" class="webex-radiogroup" data-answer="bVMfCRkIHAFl">
-<label><input type="radio" autocomplete="off" name="6c38580189cd0108080260dba881a837"><span>They are guaranteed bug-free because they passed checks</span></label><label><input type="radio" autocomplete="off" name="6c38580189cd0108080260dba881a837"><span>They have passed basic checks, but you still need to judge fit and reliability</span></label><label><input type="radio" autocomplete="off" name="6c38580189cd0108080260dba881a837"><span>They are always less stable than GitHub-only packages</span></label><label><input type="radio" autocomplete="off" name="6c38580189cd0108080260dba881a837"><span>They cannot be used for data analysis</span></label>
+<div id="webex-1196a99466277c001b84fee557f4cd7b" class="webex-radiogroup" data-answer="agEVB00JFQRr">
+<label><input type="radio" autocomplete="off" name="1196a99466277c001b84fee557f4cd7b"><span>They are guaranteed bug-free because they passed checks</span></label><label><input type="radio" autocomplete="off" name="1196a99466277c001b84fee557f4cd7b"><span>They have passed basic checks, but you still need to judge fit and reliability</span></label><label><input type="radio" autocomplete="off" name="1196a99466277c001b84fee557f4cd7b"><span>They are always less stable than GitHub-only packages</span></label><label><input type="radio" autocomplete="off" name="1196a99466277c001b84fee557f4cd7b"><span>They cannot be used for data analysis</span></label>
 </div>
 </div>
 <div class="webex-solution">
@@ -403,8 +403,8 @@ Read the text transcript: [Text transcript](r-packages-transcript.md)
 <div class="webex-question">
 <div class="webex-check webex-box">
 <p>Which statement about using packages is correct?</p>
-<div id="webex-304a9d9aab3562c0f4ecfc4d232504d3" class="webex-radiogroup" data-answer="aAEYURVUFVE8">
-<label><input type="radio" autocomplete="off" name="304a9d9aab3562c0f4ecfc4d232504d3"><span>After installing a package, you must still call <code>library(packageName)</code> to use it in a session</span></label><label><input type="radio" autocomplete="off" name="304a9d9aab3562c0f4ecfc4d232504d3"><span>Running <code>library(packageName)</code> will automatically install missing packages</span></label><label><input type="radio" autocomplete="off" name="304a9d9aab3562c0f4ecfc4d232504d3"><span>Packages from GitHub are always higher quality than those on CRAN</span></label><label><input type="radio" autocomplete="off" name="304a9d9aab3562c0f4ecfc4d232504d3"><span>You should always install every dependency manually, even if R offers to handle them</span></label>
+<div id="webex-c2f9f09f2af02da8ccd9954fa8e10da4" class="webex-radiogroup" data-answer="OANKCUoAFVZv">
+<label><input type="radio" autocomplete="off" name="c2f9f09f2af02da8ccd9954fa8e10da4"><span>After installing a package, you must still call <code>library(packageName)</code> to use it in a session</span></label><label><input type="radio" autocomplete="off" name="c2f9f09f2af02da8ccd9954fa8e10da4"><span>Running <code>library(packageName)</code> will automatically install missing packages</span></label><label><input type="radio" autocomplete="off" name="c2f9f09f2af02da8ccd9954fa8e10da4"><span>Packages from GitHub are always higher quality than those on CRAN</span></label><label><input type="radio" autocomplete="off" name="c2f9f09f2af02da8ccd9954fa8e10da4"><span>You should always install every dependency manually, even if R offers to handle them</span></label>
 </div>
 </div>
 <div class="webex-solution">

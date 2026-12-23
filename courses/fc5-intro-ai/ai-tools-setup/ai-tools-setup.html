@@ -227,8 +227,8 @@ ul.task-list li input[type="checkbox"] {
 <section id="goals" class="level2 unit-goals">
 <h2 class="anchored" data-anchor-id="goals">Goals</h2>
 <ul>
-<li>Be familiar with current AI tools and when/how to use them.</li>
-<li>Know what tools work nicely with R, Quarto and Positron.</li>
+<li>Be familiar with current AI tools and when to use them.</li>
+<li>Know which tools work with R, Quarto, and Positron.</li>
 </ul>
 </section>
 <!-- end unit-goals div -->
@@ -269,33 +269,33 @@ Read the text transcript: [Text transcript](ai-tools-transcript.md)
 </section>
 <section id="main-llm-ai-tools" class="level3">
 <h3 class="anchored" data-anchor-id="main-llm-ai-tools">Common AI tools</h3>
-<p>Currently, the main AI tools that are widely used are from OpenAI (ChatGPT), Google (Gemini) and Anthropic (Claude). GitHub also offers GitHub Copilot. Other tools exist, including open-source tools.</p>
+<p>Common AI tools include ChatGPT from OpenAI, Gemini from Google, Claude from Anthropic, and GitHub Copilot. Other tools exist, including open-source tools.</p>
 <p>Almost all of the major players provide free access to their less powerful models, and paid access to their more powerful ones. The more powerful ones tend to be much better, so in general, trying to get access to those flagship models is a good idea. That said, even the free ones can be quite useful.</p>
 <p>For open-source tools, one still needs a server to run them, and that for most people requires a subscription to some service (e.g.&nbsp;the Posit AI Pass through Posit Assistant).</p>
-<p><strong>It is important to use a tool that has <em>agentic</em> abilities. That means the AI tool should be set up such that it can directly work in your project and can access and write/edit/change files and folders inside the project. Without this ability, the performance of the AI tool will be severely limited.</strong></p>
+<p><strong>An <em>agentic</em> AI tool can take actions in your project, such as reading or editing files, when you grant the necessary access.</strong> For MDS projects, agentic use of AI tools is the best way to do your work.</p>
 </section>
 <section id="posit-assistant" class="level3">
 <h3 class="anchored" data-anchor-id="posit-assistant">Posit Assistant</h3>
-<p>One of the great features of Positron is that it provides AI integration. It comes with a built-in AI assistant that you can use to get help with coding and data analysis tasks. You can access it by clicking on the <strong>Posit Assistant</strong> icon in the left sidebar.</p>
-<p>The assistant is under rapid development. Please consult the <a href="https://assistant.posit.co/">Posit Assistant documentation</a> for detailed and up-to-date information. To use Posit Assistant, you need to have a subscription to some AI model provider. Posit itself provides access through their (paid) <a href="https://posit.ai/">Posit AI Pass</a>. Posit Assistant also supports <a href="https://assistant.posit.co/docs/getting-started/providers/">many other models</a>.</p>
+<p>Posit Assistant provides coding and data analysis help within Positron. Open it by selecting the <strong>Posit Assistant</strong> icon in the left sidebar.</p>
+<p>The assistant is under rapid development. See the <a href="https://assistant.posit.co/">Posit Assistant documentation</a> for current setup instructions. To use Posit Assistant, connect a model provider. Posit offers access through the paid <a href="https://posit.ai/">Posit AI Pass</a>. Posit Assistant also supports <a href="https://assistant.posit.co/docs/getting-started/providers/">other model providers</a>.</p>
 <p>If you are a student and qualify for the <a href="https://education.github.com/pack">GitHub Student Developer Pack</a> you get GitHub Pro, which comes with GitHub Copilot. This is one of the AI tools supported by Posit Assistant. Thus, this is a free way to get access to an AI tool that works within Positron. Through GitHub Copilot, you can get access to models from several providers, including OpenAI and Anthropic.</p>
 </section>
 <section id="positron-ai-extensions" class="level3">
 <h3 class="anchored" data-anchor-id="positron-ai-extensions">Positron AI extensions</h3>
 <p>Positron also supports other AI tools through the <strong>Extensions</strong> view. For example, OpenAI offers a Codex extension and Anthropic offers a Claude Code extension. It is very easy to install and activate these extensions. Just make sure you install the official extensions, i.e.&nbsp;Claude Code from Anthropic or Codex from OpenAI. Once you have installed the extensions and logged in, you can then access the tools through a sidebar inside Positron. The problem is that you’ll need an account with the provider of the model you want to use, and will likely need to pay for use, either per token or through a subscription. The free accounts with either provider do not work for this.</p>
-<p>Note that this use removes the Posit Assistant layer. This means the AI might behave differently, even if you use the same underlying model (for example, a Claude model through the Claude Code extension or Posit Assistant). It might be worth experimenting to decide if you prefer to go through the Posit Assistant or not.</p>
+<p>A provider’s extension and Posit Assistant are separate interfaces. You may get different results from the Claude Code extension and Posit Assistant even when both use the same Claude model.</p>
 </section>
 <section id="ai-tools-outside-positron" class="level3">
 <h3 class="anchored" data-anchor-id="ai-tools-outside-positron">AI tools outside Positron</h3>
-<p>At this point, the main providers have apps you can install that give you access to their agentic tools like Codex and Claude Code. If you use these tools in their coding mode and point them to your project repository, they can do work in the same way as they would do if you used them through the Positron extension. The experience and results you get should be pretty much the same. The only difference is the setup. If you use the Positron extension, it’s all inside the same app, but the AI only lives in an often small window inside Positron. If you use the stand-alone app, you will have to switch back and forth between Positron and the app, but you get a full window in which to interact with the AI.</p>
+<p>Providers also offer standalone coding tools, such as Codex from OpenAI and Claude Code from Anthropic. If you use these tools in their coding mode and point them to your project repository, they can do work in the same way as they would do if you used them through the provider’s extension in Positron. The experience and results you get should be pretty much the same. The only difference is the setup. If you use the provider’s extension in Positron, it’s all inside the same app, but the AI only lives in an often small window inside Positron. If you use the standalone app, you will have to switch back and forth between Positron and the app, but you get a full window in which to interact with the AI.</p>
 </section>
 <section id="recommended-setup" class="level3">
 <h3 class="anchored" data-anchor-id="recommended-setup">Recommended setup</h3>
 <p>Unfortunately, UGA currently does not provide all students with a subscription to one of the AI models that includes the ability to use it in agentic mode, i.e.&nbsp;one of the ways just described. Some students have been able to get such a subscription to a UGA pilot program, but it’s not universal. Use one of the following setups for this tutorial.</p>
 <ul>
-<li>If you have access to a premium tool through UGA (Codex or Claude Code, unfortunately, UGA’s Google Gemini subscription doesn’t work), use it.</li>
 <li>Get the GitHub Pro student account with Copilot, then connect Copilot inside Posit Assistant and use one of the available models.</li>
-<li>Subscribe to one of the premium providers yourself, and use it through Posit Assistant or the Positron extension. I recommend either Claude Code or Codex or Posit’s own Posit AI Pass. If you do this, make sure you use the agentic mode of the tool, so it can work directly in your project.</li>
+<li>If you have access to a premium tool (through UGA or otherwise), such as Codex or Claude Code, use it either through its own app, or inside Positron through its extension or through Posit Assistant.</li>
+<li>Subscribe to one of the premium providers for a few months, and use it through Posit Assistant or the provider’s extension in Positron. I recommend either Claude Code or OpenAI Codex or Posit AI Pass.</li>
 </ul>
 </section>
 </section>
@@ -314,13 +314,13 @@ Read the text transcript: [Text transcript](ai-tools-transcript.md)
 <h2 class="anchored" data-anchor-id="test-yourself">Test yourself</h2>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>What does the unit mean by an agentic AI tool?</p>
-<div id="webex-61f54fdc3ab5ae66b5db3a2fb3af409c" class="webex-radiogroup" data-answer="bQFKBRhXSFNu">
-<label><input type="radio" autocomplete="off" name="61f54fdc3ab5ae66b5db3a2fb3af409c"><span>A tool that works only in a web browser</span></label><label><input type="radio" autocomplete="off" name="61f54fdc3ab5ae66b5db3a2fb3af409c"><span>A tool that answers questions and requires you to copy every edit by hand</span></label><label><input type="radio" autocomplete="off" name="61f54fdc3ab5ae66b5db3a2fb3af409c"><span>A tool that can work directly with files in your project when you give it access</span></label><label><input type="radio" autocomplete="off" name="61f54fdc3ab5ae66b5db3a2fb3af409c"><span>A tool that can only suggest changes to a single line of code</span></label>
+<p>You want an assistant to edit one R script in a practice project. What capability does that require?</p>
+<div id="webex-402ab31a959de09931f6dffb8190a027" class="webex-radiogroup" data-answer="bwAeUU4CHVFk">
+<label><input type="radio" autocomplete="off" name="402ab31a959de09931f6dffb8190a027"><span>A web chat that returns suggested code for you to paste.</span></label><label><input type="radio" autocomplete="off" name="402ab31a959de09931f6dffb8190a027"><span>A newer model that can give more detailed explanations.</span></label><label><input type="radio" autocomplete="off" name="402ab31a959de09931f6dffb8190a027"><span>An agent with access and permission to edit the project file.</span></label><label><input type="radio" autocomplete="off" name="402ab31a959de09931f6dffb8190a027"><span>A sidebar that displays the answer next to the editor.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>The unit uses agentic to describe a tool that can work in a project and make file changes when it has access.</p>
+<p>An agent can act on a project file when it has the necessary access and permission. A chat response can suggest the same change for you to make by hand.</p>
 <ul>
 <li>False</li>
 <li>False</li>
@@ -331,13 +331,13 @@ Read the text transcript: [Text transcript](ai-tools-transcript.md)
 </div>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>If you use a provider’s own AI extension in Positron, how does that differ from using the provider through Posit Assistant?</p>
-<div id="webex-cdb759e264d727ea1b88b149987ce041" class="webex-radiogroup" data-answer="OFVOBxkJSQJr">
-<label><input type="radio" autocomplete="off" name="cdb759e264d727ea1b88b149987ce041"><span>The extension interacts with you directly, so the experience can differ even when the underlying model is the same</span></label><label><input type="radio" autocomplete="off" name="cdb759e264d727ea1b88b149987ce041"><span>The two setups always behave exactly the same when they use the same model</span></label><label><input type="radio" autocomplete="off" name="cdb759e264d727ea1b88b149987ce041"><span>The extension only works outside Positron</span></label><label><input type="radio" autocomplete="off" name="cdb759e264d727ea1b88b149987ce041"><span>The extension automatically connects every model provider in Posit Assistant</span></label>
+<p>You try a Claude model through Posit Assistant and through the Claude Code extension. You notice that they respond differently to the same coding request. What is a reasonable explanation from the reading?</p>
+<div id="webex-412705d31fdcf21d62a8ddffc16cccdf" class="webex-radiogroup" data-answer="bwAeBxwFSANs">
+<label><input type="radio" autocomplete="off" name="412705d31fdcf21d62a8ddffc16cccdf"><span>The interfaces can lead to different behavior even when they use the same underlying model.</span></label><label><input type="radio" autocomplete="off" name="412705d31fdcf21d62a8ddffc16cccdf"><span>The model name tells you everything about how a coding request will be handled.</span></label><label><input type="radio" autocomplete="off" name="412705d31fdcf21d62a8ddffc16cccdf"><span>Opening both tools inside Positron makes their responses equivalent.</span></label><label><input type="radio" autocomplete="off" name="412705d31fdcf21d62a8ddffc16cccdf"><span>Claude Code always sends its requests through Posit Assistant.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>The provider’s own extension and Posit Assistant are different interfaces, so the same model can behave differently in each.</p>
+<p>Posit Assistant and the provider’s own extension are different ways of using a model. The experience can differ across those interfaces even if the selected model is the same.</p>
 <ul>
 <li>True</li>
 <li>False</li>
@@ -348,18 +348,18 @@ Read the text transcript: [Text transcript](ai-tools-transcript.md)
 </div>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>What does the unit say about the pace of change in AI tools?</p>
-<div id="webex-312ba699ede7e0de2252d61507806d75" class="webex-radiogroup" data-answer="aAEeU00GFQk4">
-<label><input type="radio" autocomplete="off" name="312ba699ede7e0de2252d61507806d75"><span>The field is stable and unlikely to change</span></label><label><input type="radio" autocomplete="off" name="312ba699ede7e0de2252d61507806d75"><span>The field is rapidly evolving with frequent new tools</span></label><label><input type="radio" autocomplete="off" name="312ba699ede7e0de2252d61507806d75"><span>The field is declining and shrinking</span></label><label><input type="radio" autocomplete="off" name="312ba699ede7e0de2252d61507806d75"><span>The field is only focused on image generation</span></label>
+<p>Posit Assistant opens in Positron, but you have not connected a model provider. What does the reading suggest doing next?</p>
+<div id="webex-496915fd4059540dba63feeafa104b0e" class="webex-radiogroup" data-answer="bwkaCR0FSlVp">
+<label><input type="radio" autocomplete="off" name="496915fd4059540dba63feeafa104b0e"><span>Install a second copy of Positron so the sidebar can start a session.</span></label><label><input type="radio" autocomplete="off" name="496915fd4059540dba63feeafa104b0e"><span>Open the project folder again and wait for it to choose a provider.</span></label><label><input type="radio" autocomplete="off" name="496915fd4059540dba63feeafa104b0e"><span>Install an unrelated provider extension and assume it configures Posit Assistant.</span></label><label><input type="radio" autocomplete="off" name="496915fd4059540dba63feeafa104b0e"><span>Choose and connect a provider supported by Posit Assistant.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>The unit emphasizes rapid change and frequent new tools.</p>
+<p>Positron is where you open Posit Assistant. Posit Assistant uses a connected provider to access a model. Its provider documentation lists the available connections.</p>
 <ul>
 <li>False</li>
+<li>False</li>
+<li>False</li>
 <li>True</li>
-<li>False</li>
-<li>False</li>
 </ul>
 </div>
 </div>
@@ -367,10 +367,7 @@ Read the text transcript: [Text transcript](ai-tools-transcript.md)
 <!-- end unit-quiz div -->
 <section id="practice" class="level2 unit-exercise">
 <h2 class="anchored" data-anchor-id="practice">Practice</h2>
-<ul>
-<li>Explore Posit Assistant and try using it to help with a coding or data analysis task.</li>
-<li>Install <code>ellmer</code> and try using it to interact with an AI tool from within R.</li>
-</ul>
+<p>Explore Posit Assistant and try using it to help with a coding or data analysis task.</p>
 </section>
 <!-- end unit-exercise div -->
 

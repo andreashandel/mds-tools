@@ -269,14 +269,14 @@ Read the text transcript: [Text transcript](portfolio-creation-transcript.md)
 </section>
 <section id="quick-initial-check" class="level3">
 <h3 class="anchored" data-anchor-id="quick-initial-check">Quick initial check</h3>
-<p>Open the repository folder on your computer as a project/workspace in Positron. Then open the main <code>index.qmd</code> file in the editor. You should see the <strong>Preview</strong> button in the upper left corner of the editor. Click it to render <strong>the website</strong>. Alternatively, you can type <code>quarto render</code> into the terminal.</p>
+<p>Open the repository folder on your computer as a project/workspace in Positron. Then open the main <code>index.qmd</code> file in the editor. You should see the <strong>Preview</strong> button in the upper left corner of the editor. Click it to render the website. Alternatively, you can type <code>quarto render</code> into the terminal. Preview and render are similar, but preview will automatically update the website when you make changes to the Quarto files, while render will only update the website when you explicitly run the command.</p>
 <p>You should see in the terminal window what Quarto is doing. It is not only rendering the current open <code>.qmd</code> file, but instead all files that are part of this project - which is a Quarto website.</p>
-<p>You will likely get an error message during rendering, telling you about missing R packages. Install those packages as needed. Once rendering works without errors and is complete, you should see the website preview in the Viewer pane, or your browser (depending on your settings). If it is in the Viewer pane and you want to see it in your browser, click the <strong>Open in Browser</strong> button (the box with an arrow pointing out of it, in the upper right of the Viewer pane).</p>
+<p>You might get an error message during rendering, telling you about missing R packages. Install those packages as needed. Once rendering works without errors and is complete, you should see the website preview in the Viewer pane, or your browser (depending on your settings). If it is in the Viewer pane and you want to see it in your browser, click the <strong>Open in Browser</strong> button (the box with an arrow pointing out of it, in the upper right of the Viewer pane).</p>
 </section>
 <section id="quarto-content-creation" class="level3">
 <h3 class="anchored" data-anchor-id="quarto-content-creation">Quarto content creation</h3>
 <p>The <code>index.qmd</code> file is the main landing page for your website. Change the text however you want to. What you are writing here is Markdown, so now would be a good time to check out some of the Markdown resources and play with them. The <a href="https://quarto.org/docs/authoring/markdown-basics.html">Markdown basics</a> section of the Quarto guide might be helpful - or any of the other many Markdown resources available online.</p>
-<p>Also recall that you can switch between <strong>Source</strong> and <strong>Visual</strong> view in the editor by clicking on those buttons at the top of the editor window. It’s a good idea to switch back and forth to learn how certain graphical elements look in plain text formatting. You’ll likely be using a mix of visual and source view a lot.</p>
+<p>Also recall that you can switch between <strong>Source</strong> and <strong>Visual</strong> modes in the editor by clicking on those buttons at the top of the editor window. It’s a good idea to switch back and forth to learn how certain graphical elements look in plain text formatting. You’ll likely be using a mix of <strong>Visual</strong> and <strong>Source</strong> modes a lot.</p>
 <p>Next, open <code>aboutme.qmd</code> and write some text introducing yourself, as follows:</p>
 <ul>
 <li>Talk a bit about yourself, your background, training, research interests. What kind of statistics, modeling, programming, data analysis experience do you have? And what is a quirky/interesting/curious thing about you?</li>
@@ -292,13 +292,13 @@ Read the text transcript: [Text transcript](portfolio-creation-transcript.md)
 </section>
 <section id="website-configuration" class="level3">
 <h3 class="anchored" data-anchor-id="website-configuration">Website configuration</h3>
-<p>For Quarto, a lot of the look/feel and structure of a website is controlled in what’s called a YAML file (it has the ending <code>.yml</code>). YAML stands for “YAML Ain’t Markup Language”. Now that you learned this, you can immediately forget it again since it’s not important 😁.</p>
+<p>For Quarto, a lot of the appearance and structure of a website is controlled in what’s called a YAML file (it has the ending <code>.yml</code>). YAML stands for “YAML Ain’t Markup Language”. Now that you learned this, you can immediately forget it again since it’s not important 😁.</p>
 <p>YAML is a text-based format that is used to store configuration information. The main one for a Quarto project like a website is called <code>_quarto.yml</code>. It’s just a text file that is formatted in a specific way. Open it. You’ll see that it contains a bunch of information about the website, including the title, the menu structure, and some styling information.</p>
 <p>Make the following changes:</p>
 <ul>
 <li><p>Update the title of your website.</p></li>
 <li><p>Replace the <code>URL-TO-THIS-REPOSITORY-HERE</code> placeholder text with the GitHub URL of the repository you created (it should be something like <code>https://github.com/githubusername/FirstnameLastname-portfolio</code>).</p></li>
-<li><p>It is possible to change the look of your website. Full styling requires some knowledge of CSS/HTML. We won’t get into this. But we’ll explore a quick way to change the look. Replace <code>theme</code> with a different one. <a href="https://quarto.org/docs/output-formats/html-themes.html">Many themes are available</a>. Try some, see how things change. You can also change the highlight scheme. For further styling, you can put custom CSS code into the <code>styles.css</code> file. We won’t do this here, but feel free to explore on your own. There are lots of examples available online that you can use as a starting point.</p></li>
+<li><p>It is possible to change the look of your website. Full styling requires some knowledge of CSS/HTML. We won’t get into this. But we’ll explore a quick way to change the look. Change the value of <code>theme</code> to try one of the <a href="https://quarto.org/docs/output-formats/html-themes.html">available themes</a>. Use <code>highlight-style</code> to change syntax highlighting for code blocks. For further styling, you can put custom CSS code into the <code>styles.css</code> file. We won’t do this here, but feel free to explore on your own. There are lots of examples available online that you can use as a starting point.</p></li>
 </ul>
 <div class="warning">
 <p>YAML (which is the format of <code>_quarto.yml</code>) is VERY finicky when it comes to formatting. You need to have the correct indentation. If you ever change a YAML file and you get a weird error message when trying to rebuild your website, it’s likely because some minor formatting is wrong, e.g.&nbsp;a line is indented by too few or too many spaces. Just keep that in mind. Positron usually gives you a warning in the <strong>Problems</strong> tab.</p>
@@ -306,15 +306,22 @@ Read the text transcript: [Text transcript](portfolio-creation-transcript.md)
 </section>
 <section id="sending-updates-to-github" class="level3">
 <h3 class="anchored" data-anchor-id="sending-updates-to-github">Sending updates to GitHub</h3>
-<p>Once you are happy with your updates, or if you want to take a break, make sure to commit and push your updates to your remote repository on GitHub.</p>
+<p>To publish your changes, follow this sequence from the portfolio project folder.</p>
+<ol type="1">
+<li>Save your edits to the source files.</li>
+<li>Run <code>quarto render</code> in the Positron <strong>Terminal</strong> to rebuild <code>docs/</code>.</li>
+<li>In GitHub Desktop, review the changes to the source files and the generated files in <code>docs/</code>.</li>
+<li>Commit both sets of changes and click <strong>Push origin</strong>. Then check that <code>docs/index.html</code> and <code>docs/.nojekyll</code> are present on GitHub on the <code>main</code> branch.</li>
+</ol>
+<p>GitHub Pages serves the rendered files from <code>docs/</code> in this setup. Follow the same sequence each time you update the site.</p>
 </section>
 <section id="making-the-website-public" class="level3">
 <h3 class="anchored" data-anchor-id="making-the-website-public">Making the website public</h3>
-<p>So far, we just have a GitHub repository on your computer and on GitHub that contains the files for your website. When you render the website locally, it is created by Quarto and placed into the <code>docs</code> folder. This is what you see when you do the preview in the Viewer window or the browser.</p>
+<p>So far, we just have a GitHub repository on your computer and on GitHub that contains the files for your website. When you render the website locally, it is created by Quarto and placed into the <code>docs</code> folder. The <strong>Viewer</strong> and browser previews show the rendered site.</p>
 <p>But the website itself is not yet publicly hosted. This is where GitHub has a very convenient feature that makes this very easy. It allows you to turn your repository into a public website with its <strong>GitHub Pages</strong> feature. To turn on GitHub Pages, go to your repository on GitHub. At the top of the website for your repository, you should see <strong>Settings</strong>. Choose <strong>Settings → Pages</strong>. Under <strong>Branch</strong>, select <code>main</code> and <code>/docs</code>, then click <strong>Save</strong>.</p>
-<p>This should now have turned on your website. GitHub is now taking everything inside the <code>docs</code> folder, which was created by Quarto when you rendered the website, and is now hosting it as a public website.</p>
+<p>This should now have turned on your website. GitHub Pages serves the generated files from <code>docs/</code> as a public website.</p>
 <p>To see your public website, go to its URL, which has the form <code>https://username.github.io/FirstnameLastname-portfolio/</code>. It might take several seconds before the page is available. If you see a “not found” error, wait a bit and try again. If everything works, your website is now public!</p>
-<p>You might have noticed that all the files that contain the content of your new website live on the domain <code>github.com</code>, while your shiny new website lives at the domain <code>github.io</code>. This is how GitHub Pages works. It takes files from your repository and turns them into a website with a distinct URL. Those files can either be in the main repository folder or in a subfolder (<code>/docs</code> for our setup). Your website URL and your repository URL are distinct. All GitHub actions, like pushing, pulling, cloning, etc. are done with <strong>the repository</strong> on the <code>github.com</code> domain. The <code>github.io</code> domain is only there to display websites.</p>
+<p>You might have noticed that all the files that contain the content of your new website live on the domain <code>github.com</code>, while your published website lives at the domain <code>github.io</code>. This is how GitHub Pages works. It takes files from your repository and turns them into a website with a distinct URL. Those files can either be in the main repository folder or in a subfolder (<code>/docs</code> for our setup). Your website URL and your repository URL are distinct. All GitHub actions, like pushing, pulling, cloning, etc. are done with <strong>the repository</strong> on the <code>github.com</code> domain. The <code>github.io</code> domain is only there to display websites.</p>
 </section>
 <section id="update-your-repository-readme-file" class="level3">
 <h3 class="anchored" data-anchor-id="update-your-repository-readme-file">Update your repository’s <code>README.md</code> file</h3>
@@ -323,7 +330,7 @@ Read the text transcript: [Text transcript](portfolio-creation-transcript.md)
 <p>You’ve done the reverse above in your Quarto YAML file. This now allows users to quickly go from your GitHub repository to your website and the reverse.</p>
 <p>Make any other edits to <code>README.md</code> you like. Once done with edits, remember to commit and push.</p>
 <p>Visit your GitHub repository page to see your updated <code>README.md</code> file and test that the link works. Also check that the link in the top right corner of your website (the GitHub icon) takes you back to your repository.</p>
-<p>If you find anything not yet working, make edits, re-render the website with Quarto, then commit and push everything.</p>
+<p>If a link or page needs a correction, edit the source, render again, then commit and push the source and generated changes.</p>
 </section>
 </section>
 <!-- end unit-reading div -->
@@ -334,20 +341,23 @@ Read the text transcript: [Text transcript](portfolio-creation-transcript.md)
 <!-- end unit-summary div -->
 <section id="further-resources" class="level2 unit-resources">
 <h2 class="anchored" data-anchor-id="further-resources">Further resources</h2>
-<p><a href="https://jadeyryan.com/blog/2024-02-19_beginner-quarto-netlify/">A beginner’s guide to building a simple website with Quarto &amp; Netlify</a> by Jadey Ryan is a potentially good resource. Her instructions are very detailed. She uses RStudio instead of Positron, and doesn’t use GitHub but instead uses Netlify for hosting. Still, a lot of the information is relevant and possibly useful.</p>
+<ul>
+<li><a href="https://quarto.org/docs/websites/">Creating a website with Quarto</a> covers project setup, navigation, and previewing.</li>
+<li><a href="https://quarto.org/docs/publishing/github-pages.html#render-to-docs">Publishing to GitHub Pages from <code>docs/</code></a> documents the workflow used in this unit.</li>
+</ul>
 </section>
 <!-- end unit-resources div -->
 <section id="test-yourself" class="level2 unit-quiz">
 <h2 class="anchored" data-anchor-id="test-yourself">Test yourself</h2>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>Which repository template is used to start the portfolio project?</p>
-<div id="webex-864e28d39b34a687edbcf47b6e048447" class="webex-radiogroup" data-answer="YwYYVR4JSANk">
-<label><input type="radio" autocomplete="off" name="864e28d39b34a687edbcf47b6e048447"><span>A random empty repository</span></label><label><input type="radio" autocomplete="off" name="864e28d39b34a687edbcf47b6e048447"><span>The Quarto source code repository</span></label><label><input type="radio" autocomplete="off" name="864e28d39b34a687edbcf47b6e048447"><span>The <code>online-portfolio-template</code> on GitHub</span></label><label><input type="radio" autocomplete="off" name="864e28d39b34a687edbcf47b6e048447"><span>A private template created on your local machine</span></label>
+<p>You want to revise the welcome text on your portfolio homepage. Where should you make the change before rendering again?</p>
+<div id="webex-822f9850a7c335423076dc100c81efc4" class="webex-radiogroup" data-answer="YwIeVhUJGQA8">
+<label><input type="radio" autocomplete="off" name="822f9850a7c335423076dc100c81efc4"><span>In <code>docs/index.html</code>, the generated homepage.</span></label><label><input type="radio" autocomplete="off" name="822f9850a7c335423076dc100c81efc4"><span>In <code>README.md</code>, the introduction on the GitHub repository page.</span></label><label><input type="radio" autocomplete="off" name="822f9850a7c335423076dc100c81efc4"><span>In <code>index.qmd</code>, the Quarto source for the homepage.</span></label><label><input type="radio" autocomplete="off" name="822f9850a7c335423076dc100c81efc4"><span>In <code>_quarto.yml</code>, the project configuration file.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>The unit uses the <code>online-portfolio-template</code> repository on GitHub.</p>
+<p>Quarto builds the homepage from <code>index.qmd</code>. Edit the source so the next render carries the change into <code>docs/index.html</code>.</p>
 <ul>
 <li>False</li>
 <li>False</li>
@@ -358,16 +368,16 @@ Read the text transcript: [Text transcript](portfolio-creation-transcript.md)
 </div>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>How do you publish the Quarto site with GitHub Pages in this setup?</p>
-<div id="webex-4dbe29b791f325d0a5d301712ce5f0cc" class="webex-radiogroup" data-answer="b1ROVB4JTgdk">
-<label><input type="radio" autocomplete="off" name="4dbe29b791f325d0a5d301712ce5f0cc"><span>Enable Pages from the <code>gh-pages</code> branch only</span></label><label><input type="radio" autocomplete="off" name="4dbe29b791f325d0a5d301712ce5f0cc"><span>Set Pages to serve from the <code>main</code> branch and <code>/docs</code> folder</span></label><label><input type="radio" autocomplete="off" name="4dbe29b791f325d0a5d301712ce5f0cc"><span>Upload the site manually to github.io</span></label><label><input type="radio" autocomplete="off" name="4dbe29b791f325d0a5d301712ce5f0cc"><span>Add a Netlify config file only</span></label>
+<p>Your Pages site publishes from <code>main</code> and <code>/docs</code>. You pushed a change to <code>aboutme.qmd</code>, but you never rendered it. What should you do to publish the new text?</p>
+<div id="webex-b1030de65020a9174d02c127241c3146" class="webex-radiogroup" data-answer="OQAcAxxUSQZo">
+<label><input type="radio" autocomplete="off" name="b1030de65020a9174d02c127241c3146"><span>Render the site locally, then commit and push the updated files in <code>docs/</code>.</span></label><label><input type="radio" autocomplete="off" name="b1030de65020a9174d02c127241c3146"><span>Refresh the browser and wait for Pages to render the source file.</span></label><label><input type="radio" autocomplete="off" name="b1030de65020a9174d02c127241c3146"><span>Commit and push the same source change again without rendering.</span></label><label><input type="radio" autocomplete="off" name="b1030de65020a9174d02c127241c3146"><span>Change the repository README to include the new text.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>The site is published by serving the <code>/docs</code> folder from the main branch in GitHub Pages.</p>
+<p>In this setup, Quarto renders the site locally and GitHub Pages serves the output from <code>docs/</code>. The updated HTML has to reach GitHub before the published page can change.</p>
 <ul>
-<li>False</li>
 <li>True</li>
+<li>False</li>
 <li>False</li>
 <li>False</li>
 </ul>
@@ -375,13 +385,13 @@ Read the text transcript: [Text transcript](portfolio-creation-transcript.md)
 </div>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>Where do you update the website title and repository URL for a Quarto site?</p>
-<div id="webex-f89cdc472bf88a5c77b5e0074b2852a5" class="webex-radiogroup" data-answer="PQgVU0hTGAZv">
-<label><input type="radio" autocomplete="off" name="f89cdc472bf88a5c77b5e0074b2852a5"><span>In the <code>README.md</code> file only</span></label><label><input type="radio" autocomplete="off" name="f89cdc472bf88a5c77b5e0074b2852a5"><span>In a file named <code>aboutme.qmd</code></span></label><label><input type="radio" autocomplete="off" name="f89cdc472bf88a5c77b5e0074b2852a5"><span>In <code>styles.css</code></span></label><label><input type="radio" autocomplete="off" name="f89cdc472bf88a5c77b5e0074b2852a5"><span>In the <code>_quarto.yml</code> configuration file</span></label>
+<p>Your homepage text is correct, but the website title in the navigation bar and the GitHub icon link still use the template values. Which file should you edit?</p>
+<div id="webex-8f33b50758bca0e5128fa0a0d1a3a51f" class="webex-radiogroup" data-answer="Y1YfA04FHAZo">
+<label><input type="radio" autocomplete="off" name="8f33b50758bca0e5128fa0a0d1a3a51f"><span><code>index.qmd</code>, because it contains the homepage text.</span></label><label><input type="radio" autocomplete="off" name="8f33b50758bca0e5128fa0a0d1a3a51f"><span><code>README.md</code>, because GitHub shows it on the repository page.</span></label><label><input type="radio" autocomplete="off" name="8f33b50758bca0e5128fa0a0d1a3a51f"><span><code>styles.css</code>, because it controls the site’s appearance.</span></label><label><input type="radio" autocomplete="off" name="8f33b50758bca0e5128fa0a0d1a3a51f"><span><code>_quarto.yml</code>, because it controls the website title and navigation links.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>The site title and repository URL are configured in _quarto.yml.</p>
+<p>The website title and navbar link are site-wide settings. Edit them in <code>_quarto.yml</code> and render the site to apply them to the pages.</p>
 <ul>
 <li>False</li>
 <li>False</li>

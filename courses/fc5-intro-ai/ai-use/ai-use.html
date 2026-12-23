@@ -293,8 +293,8 @@ Read the text transcript: [Text transcript](ai-coding-transcript.md)
 </section>
 <section id="good-prompting" class="level3">
 <h3 class="anchored" data-anchor-id="good-prompting">Good prompting</h3>
-<p>Giving AI good instructions/prompts used to be critical until recently. This is less important today, as AI tools have gotten better at figuring out on their own what you want. Still, it often helps to be explicit, so you can get what you want. It also helps you think through what you actually want, before telling the AI.</p>
-<p>For instance, if you give the following prompt to an AI, you likely will get something useful, but it’s unclear if it is close to what you had in mind.</p>
+<p>A clear prompt gives the AI the details it needs to respond and helps you decide what you want before you ask.</p>
+<p>A broad prompt like this one leaves the choice of data and variables to the AI.</p>
 <div class="prompt">
 <p>Write R code that generates a scatterplot and a violin plot.</p>
 </div>
@@ -302,7 +302,7 @@ Read the text transcript: [Text transcript](ai-coding-transcript.md)
 <div class="prompt">
 <p>Write R code that generates a dataset of 100 individuals with ages from 18 to 49, BMI values from 15 to 40 and smoking status as yes or no. Assume that age and BMI are uncorrelated. Assume that smokers have a somewhat lower BMI. Then use the <code>patchwork</code> R package to generate a panel of <code>ggplot2</code> plots. The first panel should show a violin plot with BMI on the y-axis and smoking status on the x-axis. The second panel should show a scatterplot with age on the y-axis and BMI on the x-axis. Add thorough documentation to your code.</p>
 </div>
-<p>Good prompts tend to be longer, but they can also save you time by not having to go back and forth between your requests and what the AI produces. Also, detailed prompts force you to carefully think through what you want the code to do, and how you want things structured.</p>
+<p>Specific prompts can reduce the need for follow-up requests. Writing one also helps you decide what the code should do and how to structure the output.</p>
 <p>You can of course always iterate and ask for changes. But the more you can specify up front, the better.</p>
 <p>It can be useful to write down AI prompts so you remember what you asked for. That also helps somewhat with reproducibility. You could for instance stick AI prompts at the top of R/Quarto files, or place them into a separate file.</p>
 <p>You also notice that for the second prompt, I had to know more about the programming language, for instance I had to know that there is a package called <code>ggplot2</code> and one called <code>patchwork</code>.</p>
@@ -343,7 +343,7 @@ Read the text transcript: [Text transcript](ai-coding-transcript.md)
 <section id="suggestions-for-data-work" class="level3">
 <h3 class="anchored" data-anchor-id="suggestions-for-data-work">Suggestions for data work</h3>
 <p>AI has gotten pretty good at working with data. While there is no substitute for you understanding your data, AI can help speed up the process. R has many powerful functions that let you explore your data quickly. Combining R with AI-generated code can speed up things even more.</p>
-<p>Remember: If you allow the AI to “see” your data, this data might end up on the servers of the company running the AI (ChatGPT, Microsoft, Google) and might be used by them for future training of their models. Therefore, be careful with what you let the AI see. If you are re-analyzing publicly available data, you shouldn’t have to worry. But if the data is in any way confidential, it might not be a good idea to allow the AI to see it.</p>
+<p>Remember: If you allow the AI to “see” your data, this data might end up on the servers of the provider running the tool (for example, OpenAI, Microsoft, or Google) and might be used by them for future training of their models. Therefore, be careful with what you let the AI see. If you are re-analyzing publicly available data, you shouldn’t have to worry. But if the data is in any way confidential, it might not be a good idea to allow the AI to see it.</p>
 <p>If you are working in a setting where your company/organization has their own instance of an AI service, this confidentiality issue might not be that important. But if you are using public AI services, be somewhat careful.</p>
 <section id="data-analysis-with-no-data" class="level4">
 <h4 class="anchored" data-anchor-id="data-analysis-with-no-data">Data analysis with no data</h4>
@@ -355,7 +355,7 @@ Read the text transcript: [Text transcript](ai-coding-transcript.md)
 </section>
 <section id="data-analysis-with-synthetic-data" class="level4">
 <h4 class="anchored" data-anchor-id="data-analysis-with-synthetic-data">Data analysis with synthetic data</h4>
-<p>A good solution is to generate synthetic data that looks like your real data, then ask the AI to write code to analyze this synthetic data. Once the AI gives you working code, you can take it off-line and apply it to your real data.</p>
+<p>A good solution is to generate synthetic data that looks like your real data, then ask the AI to write code to analyze this synthetic data. Review the generated code with the synthetic data, then run it locally on the real data.</p>
 <p>Since synthetic (artificial/fake/simulated) data is very useful for many parts of the data analysis workflow, having synthetic data generation as part of your project is in general a good idea.</p>
 </section>
 </section>
@@ -379,13 +379,13 @@ Read the text transcript: [Text transcript](ai-coding-transcript.md)
 <h2 class="anchored" data-anchor-id="test-yourself">Test yourself</h2>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>Which prompt gives the clearest instructions for a coding task?</p>
-<div id="webex-99c03833cf12f0ea0d631af74c23ea18" class="webex-radiogroup" data-answer="YglPAR8IHwM+">
-<label><input type="radio" autocomplete="off" name="99c03833cf12f0ea0d631af74c23ea18"><span>Make this data interesting.</span></label><label><input type="radio" autocomplete="off" name="99c03833cf12f0ea0d631af74c23ea18"><span>Write R code that makes a scatterplot of BMI on the x-axis and age on the y-axis. Explain the code.</span></label><label><input type="radio" autocomplete="off" name="99c03833cf12f0ea0d631af74c23ea18"><span>Use whatever plot you think is best.</span></label><label><input type="radio" autocomplete="off" name="99c03833cf12f0ea0d631af74c23ea18"><span>Write a script using as many packages as possible.</span></label>
+<p>You want R code for a scatterplot with age on the x-axis and BMI on the y-axis. Which request gives the assistant the clearest direction?</p>
+<div id="webex-7dc42c29b35eb06cd286562ae412e04e" class="webex-radiogroup" data-answer="bFRPBR5THgk/">
+<label><input type="radio" autocomplete="off" name="7dc42c29b35eb06cd286562ae412e04e"><span>Write R code to visualize the relationship between the two variables.</span></label><label><input type="radio" autocomplete="off" name="7dc42c29b35eb06cd286562ae412e04e"><span>Write R code for a scatterplot with age on the x-axis and BMI on the y-axis. Explain the code.</span></label><label><input type="radio" autocomplete="off" name="7dc42c29b35eb06cd286562ae412e04e"><span>Make a plot from the dataset and pick the axes you think work best.</span></label><label><input type="radio" autocomplete="off" name="7dc42c29b35eb06cd286562ae412e04e"><span>Explain the difference between scatterplots and violin plots.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>The prompt specifies the language, the plot, what goes on each axis, and the requested explanation.</p>
+<p>The request specifies the language, the plot type, both axes, and the explanation you want. Those details give you a concrete result to check.</p>
 <ul>
 <li>False</li>
 <li>True</li>
@@ -396,13 +396,13 @@ Read the text transcript: [Text transcript](ai-coding-transcript.md)
 </div>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>You want help writing R code for a confidential dataset. What approach does the unit suggest?</p>
-<div id="webex-1e94509347d653140a4020c513370a5c" class="webex-radiogroup" data-answer="alUVBBkBFQNp">
-<label><input type="radio" autocomplete="off" name="1e94509347d653140a4020c513370a5c"><span>Upload the dataset and ask the AI to delete it afterward</span></label><label><input type="radio" autocomplete="off" name="1e94509347d653140a4020c513370a5c"><span>Paste a few confidential records to show how the data are organized</span></label><label><input type="radio" autocomplete="off" name="1e94509347d653140a4020c513370a5c"><span>Describe the data structure or use a made-up dataset, then review and run the resulting code on the real data yourself</span></label><label><input type="radio" autocomplete="off" name="1e94509347d653140a4020c513370a5c"><span>Ask the AI to guess the results without writing any code</span></label>
+<p>You asked an assistant to draft R code from a data description and a made-up dataset. How can you use that code with your confidential dataset?</p>
+<div id="webex-759724a6001ad9f7d40fa5852d3078cd" class="webex-radiogroup" data-answer="bAUVBx4FTQZt">
+<label><input type="radio" autocomplete="off" name="759724a6001ad9f7d40fa5852d3078cd"><span>Send the real dataset next so the assistant can confirm that the code works.</span></label><label><input type="radio" autocomplete="off" name="759724a6001ad9f7d40fa5852d3078cd"><span>Use the results from the made-up dataset as the results for the real one.</span></label><label><input type="radio" autocomplete="off" name="759724a6001ad9f7d40fa5852d3078cd"><span>Review the code with the made-up data, then run the reviewed code locally on the real dataset.</span></label><label><input type="radio" autocomplete="off" name="759724a6001ad9f7d40fa5852d3078cd"><span>Ask the assistant to estimate the real results from the column names.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>A description or a made-up dataset can give the AI enough context to help draft code without sharing the confidential records.</p>
+<p>A description or synthetic dataset can be enough to develop code. Reviewing it first helps you check what it does before you apply it locally to the real data.</p>
 <ul>
 <li>False</li>
 <li>False</li>
@@ -413,13 +413,13 @@ Read the text transcript: [Text transcript](ai-coding-transcript.md)
 </div>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>An AI tool returns code that runs and produces a plausible plot. What should you do before accepting the result?</p>
-<div id="webex-d694151591a19633118087cfaf901ef5" class="webex-radiogroup" data-answer="PwcVBB0FHQVk">
-<label><input type="radio" autocomplete="off" name="d694151591a19633118087cfaf901ef5"><span>Check that the code answers your question and handles the data as intended</span></label><label><input type="radio" autocomplete="off" name="d694151591a19633118087cfaf901ef5"><span>Accept the output because the code ran without errors</span></label><label><input type="radio" autocomplete="off" name="d694151591a19633118087cfaf901ef5"><span>Accept the output if a second AI tool agrees</span></label><label><input type="radio" autocomplete="off" name="d694151591a19633118087cfaf901ef5"><span>Check the plot title and assume the calculations are correct</span></label>
+<p>The AI-generated script runs and produces a plot. What should you check before using it in your report?</p>
+<div id="webex-aaaceec0855001cff254d79ddcdb2a3c" class="webex-radiogroup" data-answer="OlBNU0lVTwBl">
+<label><input type="radio" autocomplete="off" name="aaaceec0855001cff254d79ddcdb2a3c"><span>Check that the code answers your question and handles the data as intended.</span></label><label><input type="radio" autocomplete="off" name="aaaceec0855001cff254d79ddcdb2a3c"><span>Check that the script runs a second time and accept the plot if it still looks the same.</span></label><label><input type="radio" autocomplete="off" name="aaaceec0855001cff254d79ddcdb2a3c"><span>Check whether a second AI tool describes the plot the same way.</span></label><label><input type="radio" autocomplete="off" name="aaaceec0855001cff254d79ddcdb2a3c"><span>Check the labels and caption, then assume the calculations are correct.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>Code can run and still answer the wrong question or mishandle data. You are responsible for reviewing the code and the result.</p>
+<p>A script can run successfully and still answer the wrong question or mishandle data. Check the steps that produce the result and decide whether you can stand behind it.</p>
 <ul>
 <li>True</li>
 <li>False</li>

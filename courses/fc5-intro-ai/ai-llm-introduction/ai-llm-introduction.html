@@ -285,8 +285,8 @@ Read the text transcript: [Text transcript](ai-llm-introduction-transcript.md)
 <section id="how-you-should-use-ai" class="level3">
 <h3 class="anchored" data-anchor-id="how-you-should-use-ai">How you should use AI</h3>
 <p>In my opinion the best approach is to think of AI as a mix of assistant and tutor. Ask it to help with certain tasks, but then also ask it to explain why it suggests or does things a certain way, so you can learn.</p>
-<p>For instance, if you have a dataset you want to analyze, you can ask AI what statistical approaches it suggests. The next step should then be to ask why it suggests certain approaches, what the advantages and disadvantages are, etc. At some point, you might also want to ask for references, e.g.&nbsp;to places like Wikipedia and/or the peer-reviewed literature. Question it until you feel comfortable that you understand things enough that you can take responsibility. <strong>The AI told me so</strong> is not a valid excuse for doing something dumb. In the end, it’s your work, and you need to stand behind it, even if you used AI help (which you should).</p>
-<p>Similarly, if you are coding, you can ask the AI to write certain parts of code for you, and document it well. Then read through the code, make sure you understand it. If you don’t, ask for explanations. Continue until you feel comfortable and can take responsibility.</p>
+<p>For instance, if you have a dataset you want to analyze, you can ask AI what statistical approaches it suggests. The next step should then be to ask why it suggests certain approaches, what the advantages and disadvantages are, etc. At some point, you might also want to ask for references, e.g.&nbsp;to places like Wikipedia and/or the peer-reviewed literature. Question it until you feel comfortable that you understand the reasoning and can take responsibility for the result. <strong>The AI told me so</strong> is not a valid excuse for doing something dumb. In the end, it’s your work, and you need to stand behind it, even if you used AI help (which you should).</p>
+<p>Similarly, if you are coding, you can ask the AI to write certain parts of code for you, and document it well. Then read through the code and make sure you understand it. If anything is unclear, ask for an explanation until you can judge whether the code does what you intended.</p>
 <p>For things like coding (or writing), it is sometimes also useful to start with a “blank page” even if that means things are going slower. Real learning usually happens only if there is some friction, and the friction of having to write code or text “from scratch” can be helpful in learning. Find a balance. Getting stuck too long on a dumb coding mistake (e.g.&nbsp;you forgot to close some parentheses) is probably just a waste of time, better to ask AI to find the problem and fix it. But some struggles can be useful.</p>
 <p>Note that if it feels easy, you are likely not learning. If it feels too hard and you are overwhelmed, you are likely also not learning best. Always strive for a spot where there’s some friction, where you have to pay full attention and at times struggle a bit to wrap your head around things. At the same time, you want to feel that you are making progress, not spinning your wheels.</p>
 </section>
@@ -296,7 +296,7 @@ Read the text transcript: [Text transcript](ai-llm-introduction-transcript.md)
 <section id="privacyconfidentiality" class="level4">
 <h4 class="anchored" data-anchor-id="privacyconfidentiality">Privacy and confidentiality</h4>
 <p>When you use AI to help with data analysis, you might want to show your data to the AI and ask it to do something with it. The problem is that this could mean your data finds its way onto the servers of the company whose tool you are using. While many companies might have a version of an AI tool running that is not supposed to leak data, it’s basically impossible for a regular end user to verify this.</p>
-<p>That means if you have data which is sensitive, e.g.&nbsp;human data, or data that you don’t want to share, then you need to be careful when you decide if and how to let the AI have access to the data. A good solution is to generate synthetic data that has the structure of your real data but is made up. Then you can ask the AI to process this synthetic data and give you the code it generated. In a later step, you can go “offline” and use the code the AI helped you write on your real data.</p>
+<p>That means if you have data which is sensitive, e.g.&nbsp;human data, or data that you don’t want to share, then you need to be careful when you decide if and how to let the AI have access to the data. A good solution is to generate synthetic data that has the structure of your real data but is made up. Then you can ask the AI to process this synthetic data and give you the code it generated. You can then review the code and run it locally on the real data.</p>
 <p>Beyond the data, it is important to keep in mind that if you have the AI running, it might access not just your current file but possibly also other sources you link to, e.g.&nbsp;other stuff on your computer.</p>
 <p><strong>In general, be careful what information you let the AI access and be aware that it might end up on the server of whatever company is running the AI tool.</strong></p>
 </section>
@@ -336,13 +336,13 @@ Read the text transcript: [Text transcript](ai-llm-introduction-transcript.md)
 <h2 class="anchored" data-anchor-id="test-yourself">Test yourself</h2>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>What is the main focus of this unit on AI tools?</p>
-<div id="webex-085f2525bcf8a8d49855e8db3d0017ab" class="webex-radiogroup" data-answer="awgZVx4FHgU/">
-<label><input type="radio" autocomplete="off" name="085f2525bcf8a8d49855e8db3d0017ab"><span>Training neural networks from scratch</span></label><label><input type="radio" autocomplete="off" name="085f2525bcf8a8d49855e8db3d0017ab"><span>Using AI tools to help with coding and data analysis tasks</span></label><label><input type="radio" autocomplete="off" name="085f2525bcf8a8d49855e8db3d0017ab"><span>Building GPUs for AI workloads</span></label><label><input type="radio" autocomplete="off" name="085f2525bcf8a8d49855e8db3d0017ab"><span>Designing new AI algorithms</span></label>
+<p>You are new to an analysis method. How can an AI tool help you learn enough to decide whether the method fits your project?</p>
+<div id="webex-10567ae79a30076f53fd3103db063d7d" class="webex-radiogroup" data-answer="agAZBxtRSQdk">
+<label><input type="radio" autocomplete="off" name="10567ae79a30076f53fd3103db063d7d"><span>Ask for a recommendation and use the method as soon as the explanation sounds plausible.</span></label><label><input type="radio" autocomplete="off" name="10567ae79a30076f53fd3103db063d7d"><span>Ask for a recommendation, have the tool explain its assumptions and trade-offs, and check that you can justify the choice yourself.</span></label><label><input type="radio" autocomplete="off" name="10567ae79a30076f53fd3103db063d7d"><span>Ask for a complete script and use whether it runs as your main evidence that the method fits.</span></label><label><input type="radio" autocomplete="off" name="10567ae79a30076f53fd3103db063d7d"><span>Ask for a longer list of methods and use whichever one the tool mentions first.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>The unit focuses on practical use of LLM tools for coding and data analysis.</p>
+<p>Use the tool as a tutor as well as an assistant. The explanation should help you understand the method well enough to judge whether it fits and take responsibility for using it.</p>
 <ul>
 <li>False</li>
 <li>True</li>
@@ -353,33 +353,33 @@ Read the text transcript: [Text transcript](ai-llm-introduction-transcript.md)
 </div>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>Which risk is highlighted when sharing data with AI tools?</p>
-<div id="webex-35145aa513a65ec794ddb531c1aa67f3" class="webex-radiogroup" data-answer="aAUdBRlRTQVs">
-<label><input type="radio" autocomplete="off" name="35145aa513a65ec794ddb531c1aa67f3"><span>Data is always deleted immediately</span></label><label><input type="radio" autocomplete="off" name="35145aa513a65ec794ddb531c1aa67f3"><span>Data may be stored on company servers and used for training</span></label><label><input type="radio" autocomplete="off" name="35145aa513a65ec794ddb531c1aa67f3"><span>Data becomes public automatically</span></label><label><input type="radio" autocomplete="off" name="35145aa513a65ec794ddb531c1aa67f3"><span>Data cannot be processed by AI tools</span></label>
+<p>You want help writing R code for a dataset containing confidential records. How can you give a hosted AI tool useful context while keeping the records private?</p>
+<div id="webex-794e2ea3490459ab1b51e8cf413f32c6" class="webex-radiogroup" data-answer="bAkYVR5VTQJp">
+<label><input type="radio" autocomplete="off" name="794e2ea3490459ab1b51e8cf413f32c6"><span>Paste a few real records instead of the entire dataset.</span></label><label><input type="radio" autocomplete="off" name="794e2ea3490459ab1b51e8cf413f32c6"><span>Upload the data and ask the tool to ignore the sensitive columns.</span></label><label><input type="radio" autocomplete="off" name="794e2ea3490459ab1b51e8cf413f32c6"><span>Ask for the code in a new chat, then attach the same confidential file.</span></label><label><input type="radio" autocomplete="off" name="794e2ea3490459ab1b51e8cf413f32c6"><span>Describe the dataset’s structure or provide a made-up dataset with the same structure.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>The unit warns that data can be retained by providers for model improvement.</p>
+<p>A description or synthetic dataset can give the tool enough context to help draft code. The real records stay out of the service. Check the code before you use it with the real data.</p>
 <ul>
 <li>False</li>
+<li>False</li>
+<li>False</li>
 <li>True</li>
-<li>False</li>
-<li>False</li>
 </ul>
 </div>
 </div>
 <div class="webex-question">
 <div class="webex-check webex-box">
-<p>Why can results from AI tools be hard to reproduce?</p>
-<div id="webex-662475a69f68f622189a9abcd2b16f2c" class="webex-radiogroup" data-answer="bQYeBRsFTQZk">
-<label><input type="radio" autocomplete="off" name="662475a69f68f622189a9abcd2b16f2c"><span>AI tools never change</span></label><label><input type="radio" autocomplete="off" name="662475a69f68f622189a9abcd2b16f2c"><span>AI tools can be updated and have randomness in outputs</span></label><label><input type="radio" autocomplete="off" name="662475a69f68f622189a9abcd2b16f2c"><span>AI tools only run on local machines</span></label><label><input type="radio" autocomplete="off" name="662475a69f68f622189a9abcd2b16f2c"><span>AI tools always use fixed seeds</span></label>
+<p>You used an AI tool to help draft an analysis script. What should someone else use to rerun the analysis later?</p>
+<div id="webex-3c3a0f307ec797e91b235afa021e99bd" class="webex-radiogroup" data-answer="aFIfURxWHwBq">
+<label><input type="radio" autocomplete="off" name="3c3a0f307ec797e91b235afa021e99bd"><span>The reviewed analysis script and its inputs.</span></label><label><input type="radio" autocomplete="off" name="3c3a0f307ec797e91b235afa021e99bd"><span>The original prompt, submitted again to the same tool.</span></label><label><input type="radio" autocomplete="off" name="3c3a0f307ec797e91b235afa021e99bd"><span>A new script generated from the same prompt by a different tool.</span></label><label><input type="radio" autocomplete="off" name="3c3a0f307ec797e91b235afa021e99bd"><span>The most recent chat response and a screenshot of the results.</span></label>
 </div>
 </div>
 <div class="webex-solution">
-<p>Updates and randomness can lead to different outputs for the same prompt.</p>
+<p>The same prompt can produce different responses because models can change and their output can vary. A saved, reviewed script gives someone else the actual analysis to rerun.</p>
 <ul>
-<li>False</li>
 <li>True</li>
+<li>False</li>
 <li>False</li>
 <li>False</li>
 </ul>
