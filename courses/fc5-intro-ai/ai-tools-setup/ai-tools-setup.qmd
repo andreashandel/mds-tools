@@ -70,7 +70,7 @@ Almost all of the major players provide free access to their less powerful model
 
 For open-source tools, one still needs a server to run them, and that for most people requires a subscription to some service (e.g. the Posit AI Pass through Posit Assistant).
 
-**An _agentic_ AI tool can take actions in your project, such as reading or editing files, when you grant the necessary access.** This course focuses on using tools that can work directly in a project.
+**An _agentic_ AI tool can take actions in your project, such as reading or editing files, when you grant the necessary access.** For MDS projects, agentic use of AI tools is the best way to do your work.
 
 
 ### Posit Assistant
@@ -100,9 +100,9 @@ Providers also offer standalone coding tools, such as Codex from OpenAI and Clau
 Unfortunately, UGA currently does not provide all students with a subscription to one of the AI models that includes the ability to use it in agentic mode, i.e. one of the ways just described. Some students have been able to get such a subscription to a UGA pilot program, but it's not universal. 
 Use one of the following setups for this tutorial.
 
-* If you have access to a premium tool through UGA (Codex or Claude Code, unfortunately, UGA's Google Gemini subscription doesn't work), use it.
 * Get the GitHub Pro student account with Copilot, then connect Copilot inside Posit Assistant and use one of the available models.
-* Subscribe to one of the premium providers yourself, and use it through Posit Assistant or the provider's extension in Positron. I recommend either Claude Code or Codex or Posit AI Pass. If you do this, make sure you use the agentic mode of the tool, so it can work directly in your project.
+* If you have access to a premium tool (through UGA or otherwise), such as Codex or Claude Code, use it either through its own app, or inside Positron through its extension or through Posit Assistant. 
+* Subscribe to one of the premium providers for a few months, and use it through Posit Assistant or the provider's extension in Positron. I recommend either Claude Code or OpenAI Codex or Posit AI Pass. 
 
 
 :::

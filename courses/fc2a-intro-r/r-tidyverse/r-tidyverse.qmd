@@ -80,7 +80,6 @@ provided to each function, i.e. there needs to be something inside the
 ```r
 data %>% filter() %>%
          select() %>%
-         fct_lump() %>%
          mutate() %>% ...
 ```
 

@@ -80,7 +80,7 @@ Open `first-slides.html` in a web browser. You should see the title slide follow
 
 Quarto can also be used to create entire websites (such as the one you are currently on). A Quarto website is a collection of Quarto documents organized into a coherent structure, with navigation and theming options.
 
-To create a Quarto website, you typically start by creating a new Quarto project and specifying the website format in the project configuration file (`_quarto.yml`). You can then add individual Quarto documents for each page of your website.
+To create a Quarto website, you typically start by creating a new Quarto project and specify that you want a website in the project configuration file (`_quarto.yml`). You can then add individual Quarto documents for each page of your website. You will use this in the _Creating an online portfolio_ course later.
 
 
 ### Other Quarto products

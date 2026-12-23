@@ -118,7 +118,7 @@ Positron comes with the Quarto extension pre-installed, providing seamless integ
 
 ### Debugging and troubleshooting
 
-If you encounter issues when using Quarto, you will usually see an error message in the **Terminal** pane that explains what might be going wrong. Quite often, rendering fails if links are broken, code doesn't run properly, or the YAML front matter is not properly formatted.
+If you encounter issues when using Quarto, you will usually see an error message in the **Terminal** pane that explains what might be going wrong. Quite often, rendering fails if files are missing or code doesn't run properly, or the YAML front matter is not properly formatted.
 
 ::: 
 <!-- end unit-reading div -->

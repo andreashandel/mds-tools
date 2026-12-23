@@ -107,7 +107,7 @@ An alternative is to load the package into your R session. Then you can use the 
 library(dplyr)
 ```
 
-You will see a few messages show up, including telling you that the `filter` function from the stats package (one of the core packages that comes with base R) is being masked by the `filter` function from the `dplyr` package. This means when you now type `filter()`, it will use the one from `dplyr` instead of the one from `stats`. To get the function `filter()` from the sdtats package, you would now need to use the colon notation `stats::filter()`. This is a good example of why it is often better to use the `::` notation instead of loading packages. But in practice, you will often load packages and then just use the functions without the package name.
+You will see a few messages show up, including telling you that the `filter` function from the stats package (one of the core packages that comes with base R) is being masked by the `filter` function from the `dplyr` package. This means when you now type `filter()`, it will use the one from `dplyr` instead of the one from `stats`. To get the function `filter()` from the stats package, you would now need to use the double-colon notation `stats::filter()`. This is a good example of why it is often better to use the `::` notation instead of loading packages. But in practice, you will often load packages and then just use the functions without the package name.
 
 
 And this concludes our very quick introduction to R packages. You'll use a lot of them, so you'll get used to them rather quickly.
